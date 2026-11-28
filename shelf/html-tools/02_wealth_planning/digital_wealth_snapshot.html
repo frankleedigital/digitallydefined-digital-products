@@ -228,20 +228,11 @@ footer a{color:var(--or);text-decoration:none}
   </style>
 </head>
 <body>
+<header class="dd-brandbar" role="banner"><a href="https://dashboard.digitallydefined.agency" class="dd-brandmark" style="border: 1px solid #111111; padding: 6px 10px; background: #FFFFFF; display: inline-block; text-decoration: none;">DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em></a><span class="dd-brandbar-label">DIGITAL PRODUCT SUITE</span></header>
+
 <div class="wrap">
 
-<nav>
-  <div class="logo">
-    <div class="logo-icon">
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="#F18B25" stroke="#F18B25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-    </div>
-    <div>
-      <div class="logo-name">DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em></div>
-      <div class="logo-sub">For Gen X Women Reinventing Themselves, Digitally</div>
-    </div>
-  </div>
-  <span class="badge">Digital Wealth Snapshot™</span>
-</nav>
+
 
 <!-- ===== VIEW: INTRO ===== -->
 <section id="view-intro">
@@ -907,25 +898,4 @@ function exportAs(kind){
   const html = `<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Digital Wealth Snapshot — DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em></title><style>
     ${document.querySelectorAll('style')[0].outerHTML}
     .no-print{display:none}
-  </style></head><body>${wrapClone.outerHTML}</body></html>`;
-  const blob = new Blob([html], {type:'text/html'});
-  const a = document.createElement('a');
-  a.href = URL.createObjectURL(blob);
-  a.download = kind==='full' ? 'DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em>_Full_Report.html' : 'DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em>_Action_Plan.html';
-  a.click();
-  URL.revokeObjectURL(a.href);
-  toast(kind==='full' ? 'Full report exported. Print to PDF from the file for a shareable document.' : 'Action plan exported.');
-}
-$('finishBtn').onclick = ()=>{
-  $('view-assess').classList.add('hid');
-  $('view-report').classList.remove('hid');
-  drawReport();
-  window.scrollTo({top:0, behavior:'smooth'});
-};
-$('dlAction').onclick = ()=>exportAs('action');
-$('dlFull').onclick = ()=>exportAs('full');
-
-renderStepper(); renderRail();
-</script>
-</body>
-</html>
+  </style></head>
