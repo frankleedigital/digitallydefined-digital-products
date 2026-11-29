@@ -191,11 +191,22 @@ def inject_component_library(content: str, css_path: str) -> bool:
 
 
 def mark_migrated(content: str) -> str:
-    """Add migration marker comment."""
-    if MIGRATION_MARKER in content:
+    """Add migration marker inside <head>, not at file top."""
+    marker_css = "/* DD-MIGRATED:1.0.0 */"
+    marker_html = "<!-- DD-MIGRATED:1.0.0 -->"
+    if "DD-MIGRATED" in content:
+        # Remove any marker at the very top (pre-DOCTYPE)
+        content = content.replace(marker_css + chr(10), "", 1)
+        content = content.replace(marker_css + chr(13) + chr(10), "", 1)
+        if content.startswith(marker_css):
+            content = content[len(marker_css):].lstrip(chr(10))
         return content
-    return MIGRATION_MARKER + "\n" + content
-
+    # Inject marker inside <head> instead of at file top
+    if "<head" in content.lower():
+        content = re.sub(r"(<head[^>]*>)", r"\1\n  " + marker_html, content, flags=re.IGNORECASE)
+    else:
+        content = marker_html + chr(10) + content
+    return content
 
 def process_file(filepath: str, backup_dir: str, dry_run: bool = False) -> dict:
     """Process a single HTML file through the migration pipeline."""
