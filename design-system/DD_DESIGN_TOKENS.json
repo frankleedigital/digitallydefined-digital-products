@@ -1,0 +1,224 @@
+{
+  "meta": {
+    "brand": "DigitallyDefined",
+    "version": "1.0.0",
+    "generated": "2026-11-29",
+    "style": "flat-2d-minimalist-faceless-digital-real-estate"
+  },
+  "colors": {
+    "aqua": "#47B7D4",
+    "orange": "#F18B25",
+    "deepRed": "#C20F0A",
+    "canvasBg": "#FFF9FC",
+    "cardBg": "#FFFFFF",
+    "ink": "#111111"
+  },
+  "colorRoles": {
+    "primaryCta": "orange",
+    "secondaryCta": "aqua",
+    "information": "aqua",
+    "trust": "aqua",
+    "navigation": "aqua",
+    "links": "aqua",
+    "actionButtons": "orange",
+    "revenueHighlights": "orange",
+    "metrics": "orange",
+    "criticalWarning": "deepRed",
+    "financialLoss": "deepRed",
+    "complianceAlert": "deepRed",
+    "errors": "deepRed",
+    "canvasBackground": "canvasBg",
+    "cardBackground": "cardBg",
+    "text": "ink"
+  },
+  "typography": {
+    "fontFamily": {
+      "headings": "Inter, sans-serif",
+      "body": "'DM Sans', sans-serif",
+      "numbers": "Inter, sans-serif"
+    },
+    "fontWeights": {
+      "bold": 700,
+      "semibold": 600,
+      "medium": 500,
+      "regular": 400
+    },
+    "scale": [
+      {
+        "name": "xs",
+        "size": "0.75rem",
+        "weight": 500
+      },
+      {
+        "name": "sm",
+        "size": "0.875rem",
+        "weight": 400
+      },
+      {
+        "name": "base",
+        "size": "1rem",
+        "weight": 400
+      },
+      {
+        "name": "md",
+        "size": "1.125rem",
+        "weight": 500
+      },
+      {
+        "name": "lg",
+        "size": "1.25rem",
+        "weight": 600
+      },
+      {
+        "name": "xl",
+        "size": "1.5rem",
+        "weight": 700
+      },
+      {
+        "name": "2xl",
+        "size": "2rem",
+        "weight": 700
+      },
+      {
+        "name": "3xl",
+        "size": "2.5rem",
+        "weight": 700
+      },
+      {
+        "name": "4xl",
+        "size": "3.5rem",
+        "weight": 700
+      }
+    ],
+    "headingStyle": {
+      "fontFamily": "Inter, sans-serif",
+      "fontWeight": 700,
+      "textTransform": "uppercase",
+      "letterSpacing": "-0.02em"
+    },
+    "bodyStyle": {
+      "fontFamily": "'DM Sans', sans-serif",
+      "fontWeight": 400,
+      "lineHeight": 1.6
+    },
+    "subheadingStyle": {
+      "fontFamily": "Inter, sans-serif",
+      "fontWeight": 500
+    },
+    "numberStyle": {
+      "fontFamily": "Inter, sans-serif",
+      "fontWeight": 600
+    }
+  },
+  "spacing": {
+    "xs": "0.25rem",
+    "sm": "0.5rem",
+    "md": "1rem",
+    "lg": "1.5rem",
+    "xl": "2rem",
+    "2xl": "3rem",
+    "3xl": "4rem",
+    "4xl": "6rem"
+  },
+  "borders": {
+    "width": "1px",
+    "style": "solid",
+    "color": "#111111",
+    "radius": "0px"
+  },
+  "breakpoints": {
+    "sm": "480px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "2xl": "1536px"
+  },
+  "widths": {
+    "container": "max-width: 1200px",
+    "dashboard": "max-width: 1440px",
+    "calculator": "max-width: 800px",
+    "workbook": "max-width: 960px",
+    "landingHero": "max-width: 720px"
+  },
+  "elevations": {
+    "level0": "none",
+    "level1": "none",
+    "level2": "none",
+    "level3": "none",
+    "level4": "none"
+  },
+  "buttonStyles": {
+    "primary": {
+      "background": "var(--dd-orange)",
+      "color": "#FFFFFF",
+      "border": "1px solid var(--dd-ink)",
+      "borderRadius": "0px",
+      "padding": "0.75rem 1.5rem",
+      "fontFamily": "Inter",
+      "fontWeight": 700,
+      "textTransform": "uppercase",
+      "letterSpacing": "0.02em",
+      "cursor": "pointer"
+    },
+    "secondary": {
+      "background": "var(--dd-aqua)",
+      "color": "#FFFFFF",
+      "border": "1px solid var(--dd-ink)",
+      "borderRadius": "0px",
+      "padding": "0.75rem 1.5rem",
+      "fontFamily": "Inter",
+      "fontWeight": 700,
+      "textTransform": "uppercase",
+      "letterSpacing": "0.02em",
+      "cursor": "pointer"
+    },
+    "outline": {
+      "background": "transparent",
+      "color": "var(--dd-ink)",
+      "border": "1px solid var(--dd-ink)",
+      "borderRadius": "0px",
+      "padding": "0.75rem 1.5rem",
+      "fontFamily": "Inter",
+      "fontWeight": 700,
+      "textTransform": "uppercase",
+      "letterSpacing": "0.02em",
+      "cursor": "pointer"
+    },
+    "danger": {
+      "background": "var(--dd-deepred)",
+      "color": "#FFFFFF",
+      "border": "1px solid var(--dd-ink)",
+      "borderRadius": "0px",
+      "padding": "0.75rem 1.5rem",
+      "fontFamily": "Inter",
+      "fontWeight": 700,
+      "textTransform": "uppercase",
+      "letterSpacing": "0.02em",
+      "cursor": "pointer"
+    }
+  },
+  "cardStyles": {
+    "base": {
+      "background": "var(--dd-card-bg)",
+      "border": "1px solid var(--dd-ink)",
+      "borderRadius": "0px",
+      "padding": "1.5rem",
+      "boxShadow": "none"
+    },
+    "metric": {
+      "background": "var(--dd-card-bg)",
+      "border": "1px solid var(--dd-ink)",
+      "borderRadius": "0px",
+      "padding": "1rem 1.5rem",
+      "boxShadow": "none",
+      "borderTop": "3px solid var(--dd-orange)"
+    },
+    "alert": {
+      "background": "var(--dd-card-bg)",
+      "border": "1px solid var(--dd-deepred)",
+      "borderRadius": "0px",
+      "padding": "1rem 1.5rem",
+      "boxShadow": "none"
+    }
+  }
+}

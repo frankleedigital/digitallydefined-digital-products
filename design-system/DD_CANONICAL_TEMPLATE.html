@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DigitallyDefined — Template</title>
+
+  <!-- Google Fonts: Inter + DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+
+  <!-- DigitallyDefined Component Library -->
+  <link rel="stylesheet" href="../DD_COMPONENT_LIBRARY.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="dd-brandbar" role="banner">
+    <a href="https://dashboard.digitallydefined.agency"
+       style="display:inline-block; font-family:var(--dd-font-head); font-weight:900; font-size:14px; line-height:1; letter-spacing:-0.04em; text-transform:uppercase; color:#111111; text-decoration:none; border:1px solid #111111; padding:6px 10px; background:#FFFFFF;">
+      DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em>
+    </a>
+    <span class="dd-brandbar-label">Tool Name</span>
+  </header>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero section">
+    <h1 class="hero__title">Your Headline Goes Here</h1>
+    <p class="hero__subtitle">
+      A clear, direct subheadline that explains what this tool does
+      and who it is for. No fluff. No filler. Just the value.
+    </p>
+    <a href="#tool" class="btn btn--primary btn--lg">Start Now &rarr;</a>
+  </section>
+
+  <!-- ===== TOOL CONTAINER (Calculator / Planner) ===== -->
+  <section class="section" id="tool">
+    <div class="container container--calculator">
+      <div class="calculator">
+        <h3>Calculate Your Number</h3>
+        <div class="calculator__input-group">
+          <label class="form-label" for="input-monthly-income">Monthly Income ($)</label>
+          <input type="number" id="input-monthly-income" class="form-input" placeholder="5000">
+          <p class="form-hint">Enter your current monthly income before taxes.</p>
+        </div>
+        <div class="calculator__input-group">
+          <label class="form-label" for="input-savings">Current Savings ($)</label>
+          <input type="number" id="input-savings" class="form-input" placeholder="12000">
+        </div>
+        <button class="btn btn--primary btn--full">Run Calculation</button>
+        <div class="calculator__result">
+          Your Freedom Number: <span class="num" id="result">—</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DASHBOARD CONTAINER ===== -->
+  <section class="section" id="dashboard">
+    <div class="container container--dashboard">
+      <h2>Your Dashboard</h2>
+      <div class="grid grid--4">
+        <div class="widget">
+          <div class="widget__header">
+            <span class="widget__title">Total Revenue</span>
+            <span class="badge badge--orange">Live</span>
+          </div>
+          <div class="widget__value widget__value--highlight num">$48,230</div>
+          <div class="widget__label">This quarter</div>
+        </div>
+        <div class="widget">
+          <div class="widget__header">
+            <span class="widget__title">Active Leads</span>
+            <span class="badge badge--aqua">Tracking</span>
+          </div>
+          <div class="widget__value num">127</div>
+          <div class="widget__label">All channels</div>
+        </div>
+        <div class="widget">
+          <div class="widget__header">
+            <span class="widget__title">Conversion Rate</span>
+            <span class="badge badge--outline">8.4%</span>
+          </div>
+          <div class="widget__value num">8.4%</div>
+          <div class="widget__label">Quiz to Purchase</div>
+        </div>
+        <div class="widget">
+          <div class="widget__header">
+            <span class="widget__title">Churn Risk</span>
+            <span class="badge badge--red">Alert</span>
+          </div>
+          <div class="widget__value num">3</div>
+          <div class="widget__label">Customers at risk</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WORKBOOK SECTION ===== -->
+  <section class="section" id="workbook">
+    <div class="container container--workbook">
+      <h2>Your Action Plan</h2>
+      <div class="workbook-section">
+        <div class="workbook-section__number">Step 01</div>
+        <h4>Define Your Number</h4>
+        <p>Start by identifying your freedom number. This is the exact dollar
+           amount you need in monthly passive income to quit trading time for money.</p>
+      </div>
+      <div class="workbook-section">
+        <div class="workbook-section__number">Step 02</div>
+        <h4>Build Your Stack</h4>
+        <p>Choose your digital assets. Websites, email lists, and content
+           engines are the three pillars of faceless income.</p>
+      </div>
+      <div class="workbook-section">
+        <div class="workbook-section__number">Step 03</div>
+        <h4>Automate &amp; Scale</h4>
+        <p>Wire your systems together. Your digital real estate should earn
+           while you sleep. That is the entire point.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA SECTION ===== -->
+  <section class="cta-banner">
+    <h2 class="cta-banner__title">Stop Renting. Start Building.</h2>
+    <p class="cta-banner__text">
+      Your digital real estate is waiting. The question is not whether
+      you should build it. The question is when.
+    </p>
+    <a href="/quiz" class="btn btn--primary btn--lg">Take The 5-Minute Quiz &rarr;</a>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer style="padding: var(--dd-space-2xl) 0; text-align: center;">
+    <div style="font-family:var(--dd-font-head); font-weight:900; font-size:14px; letter-spacing:-0.04em; text-transform:uppercase;">
+      DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em>
+    </div>
+    <p style="font-size:0.75rem; margin-top: var(--dd-space-xs); color:#666666;">
+      &copy; 2026 DigitallyDefined. All rights reserved.
+    </p>
+  </footer>
+
+</body>
+</html>
