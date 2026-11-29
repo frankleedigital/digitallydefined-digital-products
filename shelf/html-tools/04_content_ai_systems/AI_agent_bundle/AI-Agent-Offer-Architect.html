@@ -17,7 +17,7 @@
                         'dd-blue': '#47B7D4',
                         'dd-orange': '#F18B25',
                         'dd-red': '#C20F0A',
-                        'dd-cream': '#FFFCF9',
+                        'dd-cream': '#FFF9FC',
                         'dd-black': '#111111',
                         'dd-text': '#111111',
                     },
@@ -36,13 +36,13 @@
     </script>
 
     <style>
-        body { background-color: #FFFCF9; color: #111111; -webkit-font-smoothing: antialiased; }
+        body { background-color: #FFF9FC; color: #111111; -webkit-font-smoothing: antialiased; }
 
         .in-input {
             width: 100%; background: #fff; border: 1px solid #111111; padding: 0.5rem 0.6rem;
-            font-family:'DM Sans', sans-serif; font-size: 0.9rem; border-radius: 0; transition: all 0.2s ease;
+            font-family:'DM Sans', sans-serif; font-size: 0.9rem; border-radius:0px transition: all 0.2s ease;
         }
-        .in-input:focus { outline: none; background-color: #FFFCF9; box-shadow: none; }
+        .in-input:focus { outline: none; background-color: #FFF9FC; box-shadow:none}
         .in-input::placeholder { color: #5F5F5F; }
 
         .section-header {
@@ -63,8 +63,7 @@
 
         .badge {
             padding: 0.28rem 0.5rem; font-size: 0.66rem; font-weight: 700; display: inline-block; border: 1px solid #111111;
-            text-transform: uppercase; letter-spacing: 0.04em; box-shadow: none;
-            font-family:'Inter', sans-serif; width: fit-content;
+            text-transform: uppercase; letter-spacing: 0.04em; box-shadow:none; width: fit-content;
         }
         .badge-pass { background-color: #47B7D4; color: #111111; }
         .badge-mid { background-color: #F18B25; color: #111111; }
@@ -84,20 +83,20 @@
         .example-callout button {
             background: #fff; border: 1px solid #111111; padding: 0.15rem 0.4rem;
             font-family:'Inter', sans-serif; font-weight: 700; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.03em;
-            box-shadow: none; cursor: pointer;
+            box-shadow:none;
         }
 
         .tab-content { display: none; }
         .tab-content.active { display: block; animation: sharpFade 0.2s ease-in-out; }
         @keyframes sharpFade { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
 
-        .out-card { background: #fff; border: 1px solid #111111; box-shadow: none; }
+        .out-card { background: #fff; border: 1px solid #111111; box-shadow:none}
         .out-val { font-family:'DM Sans', sans-serif; font-weight: 700; color: #111; }
         .out-muted { color: #5F5F5F; }
         .kv { display: grid; grid-template-columns: 150px 1fr; gap: 0; }
         .kv > div:nth-child(odd) {
             font-family:'Inter', sans-serif; font-weight: 700; font-size: 0.68rem; text-transform: uppercase;
-            letter-spacing: 0.04em; background: #FFFCF9; padding: 0.5rem 0.6rem; border: 1px solid #111111;
+            letter-spacing: 0.04em; background: #FFF9FC; padding: 0.5rem 0.6rem; border: 1px solid #111111;
         }
         .kv > div:nth-child(even) {
             font-family:'DM Sans', sans-serif; font-size: 0.85rem; padding: 0.5rem 0.6rem; border: 1px solid #111111; background: #fff;
@@ -106,11 +105,11 @@
         .boil { background: #111111; color: #fff; }
 
         #toast { }
-        .toast-box { background: #fff; border: 1px solid #111111; padding: 0.75rem 1rem; box-shadow: none; max-width: 22rem; }
+        .toast-box { background: #fff; border: 1px solid #111111; padding: 0.75rem 1rem; box-shadow:none; }
     </style>
 <style id="dd-brand-standard">
 /* ============================================================================
-   DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em> — Official Brand Standard v2.0
+   DIGITALLY DEFINED — Official Brand Standard v2.0
    Source of truth for every digital product. See brand/README.md.
    Inlined into each product's <style id="dd-brand-standard"> by
    scripts/apply_brand.py — do not hand-edit the copies.
@@ -132,7 +131,7 @@
   --dd-red:    #C20F0A !important;   /* IMPORTANT — alerts, security, critical only  */
 
   /* ── 2. Surfaces ────────────────────────────────────────────────────── */
-  --dd-bg:             #FFFCF9 !important;  /* page */
+  --dd-bg:             #FFF9FC !important;  /* page */
   --dd-card:           #FFFFFF !important;  /* card / panel face */
   --dd-panel:          #FFFAF5 !important;  /* inset well */
   --dd-dark:           #111111 !important;  /* brutal-dark block */
@@ -225,9 +224,8 @@
 *,
 *::before,
 *::after {
-  border-radius: 0px !important;
-  box-shadow: none !important;
-  text-shadow: none !important;
+  border-radius:0px !important;
+  box-shadow:none;
 }
 
 /* ── Type system ───────────────────────────────────────────────────────── */
@@ -353,17 +351,16 @@ input:focus, select:focus, textarea:focus, button:focus, a:focus {
 
 </style>
   <style>
-/* ===== DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em> Brand Compliance Sweep — Flat Soft Brutalism ===== */
+/* ===== DIGITALLY DEFINED Brand Compliance Sweep — Flat Soft Brutalism ===== */
 *, *::before, *::after {
-  border-radius: 0 !important;
-  box-shadow: none !important;
-  background-image: none !important;
+  border-radius:0px !important;
+  box-shadow:none;
 }
-[style] { box-shadow: none !important; }
+[style] { box-shadow:none}
   </style>
 </head>
 <body class="min-h-screen p-4 md:p-8 font-dmsans selection:bg-dd-blue selection:text-white">
-<header class="dd-brandbar" role="banner"><a href="https://dashboard.digitallydefined.agency" class="dd-brandmark" style="border: 1px solid #111111; padding: 6px 10px; background: #FFFFFF; display: inline-block; text-decoration: none;">DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em></a><span class="dd-brandbar-label">DIGITAL PRODUCT SUITE</span></header>
+<header class="dd-brandbar" role="banner"><a href="https://dashboard.digitallydefined.agency" class="dd-brandmark" style="border:1px solid #111111;padding:6px 10px;background:#FFFFFF;display:inline-block;text-decoration:none;font-family:'Inter',sans-serif;font-weight:900;font-size:14px;line-height:1;letter-spacing:-0.04em;text-transform:uppercase;color:#111111">DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em></a><span class="dd-brandbar-label">DIGITAL PRODUCT SUITE</span></header>
 
 
     <!-- TOAST -->
@@ -632,7 +629,7 @@ input:focus, select:focus, textarea:focus, button:focus, a:focus {
                 <div class="section-header">Step 6 · Offer Generator <span class="ml-2 normal-case font-dmsans text-xs">auto-derived from the niche + scores — editable</span></div>
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-0">
                     <div class="border-t-0 md:border-r border-dd-black">
-                        <div class="bg-[#FFFCF9] border-b border-dd-black p-3"><h3 class="font-inter font-bold uppercase text-sm">Starter</h3></div>
+                        <div class="bg-[#FFF9FC] border-b border-dd-black p-3"><h3 class="font-inter font-bold uppercase text-sm">Starter</h3></div>
                         <div class="p-3 space-y-2 text-sm">
                             <p class="text-[11px] font-inter font-bold uppercase text-gray-500">Deliverables</p>
                             <input data-k="off1_name" class="in-input !border-t-0 !border-x-0 text-sm" placeholder="Offer name">
@@ -765,10 +762,10 @@ input:focus, select:focus, textarea:focus, button:focus, a:focus {
                     <table class="w-full border-collapse">
                         <thead>
                             <tr>
-                                <th class="text-left bg-[#FFFCF9] border border-dd-black px-2 py-2 text-[10px] font-inter font-bold uppercase tracking-widest">Step</th>
-                                <th class="text-left bg-[#FFFCF9] border border-dd-black px-2 py-2 text-[10px] font-inter font-bold uppercase tracking-widest">Metric</th>
-                                <th class="text-right bg-[#FFFCF9] border border-dd-black px-2 py-2 text-[10px] font-inter font-bold uppercase tracking-widest w-24">Score</th>
-                                <th class="text-left bg-[#FFFCF9] border border-dd-black px-2 py-2 text-[10px] font-inter font-bold uppercase tracking-widest">Visual</th>
+                                <th class="text-left bg-[#FFF9FC] border border-dd-black px-2 py-2 text-[10px] font-inter font-bold uppercase tracking-widest">Step</th>
+                                <th class="text-left bg-[#FFF9FC] border border-dd-black px-2 py-2 text-[10px] font-inter font-bold uppercase tracking-widest">Metric</th>
+                                <th class="text-right bg-[#FFF9FC] border border-dd-black px-2 py-2 text-[10px] font-inter font-bold uppercase tracking-widest w-24">Score</th>
+                                <th class="text-left bg-[#FFF9FC] border border-dd-black px-2 py-2 text-[10px] font-inter font-bold uppercase tracking-widest">Visual</th>
                             </tr>
                         </thead>
                         <tbody id="step-breakdown"></tbody>
@@ -806,7 +803,7 @@ input:focus, select:focus, textarea:focus, button:focus, a:focus {
     </div>
 
     <style>
-        .acq { display: flex; flex-direction: column; gap: 0.3rem; border: 1px solid #111111; background: #fff; padding: 0.5rem; box-shadow: none; cursor: pointer; }
+        .acq { display: flex; flex-direction: column; gap: 0.3rem; border: 1px solid #111111; background: #fff; padding: 0.5rem; box-shadow:none; }
         .acq-cb { accent-color: #F18B25; width: 16px; height: 16px; }
         .acq span { font-family:'Inter', sans-serif; font-weight: 700; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.03em; }
         .acq:has(.acq-cb:checked) { background: #FFF0DE; }
@@ -1081,7 +1078,7 @@ input:focus, select:focus, textarea:focus, button:focus, a:focus {
                 .join(', ') || '—';
             const total = Math.round((num('s_rev')+num('s_demand')+num('s_auto')+num('s_sell')+num('s_profit')+num('s_scale'))/6);
             const text =
-`AGENT IDEA BRIEF (DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em> Offer Architect)
+`AGENT IDEA BRIEF (DIGITALLY DEFINED Offer Architect)
 Agent: ${g('in_agent')}
 Problem: ${g('in_problem')}
 Customer: ${g('in_customer')}

@@ -24,13 +24,13 @@
     <style>
         body {
             font-family:'Inter', sans-serif;
-            background-color: #FFFCF9;
+            background-color: #FFF9FC;
             color: #111111;
         }
 
         /* Overriding all rounding for strict brand guidelines */
         * {
-            border-radius: 0px !important;
+            border-radius:0px !important;
         }
 
         /* custom focus states to match brand orange */
@@ -45,7 +45,7 @@
             height: 8px;
         }
         ::-webkit-scrollbar-track {
-            background: #FFFCF9;
+            background: #FFF9FC;
             border-left: 1px solid #111111;
         }
         ::-webkit-scrollbar-thumb {
@@ -76,7 +76,7 @@
             background: #F18B25;
             border: 1px solid #111111;
             cursor: pointer;
-            border-radius: 0;
+            border-radius:0px
         }
     
 /* Hide duplicate logo instances inside page layout (leaving only the top-left brandbar logo active) */
@@ -90,7 +90,7 @@
 <!-- DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em> Brand Standards (Strict 0px Soft-Brutalism) -->
 <style id="dd-brand-standard">
 /* ============================================================================
-   DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em> — Official Brand Standard v2.0
+   DIGITALLY DEFINED — Official Brand Standard v2.0
    Source of truth for every digital product. See brand/README.md.
    Inlined into each product's <style id="dd-brand-standard"> by
    scripts/apply_brand.py — do not hand-edit the copies.
@@ -112,7 +112,7 @@
   --dd-red:    #C20F0A !important;   /* IMPORTANT — alerts, security, critical only  */
 
   /* ── 2. Surfaces ────────────────────────────────────────────────────── */
-  --dd-bg:             #FFFCF9 !important;  /* page */
+  --dd-bg:             #FFF9FC !important;  /* page */
   --dd-card:           #FFFFFF !important;  /* card / panel face */
   --dd-panel:          #FFFAF5 !important;  /* inset well */
   --dd-dark:           #111111 !important;  /* brutal-dark block */
@@ -205,9 +205,8 @@
 *,
 *::before,
 *::after {
-  border-radius: 0px !important;
-  box-shadow: none !important;
-  text-shadow: none !important;
+  border-radius:0px !important;
+  box-shadow:none;
 }
 
 /* ── Type system ───────────────────────────────────────────────────────── */
@@ -333,17 +332,16 @@ input:focus, select:focus, textarea:focus, button:focus, a:focus {
 
 </style>
   <style>
-/* ===== DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em> Brand Compliance Sweep — Flat Soft Brutalism ===== */
+/* ===== DIGITALLY DEFINED Brand Compliance Sweep — Flat Soft Brutalism ===== */
 *, *::before, *::after {
-  border-radius: 0 !important;
-  box-shadow: none !important;
-  background-image: none !important;
+  border-radius:0px !important;
+  box-shadow:none;
 }
-[style] { box-shadow: none !important; }
+[style] { box-shadow:none}
   </style>
 </head>
 <body class="min-h-screen flex flex-col antialiased">
-<header class="dd-brandbar" role="banner"><a href="https://dashboard.digitallydefined.agency" class="dd-brandmark" style="border: 1px solid #111111; padding: 6px 10px; background: #FFFFFF; display: inline-block; text-decoration: none;">DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em></a><span class="dd-brandbar-label">DIGITAL PRODUCT SUITE</span></header>
+<header class="dd-brandbar" role="banner"><a href="https://dashboard.digitallydefined.agency" class="dd-brandmark" style="border:1px solid #111111;padding:6px 10px;background:#FFFFFF;display:inline-block;text-decoration:none;font-family:'Inter',sans-serif;font-weight:900;font-size:14px;line-height:1;letter-spacing:-0.04em;text-transform:uppercase;color:#111111">DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em></a><span class="dd-brandbar-label">DIGITAL PRODUCT SUITE</span></header>
 
 <!-- DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em> Official Header -->
 
@@ -789,17 +787,17 @@ input:focus, select:focus, textarea:focus, button:focus, a:focus {
                 </div>
 
                 <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-4">
-                    <div class="border border-[#111111] p-4 bg-[#FFFCF9]">
+                    <div class="border border-[#111111] p-4 bg-[#FFF9FC]">
                         <span class="block text-[10px] font-black uppercase tracking-wider text-gray-500">Break-Even ROAS</span>
                         <span class="text-3xl font-black text-[#47B7D4]" id="res-roas">0.00</span>
                         <span class="block text-[10px] font-bold text-gray-500 uppercase mt-1">Revenue back per $1 ad</span>
                     </div>
-                    <div class="border border-[#111111] p-4 bg-[#FFFCF9]">
+                    <div class="border border-[#111111] p-4 bg-[#FFF9FC]">
                         <span class="block text-[10px] font-black uppercase tracking-wider text-gray-500">Max Ad Spend To Break Even</span>
                         <span class="text-3xl font-black text-[#111111]" id="res-maxspend">$0</span>
                         <span class="block text-[10px] font-bold text-gray-500 uppercase mt-1">Above this = cash loss</span>
                     </div>
-                    <div class="border border-[#111111] p-4 bg-[#FFFCF9]">
+                    <div class="border border-[#111111] p-4 bg-[#FFF9FC]">
                         <span class="block text-[10px] font-black uppercase tracking-wider text-gray-500">Actual ROAS</span>
                         <span class="text-3xl font-black text-[#111111]" id="res-actual-roas">0.00</span>
                         <span class="block text-[10px] font-bold text-gray-500 uppercase mt-1">From your ad revenue</span>
@@ -850,7 +848,7 @@ input:focus, select:focus, textarea:focus, button:focus, a:focus {
                 </div>
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
-                    <div class="border border-[#111111] p-4 bg-[#FFFCF9]">
+                    <div class="border border-[#111111] p-4 bg-[#FFF9FC]">
                         <span class="block text-[10px] font-black uppercase tracking-wider text-gray-500">Your Leak</span>
                         <span class="text-lg font-black text-[#111111]" id="fn-leak-stage">—</span>
                         <span class="block text-[10px] font-bold text-gray-500 uppercase mt-1" id="fn-leak-pct">—</span>
@@ -877,7 +875,7 @@ input:focus, select:focus, textarea:focus, button:focus, a:focus {
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-4">
                     <!-- 2x2 quadrant grid -->
-                    <div class="border border-[#111111] p-4 bg-[#FFFCF9] relative">
+                    <div class="border border-[#111111] p-4 bg-[#FFF9FC] relative">
                         <span class="block text-[10px] font-black uppercase tracking-wider text-gray-500 mb-3">2×2 Position Matrix</span>
                         <div class="grid grid-cols-2 gap-0 border border-[#111111] relative" style="height: 220px;">
                             <div class="border border-[#111111] p-2 flex flex-col justify-between">
@@ -903,12 +901,12 @@ input:focus, select:focus, textarea:focus, button:focus, a:focus {
 
                     <!-- headroom readout -->
                     <div class="flex flex-col gap-4">
-                        <div class="border border-[#111111] p-4 bg-[#FFFCF9] flex-1">
+                        <div class="border border-[#111111] p-4 bg-[#FFF9FC] flex-1">
                             <span class="block text-[10px] font-black uppercase tracking-wider text-gray-500">Price Growth Headroom</span>
                             <span class="text-3xl font-black text-[#F18B25]" id="pp-headroom">$0</span>
                             <span class="block text-[10px] font-bold text-gray-500 uppercase mt-1" id="pp-headroom-pct">0% of perceived value</span>
                         </div>
-                        <div class="border border-[#111111] p-4 bg-[#FFFCF9] flex-1">
+                        <div class="border border-[#111111] p-4 bg-[#FFF9FC] flex-1">
                             <span class="block text-[10px] font-black uppercase tracking-wider text-gray-500">Your True Hourly Rate</span>
                             <span class="text-2xl font-black text-[#111111]" id="pp-rate">$0/hr</span>
                             <span class="block text-[10px] font-bold text-gray-500 uppercase mt-1" id="pp-rate-note">Owner or employee — the number decides</span>
@@ -930,7 +928,7 @@ input:focus, select:focus, textarea:focus, button:focus, a:focus {
                 </div>
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
-                    <div class="border border-[#111111] p-4 bg-[#FFFCF9]">
+                    <div class="border border-[#111111] p-4 bg-[#FFF9FC]">
                         <span class="block text-[10px] font-black uppercase tracking-wider text-gray-500">Estimated Asset Value</span>
                         <span class="text-3xl font-black text-[#47B7D4]" id="av-value">$0</span>
                         <span class="block text-[10px] font-bold text-gray-500 uppercase mt-1" id="av-value-note">MRR × 12 × multiple</span>
@@ -957,7 +955,7 @@ input:focus, select:focus, textarea:focus, button:focus, a:focus {
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-4">
                     <!-- radial-style score -->
-                    <div class="border border-[#111111] p-4 bg-[#FFFCF9] flex flex-col items-center justify-center">
+                    <div class="border border-[#111111] p-4 bg-[#FFF9FC] flex flex-col items-center justify-center">
                         <span class="block text-[10px] font-black uppercase tracking-wider text-gray-500 mb-2">Composite Score / 100</span>
                         <span class="text-5xl font-black text-[#47B7D4] leading-none" id="ss-score">0</span>
                         <span class="text-xs font-bold uppercase tracking-widest mt-2" id="ss-band">—</span>
@@ -1007,12 +1005,12 @@ input:focus, select:focus, textarea:focus, button:focus, a:focus {
                 </div>
 
                 <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-4">
-                    <div class="border border-[#111111] p-4 bg-[#FFFCF9]">
+                    <div class="border border-[#111111] p-4 bg-[#FFF9FC]">
                         <span class="block text-[10px] font-black uppercase tracking-wider text-gray-500">Value of Time Reclaimed</span>
                         <span class="text-2xl font-black text-[#47B7D4]" id="am-value">$0</span>
                         <span class="block text-[10px] font-bold text-gray-500 uppercase mt-1" id="am-value-note">per week</span>
                     </div>
-                    <div class="border border-[#111111] p-4 bg-[#FFFCF9]">
+                    <div class="border border-[#111111] p-4 bg-[#FFF9FC]">
                         <span class="block text-[10px] font-black uppercase tracking-wider text-gray-500">Monthly Automation Value</span>
                         <span class="text-2xl font-black text-[#111111]" id="am-monthly">$0</span>
                         <span class="block text-[10px] font-bold text-gray-500 uppercase mt-1">what your system buys back</span>
@@ -1038,12 +1036,12 @@ input:focus, select:focus, textarea:focus, button:focus, a:focus {
                 </div>
 
                 <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-4">
-                    <div class="border border-[#111111] p-4 bg-[#FFFCF9]">
+                    <div class="border border-[#111111] p-4 bg-[#FFF9FC]">
                         <span class="block text-[10px] font-black uppercase tracking-wider text-gray-500">Monthly Rerun Revenue</span>
                         <span class="text-2xl font-black text-[#F18B25]" id="rr-revenue">$0</span>
                         <span class="block text-[10px] font-bold text-gray-500 uppercase mt-1">repeats you've already earned</span>
                     </div>
-                    <div class="border border-[#111111] p-4 bg-[#FFFCF9]">
+                    <div class="border border-[#111111] p-4 bg-[#FFF9FC]">
                         <span class="block text-[10px] font-black uppercase tracking-wider text-gray-500">Loyalty Rate</span>
                         <span class="text-2xl font-black text-[#111111]" id="rr-loyal">0%</span>
                         <span class="block text-[10px] font-bold text-gray-500 uppercase mt-1">customers who come back</span>
@@ -1069,7 +1067,7 @@ input:focus, select:focus, textarea:focus, button:focus, a:focus {
                 </div>
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-4">
-                    <div class="border border-[#111111] p-4 bg-[#FFFCF9] flex flex-col items-center justify-center">
+                    <div class="border border-[#111111] p-4 bg-[#FFF9FC] flex flex-col items-center justify-center">
                         <span class="block text-[10px] font-black uppercase tracking-wider text-gray-500 mb-2">Composite Authority / 100</span>
                         <span class="text-5xl font-black text-[#C20F0A] leading-none" id="ai-score">0</span>
                         <span class="text-xs font-bold uppercase tracking-widest mt-2" id="ai-band">—</span>
@@ -1112,12 +1110,12 @@ input:focus, select:focus, textarea:focus, button:focus, a:focus {
                 </div>
 
                 <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-4">
-                    <div class="border border-[#111111] p-4 bg-[#FFFCF9]">
+                    <div class="border border-[#111111] p-4 bg-[#FFF9FC]">
                         <span class="block text-[10px] font-black uppercase tracking-wider text-gray-500">Runway</span>
                         <span class="text-2xl font-black text-[#111111]" id="er-runway-out">0 mo</span>
                         <span class="block text-[10px] font-bold text-gray-500 uppercase mt-1">cash to keep the lights on</span>
                     </div>
-                    <div class="border border-[#111111] p-4 bg-[#FFFCF9]">
+                    <div class="border border-[#111111] p-4 bg-[#FFF9FC]">
                         <span class="block text-[10px] font-black uppercase tracking-wider text-gray-500">Owner Load</span>
                         <span class="text-2xl font-black text-[#111111]" id="er-load-out">0 hrs</span>
                         <span class="block text-[10px] font-bold text-gray-500 uppercase mt-1" id="er-load-note">you are the bottleneck</span>
@@ -1143,7 +1141,7 @@ input:focus, select:focus, textarea:focus, button:focus, a:focus {
                 </div>
 
                 <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-4">
-                    <div class="border border-[#111111] p-4 bg-[#FFFCF9]">
+                    <div class="border border-[#111111] p-4 bg-[#FFF9FC]">
                         <span class="block text-[10px] font-black uppercase tracking-wider text-gray-500">Passive Ratio</span>
                         <span class="text-2xl font-black text-[#47B7D4]" id="ly-ratio">0%</span>
                         <span class="block text-[10px] font-bold text-gray-500 uppercase mt-1">income that runs without you</span>
@@ -1167,13 +1165,13 @@ input:focus, select:focus, textarea:focus, button:focus, a:focus {
             </div>
 
             <!-- CTA STRIP -->
-            <div class="border-2 border-[#111111] bg-[#111111] text-[#FFFCF9] p-6 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <div class="border-2 border-[#111111] bg-[#111111] text-[#FFF9FC] p-6 flex flex-col sm:flex-row justify-between items-center gap-4">
                 <div>
                     <span class="text-[10px] font-black uppercase tracking-widest text-[#F18B25] block mb-1">THE NEXT STEP</span>
                     <h3 class="text-lg sm:text-xl font-black uppercase tracking-tight m-0">Know Your Numbers. Own The System.</h3>
                 </div>
                 <button onclick="ctaClick()"
-                        class="bg-[#F18B25] hover:bg-[#FFFCF9] hover:text-[#111111] text-[#111111] font-black uppercase text-sm py-3 px-6 border border-[#F18B25] hover:border-[#111111] transition-colors">
+                        class="bg-[#F18B25] hover:bg-[#FFF9FC] hover:text-[#111111] text-[#111111] font-black uppercase text-sm py-3 px-6 border border-[#F18B25] hover:border-[#111111] transition-colors">
                     Get The Full Cash Sovereignty System
                 </button>
             </div>

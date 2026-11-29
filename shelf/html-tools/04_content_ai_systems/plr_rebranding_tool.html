@@ -11,7 +11,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/fonts/dm-sans@latest/latin-500-normal.css">
 <style>
 :root{
-  --bg:#FFFCF9;
+  --bg:#FFF9FC;
   --text:#2D3748;
   --frame:#000000;
   --primary:#47B7D4;
@@ -19,8 +19,8 @@
   --tertiary:#c20f0a;
   --white:#FFFFFF;
 }
-*{box-sizing:border-box;margin:0;padding:0;border-radius:0 !important;}
-body{background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;font-size:16px;line-height:1.6;}
+*{box-sizing:border-box;margin:0;padding:0;border-radius:0px !important;}
+body{background:var(--bg);color:var(--text);font-family:'DM Sans', sans-serif',sans-serif;font-size:16px;line-height:1.6;}
 
 /* LAYOUT CLASSES */
 .dd-page{max-width:1280px;margin:0 auto;padding:3rem 2rem;}
@@ -30,12 +30,12 @@ body{background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;fon
 .dd-card{border:1px solid var(--frame);padding:2.5rem;background:var(--white);}
 .dd-input-group{margin-bottom:1.5rem;}
 .dd-label{display:block;font-family:'Inter',sans-serif;font-weight:700;font-size:0.8rem;text-transform:uppercase;letter-spacing:0.08em;margin-bottom:0.6rem;color:var(--frame);}
-.dd-input,.dd-textarea,.dd-select{width:100%;padding:0.9rem 1rem;border:1px solid var(--frame);background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;font-size:1rem;outline:none;transition:box-shadow 0.15s ease,border-color 0.15s ease;}
-.dd-textarea{resize:vertical;min-height:160px;font-family:'DM Sans',sans-serif;}
-.dd-input:focus,.dd-textarea:focus,.dd-select:focus{border-color:var(--primary);box-shadow:4px 4px 0px var(--frame);}
+.dd-input,.dd-textarea,.dd-select{width:100%;padding:0.9rem 1rem;border:1px solid var(--frame);background:var(--bg);color:var(--text);font-family:'DM Sans', sans-serif',sans-serif;font-size:1rem;outline:none;transition:box-shadow 0.15s ease,border-color 0.15s ease;}
+.dd-textarea{resize:vertical;min-height:160px;font-family:'DM Sans', sans-serif',sans-serif;}
+.dd-input:focus,.dd-textarea:focus,.dd-select:focus{border-color:var(--primary);box-shadow:none}
 .dd-btn{display:inline-block;padding:1.1rem 2.2rem;background:var(--frame);color:var(--white);font-family:'Inter',sans-serif;font-weight:700;font-size:0.95rem;text-transform:uppercase;letter-spacing:0.06em;border:1px solid var(--frame);cursor:pointer;transition:all 0.15s ease;}
-.dd-btn:hover{background:var(--primary);color:var(--frame);box-shadow:4px 4px 0px var(--frame);}
-.dd-btn:active{transform:translate(4px,4px);box-shadow:none;}
+.dd-btn:hover{background:var(--primary);color:var(--frame);box-shadow:none}
+.dd-btn:active{transform:translate(4px,4px);box-shadow:none}
 .dd-btn-secondary{background:var(--white);color:var(--frame);}
 .dd-btn-secondary:hover{background:var(--secondary);color:var(--frame);}
 .dd-btn-ghost{background:transparent;color:var(--frame);}
@@ -84,13 +84,13 @@ p{margin-bottom:1rem;}
 .dd-color-picker-row{display:flex;align-items:center;gap:0.75rem;}
 .dd-color-wrap input[type=color]{width:50px;height:50px;border:1px solid var(--frame);padding:2px;cursor:pointer;background:var(--white);}
 .dd-color-hex-input{flex:1;padding:0.6rem 0.8rem;border:1px solid var(--frame);background:var(--white);font-family:'Inter',sans-serif;font-weight:700;font-size:0.85rem;letter-spacing:0.05em;text-transform:uppercase;outline:none;}
-.dd-color-hex-input:focus{border-color:var(--primary);box-shadow:3px 3px 0px var(--frame);}
+.dd-color-hex-input:focus{border-color:var(--primary);box-shadow:none}
 .dd-color-label{font-family:'Inter',sans-serif;font-weight:700;font-size:0.7rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--text);}
 
 /* GENERATE BUTTON */
 .dd-generate-wrap{text-align:center;padding:1rem 0;}
 .dd-btn-generate{padding:1.5rem 3.5rem;font-size:1.1rem;background:var(--tertiary);color:var(--white);border:1px solid var(--frame);}
-.dd-btn-generate:hover{background:var(--frame);color:var(--white);box-shadow:6px 6px 0px var(--tertiary);}
+.dd-btn-generate:hover{background:var(--frame);color:var(--white);box-shadow:none}
 
 /* OUTPUT */
 .dd-output{display:none;}
@@ -99,7 +99,7 @@ p{margin-bottom:1rem;}
 .dd-stat{padding:1rem;border:1px solid var(--frame);background:var(--bg);text-align:center;}
 .dd-stat-num{font-family:'Inter',sans-serif;font-weight:900;font-size:1.5rem;color:var(--frame);line-height:1;}
 .dd-stat-lbl{font-size:0.7rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--text);margin-top:0.35rem;}
-.dd-preview{border:1px solid var(--frame);padding:2rem;background:var(--white);max-height:600px;overflow-y:auto;font-family:'DM Sans',sans-serif;line-height:1.7;}
+.dd-preview{border:1px solid var(--frame);padding:2rem;background:var(--white);max-height:600px;overflow-y:auto;font-family:'DM Sans', sans-serif',sans-serif;line-height:1.7;}
 .dd-preview h1{font-size:1.75rem;margin:1.5rem 0 1rem;}
 .dd-preview h2{font-size:1.35rem;margin:1.5rem 0 0.75rem;}
 .dd-preview h3{font-size:1.1rem;margin:1.25rem 0 0.5rem;}
@@ -130,17 +130,16 @@ p{margin-bottom:1rem;}
 }
 </style>
   <style>
-/* ===== DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em> Brand Compliance Sweep — Flat Soft Brutalism ===== */
+/* ===== DIGITALLY DEFINED Brand Compliance Sweep — Flat Soft Brutalism ===== */
 *, *::before, *::after {
-  border-radius: 0 !important;
-  box-shadow: none !important;
-  background-image: none !important;
+  border-radius:0px !important;
+  box-shadow:none;
 }
-[style] { box-shadow: none !important; }
+[style] { box-shadow:none}
   </style>
 </head>
 <body>
-<header class="dd-brandbar" role="banner"><a href="https://dashboard.digitallydefined.agency" class="dd-brandmark" style="border: 1px solid #111111; padding: 6px 10px; background: #FFFFFF; display: inline-block; text-decoration: none;">DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em></a><span class="dd-brandbar-label">DIGITAL PRODUCT SUITE</span></header>
+<header class="dd-brandbar" role="banner"><a href="https://dashboard.digitallydefined.agency" class="dd-brandmark" style="border:1px solid #111111;padding:6px 10px;background:#FFFFFF;display:inline-block;text-decoration:none;font-family:'Inter',sans-serif;font-weight:900;font-size:14px;line-height:1;letter-spacing:-0.04em;text-transform:uppercase;color:#111111">DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em></a><span class="dd-brandbar-label">DIGITAL PRODUCT SUITE</span></header>
 
 
 <div class="dd-page">
@@ -518,7 +517,7 @@ function buildGenerateContent(){
 <p>${pick(V.closers)}</p>
 <p>You can keep consuming content that makes you feel productive — or you can build the asset that makes you <em>sovereign</em>. At ${brand}, we don't sell courses. We sell blueprints. And you just got yours.</p>
 ${kwParagraph}
-<p style="margin-top:2rem;padding:1.5rem;border:2px solid var(--frame,#000);background:#FFFCF9;"><strong>Ready to go deeper?</strong> Join the ${brand} inner circle and get the full framework, templates, and community access. Your digital real estate empire starts with a single asset. Build it today.</p>`;
+<p style="margin-top:2rem;padding:1.5rem;border:2px solid var(--frame,#000);background:#FFF9FC;"><strong>Ready to go deeper?</strong> Join the ${brand} inner circle and get the full framework, templates, and community access. Your digital real estate empire starts with a single asset. Build it today.</p>`;
 
   return intro+sections.join('')+cta;
 }

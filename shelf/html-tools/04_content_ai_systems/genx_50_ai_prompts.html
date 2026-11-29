@@ -9,7 +9,7 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Inter:wght@700;800;900&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#FFFCF9;--text:#111111;--frame:#111111;
+  --bg:#FFF9FC;--text:#111111;--frame:#111111;
   --aqua:#47B7D4;--orange:#F18B25;--red:#C20F0A;
   --muted:#5F5F5F;--line:#111111;
 }
@@ -24,15 +24,12 @@ a{color:inherit;text-decoration:none}
 .dd-section{margin-bottom:56px}
 .dd-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:20px}
 .dd-grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-.dd-card{background:#fff;border:1px solid var(--frame);border-radius:0;padding:28px}
+.dd-card{background:#fff;border:1px solid var(--frame);border-radius:0px
 .dd-input-group{display:flex;flex-direction:column;gap:6px}
 .dd-label{font-family:'Inter', sans-serif;font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--text)}
-.dd-input{font-family:'DM Sans', sans-serif;font-size:15px;padding:13px 16px;border:1px solid var(--frame);border-radius:0;background:#fff;color:var(--text);outline:none;transition:box-shadow .1s}
-.dd-input:focus{box-shadow: none}
-.dd-btn{font-family:'Inter', sans-serif;font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.06em;padding:13px 20px;border:1px solid var(--frame);border-radius:0;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:transform .1s,box-shadow .1s;background:#fff;color:var(--text);line-height:1}
-.dd-btn:hover{transform:translate(-2px,-2px);box-shadow: none}
-.dd-btn:active{transform:translate(0);box-shadow:none}
-.dd-btn--primary{background:var(--aqua);color:#fff;border-color:var(--aqua)}
+.dd-input{font-family:'DM Sans', sans-serif;font-size:15px;padding:13px 16px;border:1px solid var(--frame);border-radius:0px .1s}
+.dd-input:focus{box-shadow:none;font-size:13px;text-transform:uppercase;letter-spacing:.06em;padding:13px 20px;border:1px solid var(--frame);border-radius:0px .1s,box-shadow .1s;background:#fff;color:var(--text);line-height:1}
+.dd-btn:hover{transform:translate(-2px,-2px);box-shadow:none;border-color:var(--aqua)}
 .dd-btn--secondary{background:var(--orange);color:#fff;border-color:var(--orange)}
 .dd-btn--dark{background:var(--frame);color:#fff}
 .dd-btn--sm{padding:9px 14px;font-size:11px}
@@ -82,7 +79,7 @@ a{color:inherit;text-decoration:none}
 .dd-toolbar{display:flex;gap:16px;align-items:end;flex-wrap:wrap;padding:20px;border:1px solid var(--frame);background:#fff;margin-bottom:20px}
 .dd-toolbar .dd-input-group{flex:1;min-width:220px}
 .dd-filters{display:flex;gap:6px;flex-wrap:wrap}
-.dd-filter{font-family:'Inter', sans-serif;font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:.05em;padding:9px 12px;border:1px solid var(--frame);background:#fff;color:var(--text);cursor:pointer;border-radius:0;transition:all .1s}
+.dd-filter{font-family:'Inter', sans-serif;font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:.05em;padding:9px 12px;border:1px solid var(--frame);background:#fff;color:var(--text);cursor:pointer;border-radius:0px .1s}
 .dd-filter:hover{background:var(--bg)}
 .dd-filter.active{background:var(--frame);color:#fff}
 
@@ -99,8 +96,7 @@ a{color:inherit;text-decoration:none}
 /* ===== PROMPT CARDS ===== */
 .dd-prompts{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
 .dd-prompt{background:#fff;border:1px solid var(--frame);padding:22px;display:flex;flex-direction:column;gap:12px;position:relative;transition:transform .1s,box-shadow .1s}
-.dd-prompt:hover{transform:translate(-2px,-2px);box-shadow: none}
-.dd-prompt-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.dd-prompt:hover{transform:translate(-2px,-2px);box-shadow:none;align-items:flex-start;gap:10px}
 .dd-prompt-badge{font-family:'Inter', sans-serif;font-weight:900;font-size:12px;padding:3px 9px;border:1px solid var(--frame);letter-spacing:.04em;flex-shrink:0}
 .dd-prompt-badge.s1{background:var(--aqua);color:#fff;border-color:var(--aqua)}
 .dd-prompt-badge.s2{background:var(--orange);color:#fff;border-color:var(--orange)}
@@ -128,8 +124,7 @@ a{color:inherit;text-decoration:none}
 .dd-modal-body{padding:24px;overflow-y:auto;flex:1}
 .dd-modal-body p{font-size:14px;color:var(--muted);margin-bottom:14px}
 .dd-modal-body textarea{width:100%;min-height:260px;font-family:'DM Sans', sans-serif;font-size:14px;line-height:1.65;padding:16px;border:1px solid var(--frame);background:#fff;resize:vertical;outline:none;color:var(--text)}
-.dd-modal-body textarea:focus{box-shadow: none}
-.dd-modal-foot{display:flex;gap:10px;padding:16px 24px;border-top:1px solid var(--frame);background:#fff}
+.dd-modal-body textarea:focus{box-shadow:none;padding:16px 24px;border-top:1px solid var(--frame);background:#fff}
 
 /* ===== CTA ===== */
 .dd-cta{padding:52px 36px;border:1px solid var(--frame);background:var(--frame);color:#fff;text-align:center}
@@ -180,7 +175,7 @@ a{color:inherit;text-decoration:none}
 <!-- DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em> Brand Standards (Strict 0px Soft-Brutalism) -->
 <style id="dd-brand-standard">
 /* ============================================================================
-   DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em> — Official Brand Standard v2.0
+   DIGITALLY DEFINED — Official Brand Standard v2.0
    Source of truth for every digital product. See brand/README.md.
    Inlined into each product's <style id="dd-brand-standard"> by
    scripts/apply_brand.py — do not hand-edit the copies.
@@ -202,7 +197,7 @@ a{color:inherit;text-decoration:none}
   --dd-red:    #C20F0A !important;   /* IMPORTANT — alerts, security, critical only  */
 
   /* ── 2. Surfaces ────────────────────────────────────────────────────── */
-  --dd-bg:             #FFFCF9 !important;  /* page */
+  --dd-bg:             #FFF9FC !important;  /* page */
   --dd-card:           #FFFFFF !important;  /* card / panel face */
   --dd-panel:          #FFFAF5 !important;  /* inset well */
   --dd-dark:           #111111 !important;  /* brutal-dark block */
@@ -295,9 +290,8 @@ a{color:inherit;text-decoration:none}
 *,
 *::before,
 *::after {
-  border-radius: 0px !important;
-  box-shadow: none !important;
-  text-shadow: none !important;
+  border-radius:0px !important;
+  box-shadow:none;
 }
 
 /* ── Type system ───────────────────────────────────────────────────────── */
@@ -423,33 +417,22 @@ input:focus, select:focus, textarea:focus, button:focus, a:focus {
 
 </style>
   <style>
-/* ===== DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em> Brand Compliance Sweep — Flat Soft Brutalism ===== */
+/* ===== DIGITALLY DEFINED Brand Compliance Sweep — Flat Soft Brutalism ===== */
 *, *::before, *::after {
-  border-radius: 0 !important;
-  box-shadow: none !important;
-  background-image: none !important;
+  border-radius:0px !important;
+  box-shadow:none;
 }
-[style] { box-shadow: none !important; }
+[style] { box-shadow:none}
   </style>
 </head>
 <body>
-<header class="dd-brandbar" role="banner"><a href="https://dashboard.digitallydefined.agency" class="dd-brandmark" style="border: 1px solid #111111; padding: 6px 10px; background: #FFFFFF; display: inline-block; text-decoration: none;">DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em></a><span class="dd-brandbar-label">DIGITAL PRODUCT SUITE</span></header>
+<header class="dd-brandbar" role="banner"><a href="https://dashboard.digitallydefined.agency" class="dd-brandmark" style="border:1px solid #111111;padding:6px 10px;background:#FFFFFF;display:inline-block;text-decoration:none;font-family:'Inter',sans-serif;font-weight:900;font-size:14px;line-height:1;letter-spacing:-0.04em;text-transform:uppercase;color:#111111">DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em></a><span class="dd-brandbar-label">DIGITAL PRODUCT SUITE</span></header>
 
 
 
 <div class="dd-page">
 
-  <!-- TOPBAR -->
-  <div class="dd-topbar">
-    <nav class="dd-topnav">
-      <a href="#how">How to Use</a>
-      <a href="#prompts">Prompts</a>
-      <a href="#community">Community</a>
-    </nav>
-    <a href="#community" class="dd-btn dd-btn--primary dd-btn--sm">Join the Circle →</a>
-  </div>
-
-  <!-- HERO -->
+  <!-- TOPBAR --><!-- HERO -->
   <section class="dd-section dd-hero">
     <div class="dd-hero-main">
       <span class="dd-eyebrow">The Prompt Vault · v1.0</span>
@@ -545,7 +528,7 @@ input:focus, select:focus, textarea:focus, button:focus, a:focus {
         AI Prompt Vault Updates
       </div>
     </div>
-    <a href="https://DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em>.online" target="_blank" class="dd-btn dd-btn--primary dd-btn--lg">Claim Your Seat in the Inner Circle →</a>
+    <a href="https://shop.digitallydefined<em style="color:#F18B25;font-style:italic">DEFINED</em>.online" target="_blank" class="dd-btn dd-btn--primary dd-btn--lg">Claim Your Seat in the Inner Circle →</a>
   </section>
 
   <!-- FOOTER -->

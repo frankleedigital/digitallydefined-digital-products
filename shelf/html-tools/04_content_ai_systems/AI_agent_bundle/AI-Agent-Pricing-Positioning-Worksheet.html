@@ -17,7 +17,7 @@
                         'dd-blue': '#47B7D4',
                         'dd-orange': '#F18B25',
                         'dd-red': '#C20F0A',
-                        'dd-cream': '#FFFCF9',
+                        'dd-cream': '#FFF9FC',
                         'dd-black': '#111111',
                         'dd-text': '#111111',
                     },
@@ -36,7 +36,7 @@
     </script>
 
     <style>
-        body { background-color: #FFFCF9; color: #111111; -webkit-font-smoothing: antialiased; }
+        body { background-color: #FFF9FC; color: #111111; -webkit-font-smoothing: antialiased; }
 
         .ws-input {
             width: 100%;
@@ -46,9 +46,9 @@
             font-family:'DM Sans', sans-serif;
             font-size: 0.9rem;
             transition: all 0.2s ease;
-            border-radius: 0;
+            border-radius:0px
         }
-        .ws-input:focus { outline: none; background-color: #FFFCF9; box-shadow: none; }
+        .ws-input:focus { outline: none; background-color: #FFF9FC; box-shadow:none}
         .ws-input::placeholder { color: #5F5F5F; }
 
         .ws-calc-input {
@@ -59,9 +59,9 @@
             padding: 0.45rem 0.6rem;
             font-family:'DM Sans', sans-serif;
             font-weight: 700;
-            border-radius: 0;
+            border-radius:0px
         }
-        .ws-calc-input:focus { outline: none; background-color: #fff; box-shadow: none; }
+        .ws-calc-input:focus { outline: none; background-color: #fff; box-shadow:none}
         .ws-calc-input::-webkit-outer-spin-button, .ws-calc-input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
 
         .section-header {
@@ -118,8 +118,7 @@
             display: inline-block;
             border: 1px solid #111111;
             text-transform: uppercase;
-            box-shadow: none;
-            font-family:'Inter', sans-serif;
+            box-shadow:none;
             letter-spacing: 0.04em;
             width: fit-content;
         }
@@ -127,9 +126,9 @@
         .badge-fail { background-color: #C20F0A; color: #fff; }
         .badge-idle { background-color: #fff; color: #111111; }
 
-        .tier-card { background: #fff; border: 1px solid #111111; box-shadow: none; }
+        .tier-card { background: #fff; border: 1px solid #111111; box-shadow:none}
         .tier-card input { width: 100%; border: none; border-bottom: 1px solid #111111; background: transparent; padding: 0.35rem 0.2rem; font-family:'DM Sans', sans-serif; font-size: 0.85rem; }
-        .tier-card input:focus { outline: none; background-color: #FFFCF9; }
+        .tier-card input:focus { outline: none; background-color: #FFF9FC; }
 
         .tab-content { display: none; }
         .tab-content.active { display: block; animation: sharpFade 0.2s ease-in-out; }
@@ -137,7 +136,7 @@
     </style>
 <style id="dd-brand-standard">
 /* ============================================================================
-   DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em> — Official Brand Standard v2.0
+   DIGITALLY DEFINED — Official Brand Standard v2.0
    Source of truth for every digital product. See brand/README.md.
    Inlined into each product's <style id="dd-brand-standard"> by
    scripts/apply_brand.py — do not hand-edit the copies.
@@ -159,7 +158,7 @@
   --dd-red:    #C20F0A !important;   /* IMPORTANT — alerts, security, critical only  */
 
   /* ── 2. Surfaces ────────────────────────────────────────────────────── */
-  --dd-bg:             #FFFCF9 !important;  /* page */
+  --dd-bg:             #FFF9FC !important;  /* page */
   --dd-card:           #FFFFFF !important;  /* card / panel face */
   --dd-panel:          #FFFAF5 !important;  /* inset well */
   --dd-dark:           #111111 !important;  /* brutal-dark block */
@@ -252,9 +251,8 @@
 *,
 *::before,
 *::after {
-  border-radius: 0px !important;
-  box-shadow: none !important;
-  text-shadow: none !important;
+  border-radius:0px !important;
+  box-shadow:none;
 }
 
 /* ── Type system ───────────────────────────────────────────────────────── */
@@ -380,17 +378,16 @@ input:focus, select:focus, textarea:focus, button:focus, a:focus {
 
 </style>
   <style>
-/* ===== DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em> Brand Compliance Sweep — Flat Soft Brutalism ===== */
+/* ===== DIGITALLY DEFINED Brand Compliance Sweep — Flat Soft Brutalism ===== */
 *, *::before, *::after {
-  border-radius: 0 !important;
-  box-shadow: none !important;
-  background-image: none !important;
+  border-radius:0px !important;
+  box-shadow:none;
 }
-[style] { box-shadow: none !important; }
+[style] { box-shadow:none}
   </style>
 </head>
 <body class="min-h-screen p-4 md:p-6 font-dmsans selection:bg-dd-blue selection:text-white">
-<header class="dd-brandbar" role="banner"><a href="https://dashboard.digitallydefined.agency" class="dd-brandmark" style="border: 1px solid #111111; padding: 6px 10px; background: #FFFFFF; display: inline-block; text-decoration: none;">DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em></a><span class="dd-brandbar-label">DIGITAL PRODUCT SUITE</span></header>
+<header class="dd-brandbar" role="banner"><a href="https://dashboard.digitallydefined.agency" class="dd-brandmark" style="border:1px solid #111111;padding:6px 10px;background:#FFFFFF;display:inline-block;text-decoration:none;font-family:'Inter',sans-serif;font-weight:900;font-size:14px;line-height:1;letter-spacing:-0.04em;text-transform:uppercase;color:#111111">DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em></a><span class="dd-brandbar-label">DIGITAL PRODUCT SUITE</span></header>
 
 
     <!-- Toast -->
@@ -506,7 +503,7 @@ input:focus, select:focus, textarea:focus, button:focus, a:focus {
             <div class="bg-white border border-dd-black shadow-brutal overflow-hidden">
                 <div class="section-header"><h2><span class="w-3 h-3 bg-dd-orange inline-block border border-dd-black"></span> Positioning</h2><span class="text-xs font-dmsans normal-case">the story + proof</span></div>
 
-                <div class="bg-[#FFFCF9] border-b border-dd-black p-4">
+                <div class="bg-[#FFF9FC] border-b border-dd-black p-4">
                     <p class="text-xs font-inter font-bold uppercase tracking-wide mb-2">Positioning Statement (fill in the blanks)</p>
                     <p class="text-sm font-dmsans leading-relaxed">
                         We help
@@ -637,7 +634,7 @@ input:focus, select:focus, textarea:focus, button:focus, a:focus {
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-0">
                     <!-- Starter -->
                     <div class="tier-card border-t-0 border-b-0 md:border-r">
-                        <div class="bg-[#FFFCF9] border-b border-dd-black p-3"><h3 class="font-inter font-bold uppercase tracking-wide text-sm">Starter</h3></div>
+                        <div class="bg-[#FFF9FC] border-b border-dd-black p-3"><h3 class="font-inter font-bold uppercase tracking-wide text-sm">Starter</h3></div>
                         <div class="p-3 space-y-2">
                             <input data-k="p1_desc" placeholder="Description">
                             <input data-k="p1_included" placeholder="What's included">
@@ -756,7 +753,7 @@ input:focus, select:focus, textarea:focus, button:focus, a:focus {
         // Inline input styling (positioning statement)
         document.querySelectorAll('input').forEach(i => {
             if (i.classList.contains('ws-inline')) {
-                i.style.cssText = "border:1px solid #111111;border-radius:0;background:#FFF0DE;font-family:'DM Sans', sans-serif;font-weight:700;font-size:0.85rem;";
+                i.style.cssText = "border:1px solid #111111;border-radius:0px Sans', sans-serif;font-weight:700;font-size:0.85rem;";
             }
         });
 

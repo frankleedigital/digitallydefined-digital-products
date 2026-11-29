@@ -12,11 +12,11 @@
   box-sizing: border-box;
   margin: 0;
   padding: 0;
-  border-radius: 0px !important;
+  border-radius:0px !important;
 }
 
 :root {
-  --bg: #FFFCF9;
+  --bg: #FFF9FC;
   --card: #FFFFFF;
   --panel: #FFFAF5;
   --text: #111111;
@@ -25,7 +25,7 @@
   --or: #F18B25;
   --bl: #47B7D4;
   --rd: #8B1A0A;
-  --gr: #2A9D5C;
+  --gr: #47B7D4;
   --yl: #F18B25;
   --dk: #111111;
   --bdr: 1px solid #111111;
@@ -38,9 +38,9 @@ html {
 
 body {
   min-height: 100dvh;
-  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: ''DM Sans', sans-serif', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 16px;
-  background-color: #FFFCF9;
+  background-color: #FFF9FC;
   color: #111111;
   line-height: 1.5;
 }
@@ -97,7 +97,7 @@ nav {
   letter-spacing: -0.04em;
   line-height: 1;
   border: var(--bdr);
-  background: #FFFCF9;
+  background: #FFF9FC;
   padding: 0.5rem 0.75rem;
 }
 
@@ -242,7 +242,7 @@ nav {
 
 .mode-desc {
   font-size: 0.85rem;
-  color: #4B5563;
+  color: #111111;
   margin-top: 0.4rem;
   line-height: 1.5;
 }
@@ -408,7 +408,7 @@ input[type="range"] {
   width: 100%;
   height: 10px;
   border: var(--bdr);
-  background: #F3F4F6;
+  background: #FFF9FC;
   cursor: pointer;
   outline: none;
 }
@@ -433,7 +433,7 @@ input[type="range"]::-webkit-slider-thumb {
 }
 
 .autofill.ok {
-  color: #2A9D5C;
+  color: #47B7D4;
 }
 
 /* Goldmine Banner */
@@ -573,7 +573,7 @@ input[type="range"]::-webkit-slider-thumb {
 
 .sub {
   font-size: 0.8rem;
-  color: #4B5563;
+  color: #111111;
 }
 
 /* Visual Scorecard */
@@ -601,7 +601,7 @@ input[type="range"]::-webkit-slider-thumb {
 .sb-track {
   width: 100%;
   height: 10px;
-  background: #F3F4F6;
+  background: #FFF9FC;
   border: var(--bdr);
 }
 
@@ -659,7 +659,7 @@ input[type="range"]::-webkit-slider-thumb {
 
 .ms {
   font-size: 0.75rem;
-  color: #4B5563;
+  color: #111111;
 }
 
 /* 3-Scenario Content ROI */
@@ -718,7 +718,7 @@ input[type="range"]::-webkit-slider-thumb {
 
 .roi-sub {
   font-size: 0.7rem;
-  color: #4B5563;
+  color: #111111;
 }
 
 /* Market Viability Verdict Box */
@@ -746,7 +746,7 @@ input[type="range"]::-webkit-slider-thumb {
 
 .vb {
   font-size: 0.88rem;
-  color: #374151;
+  color: #111111;
   line-height: 1.6;
 }
 
@@ -911,17 +911,16 @@ footer a {
 }
 </style>
   <style>
-/* ===== DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em> Brand Compliance Sweep — Flat Soft Brutalism ===== */
+/* ===== DIGITALLY DEFINED Brand Compliance Sweep — Flat Soft Brutalism ===== */
 *, *::before, *::after {
-  border-radius: 0 !important;
-  box-shadow: none !important;
-  background-image: none !important;
+  border-radius:0px !important;
+  box-shadow:none;
 }
-[style] { box-shadow: none !important; }
+[style] { box-shadow:none}
   </style>
 </head>
 <body>
-<header class="dd-brandbar" role="banner"><a href="https://dashboard.digitallydefined.agency" class="dd-brandmark" style="border: 1px solid #111111; padding: 6px 10px; background: #FFFFFF; display: inline-block; text-decoration: none;">DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em></a><span class="dd-brandbar-label">DIGITAL PRODUCT SUITE</span></header>
+<header class="dd-brandbar" role="banner"><a href="https://dashboard.digitallydefined.agency" class="dd-brandmark" style="border:1px solid #111111;padding:6px 10px;background:#FFFFFF;display:inline-block;text-decoration:none;font-family:'Inter',sans-serif;font-weight:900;font-size:14px;line-height:1;letter-spacing:-0.04em;text-transform:uppercase;color:#111111">DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em></a><span class="dd-brandbar-label">DIGITAL PRODUCT SUITE</span></header>
 
 <div class="wrap">
   
@@ -1181,7 +1180,7 @@ footer a {
   </div>
 </div>
 
-<footer>&copy; 2026 <a href="https://DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em>.store" target="_blank" rel="noopener noreferrer">DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em></a> &mdash; Digital Real Estate Group &mdash; All Rights Reserved</footer>
+<footer>&copy; 2026 <a href="https://shop.digitallydefined.store" target="_blank" rel="noopener noreferrer">DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em></a> &mdash; Digital Real Estate Group &mdash; All Rights Reserved</footer>
 
 <script>
 const PRODUCTS = [
@@ -1479,7 +1478,7 @@ function recalc() {
   const scorecardItems = [
     { label: "Search Volume Score", pct: Math.round((searchVolScore / 20) * 100), color: "#47B7D4" },
     { label: "Commission Score", pct: Math.round(((commissionScore + epcScore) / 35) * 100), color: "#F18B25" },
-    { label: "Competition Score (Ease)", pct: compEasePct, color: compEasePct >= 60 ? "#2A9D5C" : "#8B1A0A" },
+    { label: "Competition Score (Ease)", pct: compEasePct, color: compEasePct >= 60 ? "#47B7D4" : "#8B1A0A" },
     { label: "Recurring Revenue Score", pct: Math.round((recurringBonus / 15) * 100), color: "#47B7D4" },
     { label: "Buyer Intent Score", pct: Math.round((buyerIntentScore / 15) * 100), color: "#F18B25" },
     { label: "Overall Opportunity Score", pct: opportunityScore, color: "#111111" }

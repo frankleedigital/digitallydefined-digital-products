@@ -27,8 +27,8 @@
               dk: '#111111',
               brutal: {
                 black: '#111111',
-                white: '#FFFCF9',
-                bg: '#FFFCF9',
+                white: '#FFF9FC',
+                bg: '#FFF9FC',
                 border: '#111111',
                 yellow: '#F18B25',
                 mint: '#E6F5F9',
@@ -56,13 +56,13 @@
       }
     </script>
     <style>
-      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; box-shadow: none !important; }
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; box-shadow:none}
       html { -webkit-font-smoothing: antialiased; scroll-behavior: smooth; }
       body {
         min-height: 100vh;
         font-family:'DM Sans', sans-serif;
         font-size: 16px;
-        background: #FFFCF9;
+        background: #FFF9FC;
         color: #111111;
       }
       :root {
@@ -82,13 +82,11 @@
       .brutal-card {
         background: #fff;
         border: 1px solid var(--bdr);
-        box-shadow: none !important;
-        transition: all 0.15s ease-in-out;
+        box-shadow:none;
       }
       .brutal-btn {
         border: 1px solid var(--bdr);
-        box-shadow: none !important;
-        font-family:'Inter', sans-serif;
+        box-shadow:none;
         font-weight: 700;
         text-transform: uppercase;
         letter-spacing: 0.05em;
@@ -101,7 +99,7 @@
         background: #111111;
       }
       ::-webkit-scrollbar { width: 8px; height: 8px; }
-      ::-webkit-scrollbar-track { background: #FFFCF9; border-left: 1px solid #111111; }
+      ::-webkit-scrollbar-track { background: #FFF9FC; border-left: 1px solid #111111; }
       ::-webkit-scrollbar-thumb { background: #111111; }
     
 /* Hide duplicate logo instances inside page layout (leaving only the top-left brandbar logo active) */
@@ -115,7 +113,7 @@
 <!-- DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em> Brand Standards (Strict 0px Soft-Brutalism) -->
 <style id="dd-brand-standard">
 /* ============================================================================
-   DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em> — Official Brand Standard v2.0
+   DIGITALLY DEFINED — Official Brand Standard v2.0
    Source of truth for every digital product. See brand/README.md.
    Inlined into each product's <style id="dd-brand-standard"> by
    scripts/apply_brand.py — do not hand-edit the copies.
@@ -137,7 +135,7 @@
   --dd-red:    #C20F0A !important;   /* IMPORTANT — alerts, security, critical only  */
 
   /* ── 2. Surfaces ────────────────────────────────────────────────────── */
-  --dd-bg:             #FFFCF9 !important;  /* page */
+  --dd-bg:             #FFF9FC !important;  /* page */
   --dd-card:           #FFFFFF !important;  /* card / panel face */
   --dd-panel:          #FFFAF5 !important;  /* inset well */
   --dd-dark:           #111111 !important;  /* brutal-dark block */
@@ -230,9 +228,8 @@
 *,
 *::before,
 *::after {
-  border-radius: 0px !important;
-  box-shadow: none !important;
-  text-shadow: none !important;
+  border-radius:0px !important;
+  box-shadow:none;
 }
 
 /* ── Type system ───────────────────────────────────────────────────────── */
@@ -358,17 +355,16 @@ input:focus, select:focus, textarea:focus, button:focus, a:focus {
 
 </style>
   <style>
-/* ===== DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em> Brand Compliance Sweep — Flat Soft Brutalism ===== */
+/* ===== DIGITALLY DEFINED Brand Compliance Sweep — Flat Soft Brutalism ===== */
 *, *::before, *::after {
-  border-radius: 0 !important;
-  box-shadow: none !important;
-  background-image: none !important;
+  border-radius:0px !important;
+  box-shadow:none;
 }
-[style] { box-shadow: none !important; }
+[style] { box-shadow:none}
   </style>
 </head>
 <body class="min-h-screen flex flex-col antialiased">
-<header class="dd-brandbar" role="banner"><a href="https://dashboard.digitallydefined.agency" class="dd-brandmark" style="border: 1px solid #111111; padding: 6px 10px; background: #FFFFFF; display: inline-block; text-decoration: none;">DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em></a><span class="dd-brandbar-label">DIGITAL PRODUCT SUITE</span></header>
+<header class="dd-brandbar" role="banner"><a href="https://dashboard.digitallydefined.agency" class="dd-brandmark" style="border:1px solid #111111;padding:6px 10px;background:#FFFFFF;display:inline-block;text-decoration:none;font-family:'Inter',sans-serif;font-weight:900;font-size:14px;line-height:1;letter-spacing:-0.04em;text-transform:uppercase;color:#111111">DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em></a><span class="dd-brandbar-label">DIGITAL PRODUCT SUITE</span></header>
 
 
 
@@ -484,7 +480,7 @@ input:focus, select:focus, textarea:focus, button:focus, a:focus {
                         </div>
                         <div class="flex items-center gap-2">
                             <span class="text-xs font-bold uppercase text-gray-500">Preset:</span>
-                            <select id="presetSelect" onchange="loadPreset(this.value)" class="border-2 border-dk bg-[#FFFCF9] px-2.5 py-1 text-xs font-bold focus:outline-none">
+                            <select id="presetSelect" onchange="loadPreset(this.value)" class="border-2 border-dk bg-[#FFF9FC] px-2.5 py-1 text-xs font-bold focus:outline-none">
                                 <option value="Human Design">Human Design & Spirituality</option>
                                 <option value="Make Money Online">Solopreneur Digital Products</option>
                                 <option value="Faceless YouTube">Faceless YouTube & Shorts</option>
@@ -1498,7 +1494,7 @@ Return valid JSON only matching the schema for intent analysis.`;
             document.getElementById('engineRevenuePotential').innerText = data.revenuePotential || "$15,000/mo";
 
             document.getElementById('engineClustersList').innerHTML = (data.clusters || []).map((c, i) => `
-                <div class="p-2.5 border-2 border-dk bg-[#FFFCF9] flex items-start gap-2">
+                <div class="p-2.5 border-2 border-dk bg-[#FFF9FC] flex items-start gap-2">
                     <span class="px-1.5 py-0.5 bg-dk text-white font-black text-[9px]">#0${i+1}</span>
                     <div>
                         <span class="font-heading font-black text-xs block">${c.name}</span>
@@ -1623,7 +1619,7 @@ Return valid JSON only matching the schema for intent analysis.`;
                         <span class="px-2 py-0.5 bg-or border-2 border-dk text-xs font-black">${p.score}</span>
                     </div>
                     <p class="text-xs font-bold text-gray-700">${p.desc}</p>
-                    <div class="flex items-center justify-between text-[10px] font-black uppercase bg-[#FFFCF9] p-1.5 border-2 border-dk">
+                    <div class="flex items-center justify-between text-[10px] font-black uppercase bg-[#FFF9FC] p-1.5 border-2 border-dk">
                         <span>Model Fit:</span>
                         <span class="text-emerald-700">${p.fit}</span>
                     </div>

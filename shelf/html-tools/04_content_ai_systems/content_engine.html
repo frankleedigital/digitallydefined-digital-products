@@ -11,9 +11,9 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,5..100,400;0,5..100,500&family=Inter:wght@700;800;900&display=swap" rel="stylesheet">
 
     <style>
-        /* --- DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em> GLOBAL STYLES --- */
+        /* --- DIGITALLY DEFINED GLOBAL STYLES --- */
         :root {
-            --bg-cream: #FFFCF9;
+            --bg-cream: #FFF9FC;
             --bg-white: #FFFFFF;
             --text-ink: #111111;
             --text-slate: #2D3748;
@@ -73,15 +73,14 @@
             background: var(--bg-white);
             border: 1px solid var(--border-color);
             padding: 30px;
-            border-radius: 0; /* Sharp edges only */
+            border-radius:0px /* Sharp edges only */
             position: relative;
             transition: transform 0.2s ease;
         }
 
         .dd-card:hover {
             transform: translateY(-2px);
-            box-shadow: 4px 4px 0px var(--border-color);
-        }
+            box-shadow:none}
 
         /* --- COMPONENT: INPUTS --- */
         .dd-input-group {
@@ -104,7 +103,7 @@
             background: var(--bg-white);
             font-family: 'DM Sans', sans-serif;
             font-size: 1rem;
-            border-radius: 0;
+            border-radius:0px
             outline: none;
             transition: border-color 0.2s;
         }
@@ -138,7 +137,7 @@
             text-decoration: none;
             transition: all 0.2s;
             font-weight: 800;
-            border-radius: 0;
+            border-radius:0px
             background: transparent;
             color: var(--text-ink);
         }
@@ -150,16 +149,14 @@
 
         .dd-btn-primary:hover {
             background: #F18B25;
-            box-shadow: 3px 3px 0px var(--border-color);
-            transform: translate(-1px, -1px);
+            box-shadow:none;
         }
 
         .dd-btn-primary:disabled {
             background: #cbd5e0;
-            color: #4b5563;
+            color: #111111;
             cursor: not-allowed;
-            box-shadow: none;
-            transform: none;
+            box-shadow:none;
         }
 
         .dd-btn-secondary {
@@ -306,7 +303,7 @@
             margin-top: 14px;
             height: 10px;
             background: #2d3748;
-            border: 1px solid #4b5563;
+            border: 1px solid #111111;
         }
 
         .trial-meter-fill {
@@ -342,7 +339,7 @@
         .trial-upgrade .dd-btn.secondary {
             background: transparent;
             color: #fff;
-            border: 1px solid #4b5563;
+            border: 1px solid #111111;
         }
 
         /* --- LOADING STATE --- */
@@ -359,7 +356,7 @@
             height: 40px;
             border: 4px solid var(--text-ink);
             border-top: 4px solid var(--accent-orange);
-            border-radius: 0; /* Square spinner for soft brutalism */
+            border-radius:0px /* Square spinner for soft brutalism */
             animation: spin 1s linear infinite;
             margin: 0 auto 20px;
         }
@@ -379,17 +376,16 @@
         }
     </style>
   <style>
-/* ===== DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em> Brand Compliance Sweep — Flat Soft Brutalism ===== */
+/* ===== DIGITALLY DEFINED Brand Compliance Sweep — Flat Soft Brutalism ===== */
 *, *::before, *::after {
-  border-radius: 0 !important;
-  box-shadow: none !important;
-  background-image: none !important;
+  border-radius:0px !important;
+  box-shadow:none;
 }
-[style] { box-shadow: none !important; }
+[style] { box-shadow:none}
   </style>
 </head>
 <body>
-<header class="dd-brandbar" role="banner"><a href="https://dashboard.digitallydefined.agency" class="dd-brandmark" style="border: 1px solid #111111; padding: 6px 10px; background: #FFFFFF; display: inline-block; text-decoration: none;">DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em></a><span class="dd-brandbar-label">DIGITAL PRODUCT SUITE</span></header>
+<header class="dd-brandbar" role="banner"><a href="https://dashboard.digitallydefined.agency" class="dd-brandmark" style="border:1px solid #111111;padding:6px 10px;background:#FFFFFF;display:inline-block;text-decoration:none;font-family:'Inter',sans-serif;font-weight:900;font-size:14px;line-height:1;letter-spacing:-0.04em;text-transform:uppercase;color:#111111">DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em></a><span class="dd-brandbar-label">DIGITAL PRODUCT SUITE</span></header>
 
 
     <!-- PAGE WRAPPER -->
