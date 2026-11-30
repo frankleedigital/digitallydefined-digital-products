@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DigitallyDefined — Official Guide & PDF Template</title>
+
+  <!-- Google Fonts: Inter + DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Inter:wght@400;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Component Library -->
+  <link rel="stylesheet" href="./DD_COMPONENT_LIBRARY.css">
+
+  <style>
+    /* Inlined Core Brand Tokens for Standalone Portability */
+    :root {
+      --dd-aqua: #47B7D4;
+      --dd-orange: #F18B25;
+      --dd-deepred: #C20F0A;
+      --dd-canvas-bg: #FFF9FC;
+      --dd-card-bg: #FFFFFF;
+      --dd-ink: #111111;
+      --dd-font-head: 'Inter', -apple-system, sans-serif;
+      --dd-font-body: 'DM Sans', -apple-system, sans-serif;
+    }
+
+    /* Web toolbar to preview & export */
+    .export-toolbar {
+      background: #111111;
+      color: #FFFFFF;
+      padding: 0.75rem 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      font-family: var(--dd-font-head);
+    }
+    .export-btn {
+      background: var(--dd-orange);
+      color: #111111;
+      border: 1px solid #FFFFFF;
+      padding: 0.4rem 0.9rem;
+      font-weight: 800;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      cursor: pointer;
+    }
+    .export-btn:hover {
+      background: #FFFFFF;
+      color: #111111;
+    }
+    @media print {
+      .export-toolbar { display: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Web Toolbar (Hidden in PDF print) -->
+  <aside class="export-toolbar no-print">
+    <div style="display:flex; align-items:center; gap:0.75rem;">
+      <span style="font-size:0.8rem; letter-spacing:0.1em; text-transform:uppercase; color:#AAA;">DigitallyDefined · Guide &amp; PDF Engine</span>
+    </div>
+    <div style="display:flex; align-items:center; gap:0.75rem;">
+      <button class="export-btn" onclick="window.print()">Save / Export as PDF &#x2197;</button>
+    </div>
+  </aside>
+
+  <!-- Official Brand Bar -->
+  <header class="dd-brandbar no-print" role="banner">
+    <div class="dd-brandbar-inner">
+      <a href="https://dashboard.digitallydefined.agency" class="dd-brandmark">
+        DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em>
+      </a>
+      <span class="dd-brandbar-label">DIGITAL PRODUCT SUITE</span>
+    </div>
+  </header>
+
+  <div class="guide-container">
+
+    <!-- ============================================================
+         COVER PAGE (Prints as standalone Page 1)
+         ============================================================ -->
+    <header class="guide-cover">
+      <div>
+        <div class="guide-cover__brand">
+          DIGITALLY<em style="color:#F18B25; font-style:italic;">DEFINED</em>
+        </div>
+        <div class="guide-cover__tag">Official System Playbook · Vol. 01</div>
+        <h1 class="guide-cover__title">The Digital Landlord Blueprint</h1>
+        <p class="guide-cover__subtitle">
+          How to build $10,000+/month in recurring digital real estate revenue from your laptop using faceless rank-and-rent assets.
+        </p>
+      </div>
+
+      <div class="guide-cover__meta">
+        <div>Author: Francesca &middot; DigitallyDefined</div>
+        <div>Standard: Soft-Brutalist v1.0 &middot; 2026 Edition</div>
+      </div>
+    </header>
+
+    <!-- ============================================================
+         TABLE OF CONTENTS
+         ============================================================ -->
+    <section class="page-break">
+      <h2>Table of Contents</h2>
+      <ul class="toc-list">
+        <li class="toc-item">
+          <a href="#stage-01">Stage 01: The Math Problem (Closing the Retirement Gap)</a>
+          <span class="toc-page">03</span>
+        </li>
+        <li class="toc-item">
+          <a href="#stage-02">Stage 02: Choosing High-Margin Local Niches</a>
+          <span class="toc-page">05</span>
+        </li>
+        <li class="toc-item">
+          <a href="#stage-03">Stage 03: The 14-Day Minimum Viable Asset (MVA)</a>
+          <span class="toc-page">08</span>
+        </li>
+        <li class="toc-item">
+          <a href="#stage-04">Stage 04: Securing $750 - $2,500/Month Tenant Leases</a>
+          <span class="toc-page">12</span>
+        </li>
+        <li class="toc-item">
+          <a href="#checklist">Action Execution Checklist</a>
+          <span class="toc-page">15</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ============================================================
+         CHAPTER 1
+         ============================================================ -->
+    <article id="stage-01" class="chapter-header">
+      <span class="chapter-badge">Stage 01</span>
+      <h2>The Math Problem: Closing The Retirement Gap</h2>
+    </article>
+
+    <p>
+      Traditional retirement advice assumes a 40-year compounding horizon and 3% inflation. For Gen X women who stepped out of the workforce for caregiving or experienced career disruptions in their 40s, standard 401(k) accumulation models cannot close the shortfall in time.
+    </p>
+
+    <div class="callout callout--orange">
+      <div class="callout__title">Core Principle: Digital Capital vs. Human Capital</div>
+      <p style="margin:0; font-size:0.95rem;">
+        Human capital requires trading remaining physical hours for diminishing corporate wages. Digital capital packages problem-solving knowledge into automated, faceless assets that produce cash flow regardless of your physical location or energy levels.
+      </p>
+    </div>
+
+    <p>
+      Digital real estate functions identically to commercial leasing, without the physical liability, property tax spikes, or tenant repair calls. You build a single targeted asset (e.g. tree trimming in Tampa, commercial roofing in Raleigh), capture customer search intent, and lease that inbound lead stream to local contractors for $750 to $2,500 monthly.
+    </p>
+
+    <!-- Key Metrics Block -->
+    <div class="grid grid--3" style="margin: 1.5rem 0;">
+      <div class="widget">
+        <div class="widget__header">
+          <span class="widget__title">Asset Cost</span>
+          <span class="badge badge--aqua">Initial</span>
+        </div>
+        <div class="widget__value num">$47</div>
+        <div class="widget__label">Domain + Hosting</div>
+      </div>
+      <div class="widget">
+        <div class="widget__header">
+          <span class="widget__title">Monthly Lease</span>
+          <span class="badge badge--orange">Recurring</span>
+        </div>
+        <div class="widget__value widget__value--highlight num">$1,250</div>
+        <div class="widget__label">Average per client</div>
+      </div>
+      <div class="widget">
+        <div class="widget__header">
+          <span class="widget__title">Gross Margin</span>
+          <span class="badge badge--outline">96%</span>
+        </div>
+        <div class="widget__value num">96.2%</div>
+        <div class="widget__label">Pure profit cashflow</div>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         CHAPTER 2
+         ============================================================ -->
+    <article id="stage-02" class="chapter-header">
+      <span class="chapter-badge chapter-badge--aqua">Stage 02</span>
+      <h2>High-Margin Niche Validation</h2>
+    </article>
+
+    <p>
+      Never build a website before validating the underlying service ticket price. A 10-call lead stream in dog grooming generates $400 in gross service value. The same 10 calls in foundational repair or water restoration generate $40,000 in gross service value.
+    </p>
+
+    <div class="callout callout--aqua">
+      <div class="callout__title">The Bleeding-Neck Metric</div>
+      <p style="margin:0; font-size:0.95rem;">
+        Prioritize emergency or high-ticket services where the consumer cannot wait a week to price-shop. When a basement floods, the homeowner calls the first licensed operator who answers the phone.
+      </p>
+    </div>
+
+    <div class="callout callout--red">
+      <div class="callout__title">Critical Warning: Saturated Consumer Niches</div>
+      <p style="margin:0; font-size:0.95rem;">
+        Avoid fitness coaching, general life coaching, and non-emergency residential cleaning. The customer acquisition costs in these categories erode 80% of affiliate margins before the second month.
+      </p>
+    </div>
+
+    <!-- ============================================================
+         ACTION CHECKLIST
+         ============================================================ -->
+    <article id="checklist" class="chapter-header">
+      <span class="chapter-badge">Execution</span>
+      <h2>7-Day Asset Launch Checklist</h2>
+    </article>
+
+    <div class="card" style="margin-top: 1rem;">
+      <div class="checklist-item">
+        <div class="checklist-checkbox"></div>
+        <div class="checklist-label">
+          <strong>Day 1: Keyword Audit:</strong> Run the 10x Asset ROI Calculator to filter cities between 60,000 and 220,000 population with low competition scores.
+        </div>
+      </div>
+      <div class="checklist-item">
+        <div class="checklist-checkbox"></div>
+        <div class="checklist-label">
+          <strong>Day 2: Domain Acquisition:</strong> Secure a clean, exact-match or geo-modified aged domain ($12–$25).
+        </div>
+      </div>
+      <div class="checklist-item">
+        <div class="checklist-checkbox"></div>
+        <div class="checklist-label">
+          <strong>Day 3: Minimum Viable Asset Setup:</strong> Deploy the 1-page brutalist conversion layout with click-to-call phone tracking.
+        </div>
+      </div>
+      <div class="checklist-item">
+        <div class="checklist-checkbox"></div>
+        <div class="checklist-label">
+          <strong>Day 4: GMB / Local Citations:</strong> Anchor local address citation consistency across top 15 directory nodes.
+        </div>
+      </div>
+      <div class="checklist-item">
+        <div class="checklist-checkbox"></div>
+        <div class="checklist-label">
+          <strong>Day 5-6: Organic Signal Injection:</strong> Dispatch schema markup and localized geo-content.
+        </div>
+      </div>
+      <div class="checklist-item">
+        <div class="checklist-checkbox"></div>
+        <div class="checklist-label">
+          <strong>Day 7: Outreach &amp; Lease Placement:</strong> Forward initial free inbound leads to 3 top local operators, then close the monthly retainer lease.
+        </div>
+      </div>
+    </div>
+
+    <!-- Running Print Footer -->
+    <footer class="print-footer">
+      <span>DigitallyDefined &middot; Official Playbook</span>
+      <span>Confidential &middot; All Rights Reserved</span>
+    </footer>
+
+  </div>
+
+</body>
+</html>
