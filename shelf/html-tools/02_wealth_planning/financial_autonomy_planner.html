@@ -1,9 +1,186 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- DD-MIGRATED:1.0.0 -->
+  
+  
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+
+<!-- DigitallyDefined Brand Standards (Strict 0px Soft-Brutalism) -->
+<style id="dd-brand-standard">
+  :root {
+    --dd-orange: #F18B25 !important;
+    --dd-aqua: #47B7D4 !important;
+    --dd-blue: #47B7D4 !important;
+    --dd-deepred: #C20F0A !important;
+    --dd-red: #C20F0A !important;
+    --dd-canvas-bg: #FFF9FC !important;
+    --dd-bg: #FFF9FC !important;
+    --dd-card-bg: #FFFFFF !important;
+    --dd-card: #FFFFFF !important;
+    --dd-panel: #FFFAF5 !important;
+    --dd-ink: #111111 !important;
+    --dd-text: #111111 !important;
+    --dd-muted: #5F5F5F !important;
+    --dd-border: 1px solid #111111 !important;
+    --dd-line: #111111 !important;
+    --dd-bdr: #111111 !important;
+    --dd-radius: 0px !important;
+    --dd-shadow: none !important;
+
+    /* Legacy variable aliases */
+    --bg: #FFF9FC !important;
+    --card: #FFFFFF !important;
+    --card-bg: #FFFFFF !important;
+    --panel: #FFFAF5 !important;
+    --text: #111111 !important;
+    --ink: #111111 !important;
+    --dk: #111111 !important;
+    --muted: #5F5F5F !important;
+    --border: 1px solid #111111 !important;
+    --line: #111111 !important;
+    --bdr: 1px solid #111111 !important;
+    --or: #F18B25 !important;
+    --orange: #F18B25 !important;
+    --bl: #47B7D4 !important;
+    --aqua: #47B7D4 !important;
+    --rd: #C20F0A !important;
+    --red: #C20F0A !important;
+  }
+
+  /* Strict Brand Reset: zero border radius and no shadow on all elements */
+  *, *::before, *::after {
+    border-radius: 0px !important;
+    box-shadow: none !important;
+  }
+
+  body {
+    background-color: #FFF9FC !important;
+    color: #111111 !important;
+    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
+    -webkit-font-smoothing: antialiased !important;
+    line-height: 1.6;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
+    color: #111111 !important;
+    letter-spacing: -0.025em !important;
+    text-transform: uppercase;
+  }
+
+  .mono, code, pre, .dd-badge, .badge, .tag {
+    font-family: 'JetBrains Mono', monospace !important;
+  }
+
+  input:focus, select:focus, textarea:focus, button:focus {
+    outline: 2px solid #F18B25 !important;
+    outline-offset: 1px !important;
+  }
+
+  /* ── Header / Brandbar (Framed & Content-Width Aligned) ── */
+  .dd-brandbar {
+    display: block !important;
+    width: 100% !important;
+    background: var(--dd-canvas-bg, #FFF9FC) !important;
+    border-bottom: 1px solid #111111 !important;
+    padding: 12px 24px !important;
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 9999 !important;
+    box-sizing: border-box !important;
+  }
+
+  .dd-brandbar-inner {
+    max-width: 1140px !important;
+    margin: 0 auto !important;
+    width: 100% !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    box-sizing: border-box !important;
+  }
+
+  .dd-brandmark {
+    display: inline-flex !important;
+    align-items: center !important;
+    border: 1px solid #111111 !important;
+    padding: 6px 12px !important;
+    background: #FFFFFF !important;
+    text-decoration: none !important;
+    font-family: 'Inter', -apple-system, sans-serif !important;
+    font-weight: 900 !important;
+    font-size: 13px !important;
+    line-height: 1 !important;
+    letter-spacing: -0.04em !important;
+    text-transform: uppercase !important;
+    color: #111111 !important;
+    border-radius: 0px !important;
+    box-shadow: none !important;
+  }
+
+  .dd-brandmark em {
+    font-style: italic !important;
+    color: #F18B25 !important;
+  }
+
+  .dd-brandbar-label {
+    display: inline-flex !important;
+    align-items: center !important;
+    border: 1px solid #111111 !important;
+    padding: 6px 12px !important;
+    background: #FFFFFF !important;
+    font-family: 'JetBrains Mono', 'Inter', monospace, sans-serif !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.12em !important;
+    text-transform: uppercase !important;
+    color: #111111 !important;
+    border-radius: 0px !important;
+    box-shadow: none !important;
+    text-align: right !important;
+  }
+
+  /* Print to PDF Optimization */
+  @media print {
+    @page {
+      size: letter;
+      margin: 16mm 14mm;
+    }
+    html, body {
+      background: #FFFFFF !important;
+      color: #111111 !important;
+      font-size: 10.5pt !important;
+      line-height: 1.5 !important;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .dd-brandbar, .dd-brand-topbar, nav, header.dd-brandbar, .no-print, button, .btn, #dd-gate, .scroll-progress {
+      display: none !important;
+    }
+    .chapter-header, .page-break, .print-page-break {
+      break-before: page !important;
+      page-break-before: always !important;
+    }
+    .card, .widget, .callout, table, tr, .checklist-item, blockquote {
+      break-inside: avoid !important;
+      page-break-inside: avoid !important;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      color: #111111 !important;
+      break-after: avoid !important;
+      page-break-after: avoid !important;
+    }
+  }
+</style>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em> - Financial Autonomy Planner</title>
+    <title>DigitallyDefined - Financial Autonomy Planner</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500&family=Inter:wght@700;900&display=swap" rel="stylesheet">
@@ -26,7 +203,7 @@
             box-sizing: border-box;
             margin: 0;
             padding: 0;
-            border-radius:0px !important; /* NO ROUNDED CORNERS */
+            border-radius:0px /* NO ROUNDED CORNERS */
             box-shadow:none;
         }
 
@@ -376,8 +553,8 @@
   <style>
 /* ===== DIGITALLY DEFINED Brand Compliance Sweep — Flat Soft Brutalism ===== */
 *, *::before, *::after {
-  border-radius:0px !important;
-  box-shadow:none;
+  border-radius: 0px !important;
+  box-shadow: none !important;
 }
 [style] { box-shadow:none}
   
@@ -430,7 +607,14 @@
     </style>
 </head>
 <body>
-<header class="dd-brandbar" role="banner"><a href="https://dashboard.digitallydefined.agency" class="dd-brandmark" style="border:1px solid #111111;padding:6px 10px;background:#FFFFFF;display:inline-block;text-decoration:none;font-family:'Inter',sans-serif;font-weight:900;font-size:14px;line-height:1;letter-spacing:-0.04em;text-transform:uppercase;color:#111111">DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em></a><span class="dd-brandbar-label">DIGITAL PRODUCT SUITE</span></header>
+<header class="dd-brandbar" role="banner">
+  <div class="dd-brandbar-inner">
+    <a href="https://dashboard.digitallydefined.agency" class="dd-brandmark">
+      DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em>
+    </a>
+    <span class="dd-brandbar-label">DIGITAL PRODUCT SUITE</span>
+  </div>
+</header>
 
 
 <div class="dd-page">
@@ -438,7 +622,7 @@
     
     </div>
 
-    <!-- HERO -->
+    
     <section class="dd-hero">
         <div class="dd-hero-grid">
             <div>
@@ -478,7 +662,7 @@
         </div>
     </section>
 
-    <!-- CALCULATOR -->
+    
     <section class="dd-section" id="calculator">
         <div style="margin-bottom: 48px; max-width: 720px;">
             <div class="dd-eyebrow">02 / Calculate Your Freedom Number</div>
@@ -487,7 +671,7 @@
         </div>
 
         <div class="dd-grid-2">
-            <!-- 01 Freedom Target -->
+            
             <div class="dd-card">
                 <div class="dd-number">01</div>
                 <h3>Your Freedom Target</h3>
@@ -501,7 +685,7 @@
                 </div>
             </div>
 
-            <!-- 02 Digital Mix -->
+            
             <div class="dd-card">
                 <div class="dd-number">02</div>
                 <h3>Your Digital Real Estate Mix</h3>
@@ -530,7 +714,7 @@
                 </div>
             </div>
 
-            <!-- 03 Portfolio Income -->
+            
             <div class="dd-card">
                 <div class="dd-number">03</div>
                 <h3>Projected Portfolio Income</h3>
@@ -545,7 +729,7 @@
                 </div>
             </div>
 
-            <!-- 04 Capital Gains -->
+            
             <div class="dd-card">
                 <div class="dd-number">04</div>
                 <h3>The Capital Gains Multiplier</h3>
@@ -569,7 +753,7 @@
         </div>
     </section>
 
-    <!-- ROI TABLE -->
+    
     <section class="dd-section">
         <div style="margin-bottom: 48px;">
             <div class="dd-eyebrow">05 / The ROI Contrast</div>
@@ -618,7 +802,7 @@
         </div>
     </section>
 
-    <!-- FRAMEWORK -->
+    
     <section class="dd-section" id="framework">
         <div style="margin-bottom: 48px;">
             <div class="dd-eyebrow">03 / The L.E.G.A.C.Y. Framework</div>
@@ -658,7 +842,7 @@
         </div>
     </section>
 
-    <!-- CTA -->
+    
     <section class="dd-section" style="border-bottom: none;">
         <div class="dd-card" style="text-align: center; padding: 80px 48px; border-width: 1px;">
             <div class="dd-eyebrow">The Punch</div>
@@ -673,7 +857,7 @@
         </div>
     </section>
 
-    <!-- FOOTER -->
+    
     <footer style="padding: 32px 0; border-top: 1px solid var(--dd-frame); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;">
         <div style="font-family: var(--dd-font-heading); font-weight: 700; font-size: 12px; text-transform: uppercase; letter-spacing: 0.1em;">
             © 2026 DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em>. Build What You Own.

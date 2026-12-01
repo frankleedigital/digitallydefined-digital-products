@@ -1,9 +1,186 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- DD-MIGRATED:1.0.0 -->
+  
+  
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+
+<!-- DigitallyDefined Brand Standards (Strict 0px Soft-Brutalism) -->
+<style id="dd-brand-standard">
+  :root {
+    --dd-orange: #F18B25 !important;
+    --dd-aqua: #47B7D4 !important;
+    --dd-blue: #47B7D4 !important;
+    --dd-deepred: #C20F0A !important;
+    --dd-red: #C20F0A !important;
+    --dd-canvas-bg: #FFF9FC !important;
+    --dd-bg: #FFF9FC !important;
+    --dd-card-bg: #FFFFFF !important;
+    --dd-card: #FFFFFF !important;
+    --dd-panel: #FFFAF5 !important;
+    --dd-ink: #111111 !important;
+    --dd-text: #111111 !important;
+    --dd-muted: #5F5F5F !important;
+    --dd-border: 1px solid #111111 !important;
+    --dd-line: #111111 !important;
+    --dd-bdr: #111111 !important;
+    --dd-radius: 0px !important;
+    --dd-shadow: none !important;
+
+    /* Legacy variable aliases */
+    --bg: #FFF9FC !important;
+    --card: #FFFFFF !important;
+    --card-bg: #FFFFFF !important;
+    --panel: #FFFAF5 !important;
+    --text: #111111 !important;
+    --ink: #111111 !important;
+    --dk: #111111 !important;
+    --muted: #5F5F5F !important;
+    --border: 1px solid #111111 !important;
+    --line: #111111 !important;
+    --bdr: 1px solid #111111 !important;
+    --or: #F18B25 !important;
+    --orange: #F18B25 !important;
+    --bl: #47B7D4 !important;
+    --aqua: #47B7D4 !important;
+    --rd: #C20F0A !important;
+    --red: #C20F0A !important;
+  }
+
+  /* Strict Brand Reset: zero border radius and no shadow on all elements */
+  *, *::before, *::after {
+    border-radius: 0px !important;
+    box-shadow: none !important;
+  }
+
+  body {
+    background-color: #FFF9FC !important;
+    color: #111111 !important;
+    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
+    -webkit-font-smoothing: antialiased !important;
+    line-height: 1.6;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
+    color: #111111 !important;
+    letter-spacing: -0.025em !important;
+    text-transform: uppercase;
+  }
+
+  .mono, code, pre, .dd-badge, .badge, .tag {
+    font-family: 'JetBrains Mono', monospace !important;
+  }
+
+  input:focus, select:focus, textarea:focus, button:focus {
+    outline: 2px solid #F18B25 !important;
+    outline-offset: 1px !important;
+  }
+
+  /* ── Header / Brandbar (Framed & Content-Width Aligned) ── */
+  .dd-brandbar {
+    display: block !important;
+    width: 100% !important;
+    background: var(--dd-canvas-bg, #FFF9FC) !important;
+    border-bottom: 1px solid #111111 !important;
+    padding: 12px 24px !important;
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 9999 !important;
+    box-sizing: border-box !important;
+  }
+
+  .dd-brandbar-inner {
+    max-width: 1140px !important;
+    margin: 0 auto !important;
+    width: 100% !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    box-sizing: border-box !important;
+  }
+
+  .dd-brandmark {
+    display: inline-flex !important;
+    align-items: center !important;
+    border: 1px solid #111111 !important;
+    padding: 6px 12px !important;
+    background: #FFFFFF !important;
+    text-decoration: none !important;
+    font-family: 'Inter', -apple-system, sans-serif !important;
+    font-weight: 900 !important;
+    font-size: 13px !important;
+    line-height: 1 !important;
+    letter-spacing: -0.04em !important;
+    text-transform: uppercase !important;
+    color: #111111 !important;
+    border-radius: 0px !important;
+    box-shadow: none !important;
+  }
+
+  .dd-brandmark em {
+    font-style: italic !important;
+    color: #F18B25 !important;
+  }
+
+  .dd-brandbar-label {
+    display: inline-flex !important;
+    align-items: center !important;
+    border: 1px solid #111111 !important;
+    padding: 6px 12px !important;
+    background: #FFFFFF !important;
+    font-family: 'JetBrains Mono', 'Inter', monospace, sans-serif !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.12em !important;
+    text-transform: uppercase !important;
+    color: #111111 !important;
+    border-radius: 0px !important;
+    box-shadow: none !important;
+    text-align: right !important;
+  }
+
+  /* Print to PDF Optimization */
+  @media print {
+    @page {
+      size: letter;
+      margin: 16mm 14mm;
+    }
+    html, body {
+      background: #FFFFFF !important;
+      color: #111111 !important;
+      font-size: 10.5pt !important;
+      line-height: 1.5 !important;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .dd-brandbar, .dd-brand-topbar, nav, header.dd-brandbar, .no-print, button, .btn, #dd-gate, .scroll-progress {
+      display: none !important;
+    }
+    .chapter-header, .page-break, .print-page-break {
+      break-before: page !important;
+      page-break-before: always !important;
+    }
+    .card, .widget, .callout, table, tr, .checklist-item, blockquote {
+      break-inside: avoid !important;
+      page-break-inside: avoid !important;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      color: #111111 !important;
+      break-after: avoid !important;
+      page-break-after: avoid !important;
+    }
+  }
+</style>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Digital Deeds: IP & Asset Protection for Faceless Digital Real Estate</title>
+    <title>DigitallyDefined — Digital Deeds: IP & Asset Protection for Faceless Digital Real Estate</title>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;700&family=Inter:wght@700;900&display=swap" rel="stylesheet">
     <style>
         :root {
@@ -20,17 +197,22 @@
             box-sizing: border-box;
             margin: 0;
             padding: 0;
-            border-radius:0px !important;
-            box-shadow:none}
+            border-radius: 0px !important;
+  box-shadow: none !important;}
 
         body {
             background-color: var(--dd-bg);
             color: var(--dd-text);
             font-family: 'DM Sans', sans-serif;
             line-height: 1.6;
-            padding: 40px 20px;
-            display: flex;
-            justify-content: center;
+            padding: 0;
+            margin: 0;
+        }
+        .container {
+            max-width: 900px;
+            width: 100%;
+            margin: 40px auto;
+            padding: 0 20px;
         }
 
         .container {
@@ -293,19 +475,26 @@
   <style>
 /* ===== DIGITALLY DEFINED Brand Compliance Sweep — Flat Soft Brutalism ===== */
 *, *::before, *::after {
-  border-radius:0px !important;
-  box-shadow:none;
+  border-radius: 0px !important;
+  box-shadow: none !important;
 }
 [style] { box-shadow:none}
   </style>
 </head>
 <body>
-<header class="dd-brandbar" role="banner"><a href="https://dashboard.digitallydefined.agency" class="dd-brandmark" style="border:1px solid #111111;padding:6px 10px;background:#FFFFFF;display:inline-block;text-decoration:none;font-family:'Inter',sans-serif;font-weight:900;font-size:14px;line-height:1;letter-spacing:-0.04em;text-transform:uppercase;color:#111111">DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em></a><span class="dd-brandbar-label">DIGITAL PRODUCT SUITE</span></header>
+<header class="dd-brandbar" role="banner">
+  <div class="dd-brandbar-inner">
+    <a href="https://dashboard.digitallydefined.agency" class="dd-brandmark">
+      DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em>
+    </a>
+    <span class="dd-brandbar-label">DIGITAL PRODUCT SUITE</span>
+  </div>
+</header>
 
 
 <div class="container">
 
-    <!-- NEW: PROMINENT LEGAL DISCLAIMER (UPGRADE #1) -->
+    
     <div class="legal-disclaimer">
         <h2>⚠ Important Legal Disclaimer — Read First</h2>
         <p><strong>Digital Deeds is an educational information product. It is NOT a law firm, and nothing in this guide constitutes legal, tax, or financial advice.</strong> This content was prepared to help you understand common digital-asset protection concepts and structure practical checklists. It should not be relied upon as a substitute for professional counsel in your specific situation.</p>
@@ -320,7 +509,7 @@
         </div>
     </div>
 
-    <!-- GUMROAD COPY -->
+    
     <div class="card">
         <svg class="svg-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M3 3H21V21H3V3Z" stroke="#F18B25" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -373,7 +562,7 @@
         A: No. It is a starting structure. Have a qualified attorney licensed in your jurisdiction review and adapt it before use.</p>
     </div>
 
-    <!-- PLAYBOOK -->
+    
     <div class="card">
         <svg class="svg-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M12 22S19 18 19 12V5L12 2L5 5V12C5 18 12 22 12 22Z" stroke="#47B7D4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -381,7 +570,7 @@
         <h2>The 5-Step Protection Playbook</h2>
         <p>Welcome to your operational manual for a protected digital legacy. As a digital landlord, your goal is simple: Build once, protect fiercely, earn forever.</p>
 
-        <!-- Module 1 -->
+        
         <h3>Module 1: Trademarking vs. Copyrighting Faceless Content</h3>
         <p>When you build an anonymous brand, the <span class="text-orange">brand name and content are your only visible assets</span>. You must know how to shield them.</p>
         <ul>
@@ -392,7 +581,7 @@
             <strong>The 3-Step Database Check (Before Buying a Domain):</strong> Never buy a domain without checking USPTO and WIPO databases. A quick check for your intended brand name in Class 35 (Advertising/Business Management) avoids costly rebrands.
         </div>
 
-        <!-- Module 2 -->
+        
         <h3>Module 2: Structuring Digital Leasing Agreements (Rank-and-Rent)</h3>
         <p>In Rank-and-Rent, <span class="text-blue">ownership is everything</span>. You are leasing the <em>leads</em>, not the asset itself. Your contracts must reflect this explicitly to protect your digital property.</p>
         <ul>
@@ -405,23 +594,23 @@
             Never use the terms "partner" or "joint venture" with local contractors. This can imply shared ownership. You are a Digital Landlord; they are a Tenant. Use "Service Agreement." <em>This is general guidance, not legal advice — confirm with an attorney.</em>
         </div>
 
-        <!-- Module 3 -->
+        
         <h3>Module 3: FTC Disclosures & Privacy Architectures</h3>
         <ul>
             <li><strong>Dead-End Email Architecture:</strong> Create separate, encrypted emails for domain registrations unlinked from personal accounts.</li>
             <li><strong>FTC Disclosures:</strong> For faceless affiliate marketing, your disclosure must be clear, conspicuous, and above the fold.</li>
         </ul>
 
-        <!-- Module 4 -->
+        
         <h3>Module 4: Digital Asset Valuation & Tax Tracking</h3>
         <p>Track the lifecycle of digital equity across three categories: <strong>Income Tax (Rent)</strong>, <strong>Capital Gains (Flipping)</strong>, and <strong>Cost Basis (Hosting/Tools)</strong>. Work with a CPA on your specific treatment.</p>
 
-        <!-- Module 5 -->
+        
         <h3>Module 5: Sovereign Liquidation (Exit Readiness)</h3>
         <p>A buyer cannot purchase "you." They can only purchase an autonomous system. By keeping the brand faceless and documenting your Standard Operating Procedures (SOPs), you create a turnkey asset ready for sale. Site-flip multiples vary widely with profit level, brand strength, and due diligence — typical service-business multiples are roughly 3x–8x annual profit; document everything so a buyer can underwrite it.</p>
     </div>
 
-    <!-- NEW: SAMPLE LEASE / SERVICE AGREEMENT TEMPLATE (UPGRADE #2) -->
+    
     <div class="lease-doc">
         <div class="lease-doc-header">
             <h2>Sample Template: Rank-and-Rent Service Agreement</h2>
@@ -540,7 +729,7 @@
         </div>
     </div>
 
-    <!-- AUDIT CHECKLIST -->
+    
     <div class="card">
         <h2>Digital IP & Audit Checklist</h2>
         <p>Complete this audit for every digital property in your portfolio.</p>
@@ -583,7 +772,7 @@
         </table>
     </div>
 
-    <!-- REPEAT LEGAL DISCLAIMER AT BOTTOM -->
+    
     <div class="legal-disclaimer">
         <h2>Reminder: Educational Product — Not Legal Advice</h2>
         <p><strong>Digital Deeds is educational content, not a law firm.</strong> Nothing here is legal, tax, or financial advice. Contract language, entity formation, trademark filing, and valuation decisions should be reviewed by a licensed attorney and qualified CPA in your jurisdiction before you act.</p>

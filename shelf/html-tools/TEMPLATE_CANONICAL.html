@@ -1,1274 +1,193 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- DD-MIGRATED:1.0.0 -->
+  
+  
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Tool Name — DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em></title>
+<title>Tool Name — DigitallyDefined</title>
 
-<!-- Canonical Fonts -->
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 
-<!-- DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em> Brand Standards (Strict 0px Soft-Brutalism) -->
+
+<!-- DigitallyDefined Brand Standards (Strict 0px Soft-Brutalism) -->
 <style id="dd-brand-standard">
-/* ============================================================================
-   DIGITALLY DEFINED — Official Brand Standard v2.0
-   Source of truth for every digital product. See brand/README.md.
-   This template IS the reference — copy this <style id="dd-brand-standard"> block exactly.
-   ========================================================================= */
-
-:root {
-  /* ── 1. Brand Roles (3-colour system) ─────────────────────────────────── */
-  --dd-orange: #F18B25 !important;   /* PRIMARY   — CTAs, active state, default accent */
-  --dd-blue:   #47B7D4 !important;   /* SECONDARY — supporting modules, metrics, tech */
-  --dd-red:    #C20F0A !important;   /* IMPORTANT — alerts, security, critical only */
-
-  /* ── 2. Surfaces ──────────────────────────────────────────────────────── */
-  --dd-bg:             #FFFCF9 !important;  /* page background (warm soft cream) */
-  --dd-card:           #FFFFFF !important;  /* card / panel face */
-  --dd-panel:          #FFFAF5 !important;  /* inset well / alternate background */
-  --dd-dark:           #111111 !important;  /* brutal-dark block */
-  --dd-accent-surface: #FFFC97 !important;  /* brand banner strip */
-
-  /* Derived washes — tints of the 3 roles, no new hues introduced */
-  --dd-wash-orange: #FFF0DE !important;
-  --dd-wash-blue:   #E6F5F9 !important;
-  --dd-wash-red:    #FBEAEA !important;
-
-  /* ── 3. Ink & Line ────────────────────────────────────────────────────── */
-  --dd-ink:   #111111 !important;   /* primary text */
-  --dd-muted: #5F5F5F !important;   /* secondary/muted text */
-  --dd-line:  #111111 !important;   /* border colour */
-  --dd-bdr:   #111111 !important;   /* border shorthand — pair with `1px solid` */
-
-  /* ── 4. Structure: always square, always flat ─────────────────────────── */
-  --dd-radius: 0px !important;
-  --dd-shadow: none !important;
-
-  /* ── 5. Type ──────────────────────────────────────────────────────────── */
-  --dd-font-head: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif !important;
-  --dd-font-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif !important;
-
-  /* ── 6. Legacy Aliases (map every historic token to the correct value) ── */
-  --bg: var(--dd-bg) !important;
-  --cream-bg: var(--dd-bg) !important;
-  --cream: var(--dd-bg) !important;
-  --card-bg: var(--dd-card) !important;
-  --card: var(--dd-card) !important;
-  --dd-card-bg: var(--dd-card) !important;
-  --pure-white: #FFFFFF !important;
-  --white: #FFFFFF !important;
-  --dd-white: #FFFFFF !important;
-  --panel: var(--dd-panel) !important;
-  --light-gray: var(--dd-panel) !important;
-
-  --text: var(--dd-ink) !important;
-  --dd-text: var(--dd-ink) !important;
-  --ink: var(--dd-ink) !important;
-  --dk: var(--dd-ink) !important;
-  --black: var(--dd-ink) !important;
-  --dark-grey: var(--dd-ink) !important;
-  --medium-grey: var(--dd-muted) !important;
-  --muted: var(--dd-muted) !important;
-
-  --border: var(--dd-line) !important;
-  --dd-border: var(--dd-line) !important;
-  --bdr: var(--dd-line) !important;
-  --line: var(--dd-line) !important;
-  --frame: var(--dd-line) !important;
-  --dd-frame: var(--dd-line) !important;
-  --dd-frame-sm: var(--dd-line) !important;
-  --black-border: var(--dd-line) !important;
-  --border-gray: var(--dd-line) !important;
-
-  --or: var(--dd-orange) !important;
-  --orange: var(--dd-orange) !important;
-  --orange-highlight: var(--dd-orange) !important;
-  --accent: var(--dd-orange) !important;
-  --primary: var(--dd-orange) !important;
-
-  --bl: var(--dd-blue) !important;
-  --aqua: var(--dd-blue) !important;
-  --dd-aqua: var(--dd-blue) !important;
-  --aqua-blue: var(--dd-blue) !important;
-  --secondary: var(--dd-blue) !important;
-  --dd-accent-primary: var(--dd-orange) !important;
-  --dd-accent-secondary: var(--dd-blue) !important;
-
-  --rd: var(--dd-red) !important;
-  --red: var(--dd-red) !important;
-  --deep-red-warning: var(--dd-red) !important;
-  --tertiary: var(--dd-red) !important;
-  --dd-accent-tertiary: var(--dd-red) !important;
-
-  --dark: var(--dd-dark) !important;
-
-  --font-head: var(--dd-font-head) !important;
-  --font-body: var(--dd-font-body) !important;
-  --font-sans: var(--dd-font-body) !important;
-  --font-mono: var(--dd-font-head) !important;
-}
-
-/* ── Flat + square: the two non-negotiable brutalist rules ──────────────── */
-*,
-*::before,
-*::after {
-  border-radius:0px !important;
-  box-shadow:none;
-  ;
-}
-
-/* ── Type system ────────────────────────────────────────────────────────── */
-body {
-  background-color: var(--dd-bg) !important;
-  color: var(--dd-ink) !important;
-  font-family: var(--dd-font-body) !important;
-  -webkit-font-smoothing: antialiased !important;
-  -moz-osx-font-smoothing: grayscale !important;
-  line-height: 1.6;
-  font-size: 16px;
-}
-
-h1, h2, h3, h4, h5, h6, .dd-h {
-  font-family: var(--dd-font-head) !important;
-  color: var(--dd-ink) !important;
-  letter-spacing: -0.025em !important;
-}
-
-h1, h2, h3 { font-weight: 900 !important; }
-h4, h5, h6 { font-weight: 800 !important; }
-
-/* Body copy stays DM Sans — inputs included, so nothing falls back to Arial */
-p, li, td, dd, dt, blockquote, figcaption,
-input, select, textarea, optgroup, option {
-  font-family: var(--dd-font-body);
-}
-
-/* Action controls are Inter, 800 — per spec */
-button,
-.btn,
-.cta,
-.dd-btn,
-input[type="submit"],
-input[type="button"] {
-  font-family: var(--dd-font-head) !important;
-  font-weight: 800 !important;
-  letter-spacing: 0.02em !important;
-}
-
-/* Monospace/metric duty uses Inter (JetBrains Mono retired) */
-code, pre, kbd, samp,
-.mono, .font-mono, .dd-badge, .badge, .tag, .eyebrow {
-  font-family: var(--dd-font-head) !important;
-  font-variant-numeric: tabular-nums;
-  letter-spacing: 0.04em !important;
-}
-
-/* ── 1px frame enforcement for every Tailwind border-width utility ──────── */
-.border-2, .border-4, .border-8 { border-width: 1px !important; }
-.border-t-2, .border-t-4 { border-top-width: 1px !important; }
-.border-b-2, .border-b-4 { border-bottom-width: 1px !important; }
-.border-l-2, .border-l-4 { border-left-width: 1px !important; }
-.border-r-2, .border-r-4 { border-right-width: 1px !important; }
-.border-x-2, .border-x-4 { border-left-width: 1px !important; border-right-width: 1px !important; }
-.border-y-2, .border-y-4 { border-top-width: 1px !important; border-bottom-width: 1px !important; }
-
-/* ── Focus state: brand orange, always visible (shadows are gone) ───────── */
-:focus-visible,
-input:focus, select:focus, textarea:focus, button:focus, a:focus {
-  outline: 2px solid var(--dd-orange) !important;
-  outline-offset: 2px !important;
-}
-
-/* ── Official brand bar ─────────────────────────────────────────────────── */
-.dd-brandbar {
-  display: flex !important;
-  align-items: center !important;
-  justify-content: space-between !important;
-  gap: 12px !important;
-  flex: 0 0 auto !important;
-  width: 100% !important;
-  padding: 10px 16px !important;
-  background: var(--dd-card) !important;
-  border: 0 !important;
-  border-bottom: 1px solid var(--dd-line) !important;
-  font-family: var(--dd-font-head) !important;
-}
-
-.dd-brandmark {
-  display: inline-block;
-  font-family: var(--dd-font-head) !important;
-  font-weight: 900 !important;
-  font-size: 15px;
-  line-height: 1;
-  letter-spacing: -0.04em;
-  text-transform: uppercase;
-  color: var(--dd-ink);
-  text-decoration: none;
-}
-
-.dd-brandmark em {
-  font-style: italic;
-  color: var(--dd-orange);
-}
-
-.dd-brandbar-label {
-  font-family: var(--dd-font-head) !important;
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--dd-muted);
-  text-align: right;
-}
-
-/* Existing in-page logo slots are upgraded to the official lockup */
-.dd-logo-name,
-.logo-text {
-  font-family: var(--dd-font-head) !important;
-  font-weight: 900 !important;
-  letter-spacing: -0.04em !important;
-  text-transform: uppercase;
-}
-
-.dd-logo-name em,
-.logo-text em {
-  font-style: italic !important;
-  color: var(--dd-orange) !important;
-}
-
-/* Hide brand bar in print */
-@media print {
-  .dd-brandbar { display: none !important; }
-}
-
-/* ── Utility classes (canonical patterns) ───────────────────────────────── */
-.wrap {
-  max-width: 880px;
-  margin: 0 auto;
-  padding: 0 20px;
-}
-
-.hero {
-  padding: 38px 0 24px;
-  border-bottom: 2px solid var(--dd-frame);
-  margin-bottom: 26px;
-}
-
-.eyebrow {
-  display: inline-block;
-  font-family: var(--dd-font-head);
-  font-weight: 900;
-  font-size: 10px;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--dd-orange);
-  border: 1px solid var(--dd-frame);
-  background: var(--dd-card);
-  padding: 5px 10px;
-  margin-bottom: 14px;
-}
-
-.hero h1 {
-  font-size: clamp(28px, 5vw, 44px);
-  margin-bottom: 12px;
-}
-
-.hero p {
-  font-size: 17px;
-  color: var(--dd-muted);
-  max-width: 60ch;
-}
-
-/* Section badge (pill) */
-.dd-badge {
-  display: inline-flex;
-  align-items: center;
-  font-size: 0.65rem;
-  font-weight: 700;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-  border: 1px solid var(--dd-bdr);
-  background: var(--dd-card);
-  padding: 0.35rem 0.75rem;
-  color: var(--dd-ink);
-}
-
-/* Card */
-.card {
-  background: var(--dd-card);
-  border: 1px solid var(--dd-bdr);
-  padding: 1.75rem;
-}
-
-/* Card header */
-.ch {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  border-bottom: 1px solid var(--dd-bdr);
-  padding-bottom: 1rem;
-  margin-bottom: 1.75rem;
-}
-
-.ch h2 {
-  font-family: var(--dd-font-head);
-  font-weight: 700;
-  font-size: 1rem;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: var(--dd-ink);
-}
-
-/* Input group */
-.ig {
-  margin-bottom: 2rem;
-}
-
-.ig:last-child {
-  margin-bottom: 0;
-}
-
-.il {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  font-size: 0.7rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--dd-ink);
-  margin-bottom: 0.6rem;
-}
-
-.vo { color: var(--dd-orange); font-weight: 700; }
-.vb { color: var(--dd-blue); font-weight: 700; }
-.vr { color: var(--dd-red); font-weight: 700; }
-
-input[type="text"],
-input[type="number"],
-input[type="email"],
-select,
-textarea {
-  width: 100%;
-  padding: 0.6rem 0.75rem;
-  border: 1px solid var(--dd-bdr);
-  background: var(--dd-card);
-  font-family: var(--dd-font-body);
-  font-size: 0.95rem;
-  font-weight: 700;
-  color: var(--dd-ink);
-  outline: none;
-}
-
-input[type="text"]:focus,
-input[type="number"]:focus,
-input[type="email"]:focus,
-select:focus,
-textarea:focus {
-  outline: 2px solid var(--dd-orange) !important;
-  outline-offset: 2px !important;
-}
-
-/* Range slider (flat, brutalist) */
-input[type="range"] {
-  -webkit-appearance: none;
-  appearance: none;
-  width: 100%;
-  height: 10px;
-  border: 1px solid var(--dd-bdr);
-  background: var(--dd-panel);
-  cursor: pointer;
-  outline: none;
-}
-
-input[type="range"]::-webkit-slider-thumb {
-  -webkit-appearance: none;
-  appearance: none;
-  width: 20px;
-  height: 20px;
-  border: 1px solid var(--dd-ink);
-  background: var(--dd-orange);
-  cursor: pointer;
-}
-
-input[type="range"]::-moz-range-thumb {
-  width: 20px;
-  height: 20px;
-  border: 1px solid var(--dd-ink);
-  background: var(--dd-orange);
-  cursor: pointer;
-  border-radius:0px
-}
-
-/* Coloured thumbs */
-input[type="range"].blue::-webkit-slider-thumb { background: var(--dd-blue); }
-input[type="range"].slate::-webkit-slider-thumb { background: var(--dd-ink); }
-
-/* Dual grid */
-.dg {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1.5rem;
-}
-
-@media (max-width: 600px) {
-  .dg { grid-template-columns: 1fr; }
-}
-
-/* Metric card */
-.mc {
-  background: var(--dd-card);
-  border: 1px solid var(--dd-bdr);
-  border-top: 3px solid var(--dd-blue);
-  padding: 1.25rem;
-}
-
-.mc.orange {
-  border-top-color: var(--dd-orange);
-}
-
-.mh {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  border-bottom: 1px solid var(--dd-bdr);
-  padding-bottom: 0.6rem;
-  margin-bottom: 1rem;
-}
-
-.mt {
-  font-size: 0.65rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--dd-muted);
-}
-
-.ma {
-  font-family: var(--dd-font-head);
-  font-weight: 800;
-  font-size: 1.6rem;
-  margin: 0.4rem 0 0.25rem;
-  color: var(--dd-ink);
-}
-
-.ma span {
-  font-size: 0.8rem;
-  font-weight: 600;
-  color: var(--dd-muted);
-}
-
-/* Revenue/hero block (dark) */
-.rev {
-  background: var(--dd-dark);
-  color: var(--dd-card);
-  border: 1px solid var(--dd-bdr);
-  padding: 2rem;
-  position: relative;
-  overflow: hidden;
-}
-
-.rev .lbl {
-  font-size: 0.7rem;
-  font-weight: 700;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  color: var(--dd-muted);
-  margin-bottom: 0.5rem;
-}
-
-.rev .amt {
-  font-family: var(--dd-font-head);
-  font-weight: 800;
-  font-size: clamp(3rem, 8vw, 5rem);
-  line-height: 1;
-  color: var(--dd-card);
-}
-
-.rev .sub {
-  font-size: 0.9rem;
-  color: var(--dd-muted);
-  border-top: 1px solid var(--dd-muted);
-  padding-top: 1rem;
-  margin-top: 1rem;
-  font-style: italic;
-}
-
-.rev .sub strong {
-  color: var(--dd-card);
-  font-style: normal;
-  text-decoration: underline;
-  text-decoration-color: var(--dd-orange);
-}
-
-/* Verdict box */
-.verdict {
-  border: 1px solid var(--dd-bdr);
-  border-left: 4px solid var(--dd-ink);
-  padding: 1.25rem 1.5rem;
-  margin-bottom: 1.5rem;
-  background: var(--dd-card);
-}
-
-.verdict.excellent { border-left-color: var(--dd-blue); }
-.verdict.good { border-left-color: var(--dd-blue); }
-.verdict.average { border-left-color: var(--dd-orange); }
-.verdict.avoid { border-left-color: var(--dd-red); }
-
-.vt {
-  font-family: var(--dd-font-head);
-  font-weight: 800;
-  font-size: 0.85rem;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  margin-bottom: 0.4rem;
-}
-
-.vb {
-  font-size: 0.88rem;
-  color: var(--dd-ink);
-  line-height: 1.6;
-}
-
-/* CTA strip */
-.cta {
-  margin-top: 3rem;
-  border: 1px solid var(--dd-bdr);
-  background: var(--dd-dark);
-  color: var(--dd-card);
-  padding: 2.5rem;
-  text-align: center;
-}
-
-.cta h2 {
-  font-family: var(--dd-font-head);
-  font-weight: 800;
-  font-size: clamp(1.5rem, 3vw, 2.2rem);
-  text-transform: uppercase;
-  color: var(--dd-card) !important;
-  letter-spacing: -0.02em;
-  margin-bottom: 0.75rem;
-}
-
-.cta h2 span {
-  color: var(--dd-orange);
-}
-
-.cta p {
-  color: var(--dd-muted);
-  font-size: 0.95rem;
-  margin-bottom: 2rem;
-  max-width: 520px;
-  margin-left: auto;
-  margin-right: auto;
-}
-
-/* Button */
-.btn {
-  display: inline-block;
-  font-family: var(--dd-font-head);
-  font-weight: 700;
-  font-size: 0.8rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  border: 1px solid var(--dd-orange);
-  color: var(--dd-ink);
-  background: var(--dd-orange);
-  padding: 1rem 1.5rem;
-  text-decoration: none;
-  transition: all 0.2s;
-}
-
-.btn:hover {
-  background: var(--dd-card);
-  color: var(--dd-ink);
-}
-
-.btn.ghost {
-  background: transparent;
-  color: var(--dd-card);
-  border-color: var(--dd-muted);
-}
-
-.btn.ghost:hover {
-  background: var(--dd-dark);
-  border-color: var(--dd-muted);
-}
-
-/* Footer */
-footer {
-  text-align: center;
-  font-size: 0.7rem;
-  font-weight: 700;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-  color: var(--dd-muted);
-  padding: 2rem 1rem 1rem;
-  border-top: 1px solid var(--dd-frame);
-  margin-top: 3rem;
-}
-
-footer a {
-  color: var(--dd-orange);
-  text-decoration: none;
-}
-
-footer a:hover {
-  text-decoration: underline;
-}
-
-/* Gate overlay (access control) */
-#dd-gate {
-  position: fixed;
-  inset: 0;
-  background: rgba(17, 17, 17, 0.85);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 1.5rem;
-  z-index: 1000;
-}
-
-.gate-inner {
-  max-width: 520px;
-  background: var(--dd-card);
-  border: 1px solid var(--dd-ink);
-  padding: 2.5rem;
-  text-align: center;
-}
-
-.gate-inner .logo {
-  margin-bottom: 1.5rem;
-}
-
-.gate-inner h2 {
-  font-family: var(--dd-font-head);
-  font-weight: 800;
-  font-size: clamp(1.5rem, 3vw, 2.2rem);
-  text-transform: uppercase;
-  color: var(--dd-ink);
-  letter-spacing: -0.02em;
-  margin-bottom: 0.75rem;
-}
-
-.gate-inner h2 span {
-  color: var(--dd-orange);
-}
-
-.gate-sub {
-  font-size: 0.85rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--dd-blue);
-  margin-bottom: 0.75rem;
-}
-
-.gate-why {
-  font-size: 0.9rem;
-  font-weight: 500;
-  color: var(--dd-ink);
-  margin-bottom: 1.5rem;
-  line-height: 1.6;
-}
-
-.gate-privacy {
-  font-size: 0.65rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--dd-muted);
-  margin-top: 1.5rem;
-}
-
-/* Navigation (top bar inside .wrap) */
-nav {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  border-bottom: 1px solid var(--dd-bdr);
-  padding-bottom: 1.5rem;
-  margin-bottom: 3rem;
-  flex-wrap: wrap;
-  gap: 1rem;
-}
-
-.dd-privacy {
-  margin-top: 0.5rem;
-  width: 100%;
-  font-size: 0.65rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--dd-muted);
-  text-align: center;
-}
-
-/* Orientation block */
-.orient {
-  border-left: 1px solid var(--dd-orange);
-  padding: 0.75rem 1.25rem;
-  background: var(--dd-card);
-  margin-bottom: 2rem;
-}
-
-.orient p {
-  font-size: 0.85rem;
-  font-weight: 500;
-  color: var(--dd-ink);
-  line-height: 1.6;
-  max-width: 600px;
-}
-
-/* Grid layouts */
-.grid {
-  display: grid;
-  grid-template-columns: 1fr 2fr;
-  gap: 2rem;
-  align-items: start;
-}
-
-@media (max-width: 900px) {
-  .grid { grid-template-columns: 1fr; }
-}
-
-/* Right column */
-.rc {
-  display: flex;
-  flex-direction: column;
-  gap: 1.5rem;
-}
-
-/* Vulnerability/Comparison card */
-.vc {
-  background: var(--dd-card);
-  border: 1px solid var(--dd-bdr);
-  padding: 1.5rem;
-}
-
-.vh {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  border-bottom: 1px solid var(--dd-bdr);
-  padding-bottom: 0.75rem;
-  margin-bottom: 1.25rem;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-}
-
-.vhl {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-}
-
-.vhl h3 {
-  font-size: 0.65rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--dd-ink);
-}
-
-.vtag {
-  font-size: 0.6rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  border: 1px solid var(--dd-bdr);
-  background: var(--dd-card);
-  color: var(--dd-red);
-  padding: 0.25rem 0.6rem;
-}
-
-/* Pitch/Script card */
-.pc {
-  background: var(--dd-panel);
-  border: 1px solid var(--dd-bdr);
-  padding: 1.5rem;
-}
-
-.ph {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  border-bottom: 1px solid var(--dd-bdr);
-  padding-bottom: 0.75rem;
-  margin-bottom: 1.25rem;
-}
-
-.ph h3 {
-  font-size: 0.65rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--dd-ink);
-}
-
-.ps {
-  background: var(--dd-card);
-  border: 1px solid var(--dd-bdr);
-  padding: 1.5rem;
-  font-size: 0.95rem;
-  line-height: 1.75;
-  color: var(--dd-ink);
-  font-weight: 500;
-}
-
-.ps p {
-  margin-bottom: 1rem;
-  max-width: 100%;
-}
-
-.ps p:last-child {
-  margin-bottom: 0;
-}
-
-.hl {
-  font-style: italic;
-  font-weight: 700;
-  text-transform: uppercase;
-  text-decoration: underline;
-  text-decoration-color: var(--dd-orange);
-  text-underline-offset: 3px;
-}
-
-.no { color: var(--dd-orange); font-weight: 700; }
-.nb { font-size: 1.2rem; font-weight: 800; }
-.nu { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 3px; }
-
-.ps-intro {
-  font-size: 0.85rem;
-  font-weight: 500;
-  color: var(--dd-muted);
-  margin: -0.5rem 0 1rem;
-  line-height: 1.6;
-}
-
-.ps-lease {
-  font-size: 0.9rem;
-  font-weight: 500;
-  color: var(--dd-ink);
-  margin-top: 0.5rem;
-  max-width: 100%;
-}
-
-.ps-lease strong {
-  font-weight: 800;
-  color: var(--dd-orange);
-}
-
-/* Strike-through price */
-.stk {
-  font-family: var(--dd-font-head);
-  font-weight: 800;
-  font-size: 2rem;
-  color: var(--dd-muted);
-  text-decoration: line-through;
-  display: inline-block;
-}
-
-.plus {
-  font-size: 1.1rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  color: var(--dd-red);
-  margin-left: 0.75rem;
-}
-
-.sav {
-  font-size: 0.9rem;
-  font-weight: 500;
-  color: var(--dd-ink);
-  margin-top: 0.75rem;
-  max-width: 100%;
-}
-
-.sav strong {
-  font-weight: 700;
-  text-decoration: underline;
-}
-
-/* List cards */
-.list-card {
-  background: var(--dd-card);
-  border: 1px solid var(--dd-bdr);
-  padding: 1.75rem;
-  margin-bottom: 1.5rem;
-}
-
-.list-card h3 {
-  font-family: var(--dd-font-head);
-  font-size: 0.9rem;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  border-bottom: 1px solid var(--dd-bdr);
-  padding-bottom: 0.75rem;
-  margin-bottom: 1rem;
-}
-
-.list-card ul {
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 0.6rem;
-}
-
-.list-card li {
-  font-size: 0.88rem;
-  padding-left: 1.15rem;
-  position: relative;
-  color: var(--dd-ink);
-  line-height: 1.5;
-}
-
-.list-card li::before {
-  content: "▪";
-  position: absolute;
-  left: 0;
-  color: var(--dd-orange);
-  font-weight: 900;
-}
-
-/* Recommendation pills */
-.rec-pills {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  margin-bottom: 1rem;
-}
-
-.rec-pill {
-  font-family: var(--dd-font-head);
-  font-size: 0.68rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  padding: 0.3rem 0.6rem;
-  border: 1px solid var(--dd-bdr);
-  background: var(--dd-panel);
-  color: var(--dd-ink);
-}
-
-.rec-pill.asset {
-  background: var(--dd-blue);
-  color: var(--dd-ink);
-}
-
-/* Keyword tiers */
-.kw-tiers {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-}
-
-.kw-group {
-  border-left: 2px solid var(--dd-blue);
-  padding-left: 0.85rem;
-}
-
-.kw-group-title {
-  font-size: 0.68rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--dd-muted);
-  margin-bottom: 0.35rem;
-}
-
-.kw-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.45rem;
-}
-
-.kw-tag {
-  font-family: var(--dd-font-head);
-  font-size: 0.75rem;
-  background: var(--dd-panel);
-  border: 1px solid var(--dd-bdr);
-  padding: 0.25rem 0.55rem;
-  color: var(--dd-ink);
-}
-
-/* Goldmine banner */
-.goldmine-banner {
-  background: var(--dd-dark);
-  color: var(--dd-card);
-  border: 1px solid var(--dd-bdr);
-  border-left: 6px solid var(--dd-orange);
-  padding: 1rem 1.25rem;
-  margin-bottom: 1.5rem;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  flex-wrap: wrap;
-}
-
-.goldmine-banner.hidden {
-  display: none;
-}
-
-.gm-badge {
-  background: var(--dd-orange);
-  color: var(--dd-ink);
-  font-family: var(--dd-font-head);
-  font-weight: 900;
-  font-size: 0.75rem;
-  padding: 0.35rem 0.65rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-}
-
-.gm-text {
-  font-size: 0.85rem;
-  font-weight: 700;
-  color: var(--dd-card);
-}
-
-/* Score bars */
-.score-bars {
-  display: flex;
-  flex-direction: column;
-  gap: 0.9rem;
-}
-
-.sb-row {
-  display: flex;
-  flex-direction: column;
-  gap: 0.3rem;
-}
-
-.sb-meta {
-  display: flex;
-  justify-content: space-between;
-  font-size: 0.7rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.sb-track {
-  width: 100%;
-  height: 10px;
-  background: var(--dd-panel);
-  border: 1px solid var(--dd-bdr);
-}
-
-.sb-fill {
-  height: 100%;
-  transition: width 0.2s ease;
-}
-
-/* ROI grid */
-.roi-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 0.85rem;
-}
-
-@media (max-width: 640px) {
-  .roi-grid { grid-template-columns: 1fr; }
-}
-
-.roi-box {
-  border: 1px solid var(--dd-bdr);
-  padding: 1rem 0.85rem;
-  background: var(--dd-panel);
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}
-
-.roi-box.featured {
-  background: var(--dd-dark);
-  color: var(--dd-card);
-}
-
-.roi-box.featured .roi-lbl {
-  color: var(--dd-orange);
-}
-
-.roi-box.featured .roi-val {
-  color: var(--dd-card);
-}
-
-.roi-box.featured .roi-sub {
-  color: var(--dd-muted);
-}
-
-.roi-lbl {
-  font-size: 0.65rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  color: var(--dd-muted);
-}
-
-.roi-val {
-  font-family: var(--dd-font-head);
-  font-size: 1.35rem;
-  font-weight: 800;
-  margin: 0.4rem 0;
-  color: var(--dd-ink);
-}
-
-.roi-sub {
-  font-size: 0.7rem;
-  color: var(--dd-muted);
-}
-
-/* Autofill message */
-.autofill {
-  margin-top: 0.4rem;
-  font-size: 0.7rem;
-  font-weight: 700;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  color: var(--dd-blue);
-}
-
-.autofill.ok {
-  color: var(--dd-blue);
-}
-
-/* Section divider */
-.section-divider {
-  margin-top: 2rem;
-}
-
-/* Input row (2-col) */
-.input-row {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1rem;
-}
-
-@media (max-width: 600px) {
-  .input-row {
-    grid-template-columns: 1fr;
-    gap: 0;
+  :root {
+    --dd-orange: #F18B25 !important;
+    --dd-aqua: #47B7D4 !important;
+    --dd-blue: #47B7D4 !important;
+    --dd-deepred: #C20F0A !important;
+    --dd-red: #C20F0A !important;
+    --dd-canvas-bg: #FFF9FC !important;
+    --dd-bg: #FFF9FC !important;
+    --dd-card-bg: #FFFFFF !important;
+    --dd-card: #FFFFFF !important;
+    --dd-panel: #FFFAF5 !important;
+    --dd-ink: #111111 !important;
+    --dd-text: #111111 !important;
+    --dd-muted: #5F5F5F !important;
+    --dd-border: 1px solid #111111 !important;
+    --dd-line: #111111 !important;
+    --dd-bdr: #111111 !important;
+    --dd-radius: 0px !important;
+    --dd-shadow: none !important;
+
+    /* Legacy variable aliases */
+    --bg: #FFF9FC !important;
+    --card: #FFFFFF !important;
+    --card-bg: #FFFFFF !important;
+    --panel: #FFFAF5 !important;
+    --text: #111111 !important;
+    --ink: #111111 !important;
+    --dk: #111111 !important;
+    --muted: #5F5F5F !important;
+    --border: 1px solid #111111 !important;
+    --line: #111111 !important;
+    --bdr: 1px solid #111111 !important;
+    --or: #F18B25 !important;
+    --orange: #F18B25 !important;
+    --bl: #47B7D4 !important;
+    --aqua: #47B7D4 !important;
+    --rd: #C20F0A !important;
+    --red: #C20F0A !important;
   }
-}
 
-/* Modes toggle */
-.modes {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1.25rem;
-  margin-bottom: 2rem;
-}
+  /* Strict Brand Reset: zero border radius and no shadow on all elements */
+  *, *::before, *::after {
+    border-radius: 0px !important;
+    box-shadow: none !important;
+  }
 
-@media (max-width: 760px) {
-  .modes { grid-template-columns: 1fr; }
-}
+  body {
+    background-color: #FFF9FC !important;
+    color: #111111 !important;
+    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
+    -webkit-font-smoothing: antialiased !important;
+    line-height: 1.6;
+  }
 
-.mode {
-  display: flex;
-  flex-direction: column;
-  border: 1px solid var(--dd-bdr);
-  background: var(--dd-card);
-  padding: 1.25rem;
-  text-align: left;
-  cursor: pointer;
-  transition: transform 0.1s;
-}
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
+    color: #111111 !important;
+    letter-spacing: -0.025em !important;
+    text-transform: uppercase;
+  }
 
-.mode:hover {
-  transform: translateY(-2px);
-}
+  .mono, code, pre, .dd-badge, .badge, .tag {
+    font-family: 'JetBrains Mono', monospace !important;
+  }
 
-.mode.active {
-  background: var(--dd-dark);
-  color: var(--dd-card);
-}
+  input:focus, select:focus, textarea:focus, button:focus {
+    outline: 2px solid #F18B25 !important;
+    outline-offset: 1px !important;
+  }
 
-.mode.active .mode-num {
-  color: var(--dd-orange);
-}
+  /* ── Header / Brandbar (Framed & Content-Width Aligned) ── */
+  .dd-brandbar {
+    display: block !important;
+    width: 100% !important;
+    background: var(--dd-canvas-bg, #FFF9FC) !important;
+    border-bottom: 1px solid #111111 !important;
+    padding: 12px 24px !important;
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 9999 !important;
+    box-sizing: border-box !important;
+  }
 
-.mode.active .mode-title {
-  color: var(--dd-card);
-}
+  .dd-brandbar-inner {
+    max-width: 1140px !important;
+    margin: 0 auto !important;
+    width: 100% !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    box-sizing: border-box !important;
+  }
 
-.mode.active .mode-desc {
-  color: var(--dd-muted);
-}
+  .dd-brandmark {
+    display: inline-flex !important;
+    align-items: center !important;
+    border: 1px solid #111111 !important;
+    padding: 6px 12px !important;
+    background: #FFFFFF !important;
+    text-decoration: none !important;
+    font-family: 'Inter', -apple-system, sans-serif !important;
+    font-weight: 900 !important;
+    font-size: 13px !important;
+    line-height: 1 !important;
+    letter-spacing: -0.04em !important;
+    text-transform: uppercase !important;
+    color: #111111 !important;
+    border-radius: 0px !important;
+    box-shadow: none !important;
+  }
 
-.mode-num {
-  font-size: 0.65rem;
-  font-weight: 700;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-  color: var(--dd-orange);
-}
+  .dd-brandmark em {
+    font-style: italic !important;
+    color: #F18B25 !important;
+  }
 
-.mode-title {
-  font-family: var(--dd-font-head);
-  font-weight: 800;
-  font-size: 1.15rem;
-  letter-spacing: -0.02em;
-  margin-top: 0.35rem;
-}
+  .dd-brandbar-label {
+    display: inline-flex !important;
+    align-items: center !important;
+    border: 1px solid #111111 !important;
+    padding: 6px 12px !important;
+    background: #FFFFFF !important;
+    font-family: 'JetBrains Mono', 'Inter', monospace, sans-serif !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.12em !important;
+    text-transform: uppercase !important;
+    color: #111111 !important;
+    border-radius: 0px !important;
+    box-shadow: none !important;
+    text-align: right !important;
+  }
 
-.mode-desc {
-  font-size: 0.85rem;
-  color: var(--dd-muted);
-  margin-top: 0.4rem;
-  line-height: 1.5;
-}
-
-/* Blueprint section */
-.blueprint-section {
-  margin-top: 2rem;
-  padding-top: 2rem;
-  border-top: 1px solid var(--dd-bdr);
-}
-
-.blueprint-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 1.5rem;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-}
-
-.blueprint-header h2 {
-  font-family: var(--dd-font-head);
-  font-weight: 800;
-  font-size: 1.15rem;
-  text-transform: uppercase;
-  letter-spacing: -0.02em;
-}
-
-.blueprint-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1.5rem;
-  align-items: stretch;
-}
-
-@media (max-width: 920px) {
-  .blueprint-grid { grid-template-columns: 1fr; }
-}
-
-.blueprint-grid .list-card {
-  margin-bottom: 0;
-  height: 100%;
-}
-
+  /* Print to PDF Optimization */
+  @media print {
+    @page {
+      size: letter;
+      margin: 16mm 14mm;
+    }
+    html, body {
+      background: #FFFFFF !important;
+      color: #111111 !important;
+      font-size: 10.5pt !important;
+      line-height: 1.5 !important;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .dd-brandbar, .dd-brand-topbar, nav, header.dd-brandbar, .no-print, button, .btn, #dd-gate, .scroll-progress {
+      display: none !important;
+    }
+    .chapter-header, .page-break, .print-page-break {
+      break-before: page !important;
+      page-break-before: always !important;
+    }
+    .card, .widget, .callout, table, tr, .checklist-item, blockquote {
+      break-inside: avoid !important;
+      page-break-inside: avoid !important;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      color: #111111 !important;
+      break-after: avoid !important;
+      page-break-after: avoid !important;
+    }
+  }
 </style>
 
-<!-- Brand Compliance Sweep (single consolidated block) -->
+
 <style>
 /* ===== DIGITALLY DEFINED Brand Compliance Sweep — Flat Soft Brutalism ===== */
 *, *::before, *::after {
-  border-radius:0px !important;
-  box-shadow:none;
+  border-radius: 0px !important;
+  box-shadow: none !important;
   background-image: none !important;
 }
 [style] { box-shadow:none; }
@@ -1276,43 +195,40 @@ nav {
 </head>
 <body>
 
-<!-- Official Brand Bar (place at very top of body) -->
+
 <header class="dd-brandbar" role="banner">
-  <a href="https://dashboard.digitallydefined.agency" class="dd-brandmark" style="border:1px solid #111111;padding:6px 10px;background:#FFFFFF;display:inline-block;text-decoration:none;font-family:'Inter',sans-serif;font-weight:900;font-size:14px;line-height:1;letter-spacing:-0.04em;text-transform:uppercase;color:#111111">
-    DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em>
-  </a>
-  <span class="dd-brandbar-label">DIGITAL PRODUCT SUITE</span>
+  <div class="dd-brandbar-inner">
+    <a href="https://dashboard.digitallydefined.agency" class="dd-brandmark">
+      DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em>
+    </a>
+    <span class="dd-brandbar-label">DIGITAL PRODUCT SUITE</span>
+  </div>
 </header>
 
-<!-- Page Wrapper -->
+
 <div class="wrap">
 
-  <!-- Navigation (optional, inside wrap) -->
+  
   <nav>
     <span class="dd-badge">01</span>
     <div class="dd-privacy">Your inputs stay on this device. No sign-up. No tracking.</div>
   </nav>
 
-  <!-- Hero Section -->
-  <header class="hero">
-    <div class="eyebrow">Tool Category</div>
-    <h1>Tool Name <span>Subtitle</span></h1>
-    <p class="hero-sub">One sentence describing what this tool does and the outcome it delivers.</p>
-    <p class="hero-privacy">Your inputs stay on this device. Nothing is stored or sent.</p>
-  </header>
+  
+  
 
-  <!-- Orientation / Instructions -->
+  
   <div class="orient">
     <p>Brief instruction on how to use the tool. Keep it to 1-2 sentences.</p>
   </div>
 
-  <!-- Main Content Grid -->
+  
   <div class="grid">
-    <!-- LEFT: Input Panel -->
+    
     <div>
       <div class="card">
         <div class="ch">
-          <!-- SVG icon (22x22, stroke #F18B25, stroke-width 2.5) -->
+          
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F18B25" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="12" cy="12" r="10"/>
             <line x1="22" y1="12" x2="2" y2="12"/>
@@ -1321,7 +237,7 @@ nav {
           <h2>Input Section Title</h2>
         </div>
 
-        <!-- Input Group -->
+        
         <div class="ig">
           <div class="il"><span>Input Label</span><span class="vo" id="output-value">Default</span></div>
           <input type="range" id="input-id" min="0" max="100" step="1" value="50">
@@ -1343,9 +259,9 @@ nav {
       </div>
     </div>
 
-    <!-- RIGHT: Results Panel -->
+    
     <div class="rc">
-      <!-- Revenue Hero (dark block) -->
+      
       <div class="rev">
         <div class="bgi">
           <svg width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
@@ -1358,7 +274,7 @@ nav {
         <p class="sub">Supporting context. <strong id="dynamic-name">Name</strong> generates this result.</p>
       </div>
 
-      <!-- Dual Metric Cards -->
+      
       <div class="dg">
         <div class="mc">
           <div class="mh">
@@ -1383,7 +299,7 @@ nav {
         </div>
       </div>
 
-      <!-- Verdict / Comparison Card -->
+      
       <div class="vc">
         <div class="vh">
           <div class="vhl">
@@ -1401,7 +317,7 @@ nav {
         <p class="sav">Your advantage saves <strong id="savings">$0</strong> in monthly overhead.</p>
       </div>
 
-      <!-- Script / Action Card -->
+      
       <div class="pc">
         <div class="ph">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#47B7D4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
@@ -1422,7 +338,7 @@ nav {
     </div>
   </div>
 
-  <!-- Full-Width Blueprint / Extended Content (optional) -->
+  
   <section class="blueprint-section" aria-label="Extended Strategy">
     <div class="blueprint-header">
       <h2>Extended Strategy & Execution Blueprint</h2>
@@ -1453,7 +369,7 @@ nav {
     </div>
   </section>
 
-  <!-- CTA Strip -->
+  
   <div class="cta">
     <h2>You Have the Numbers. <span>Now Get the Full Model.</span></h2>
     <p>The free calculator above is a snapshot. The full system gives you projections, modeling, valuation, benchmarks, and forecasting — all in one place.</p>
@@ -1463,30 +379,24 @@ nav {
 
 </div>
 
-<!-- Footer -->
+
 <footer>
   &copy; 2026 <a href="https://digitallydefined.store" target="_blank" rel="noopener noreferrer">DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em></a> &mdash; Digital Real Estate Group &mdash; All Rights Reserved
 </footer>
 
-<!-- Access Gate Overlay (optional - include if tool requires token access) -->
-<!-- 
-<div id="dd-gate">
-  <div class="gate-inner">
-    <div class="logo">
-      <a href="https://dashboard.digitallydefined.agency" class="dd-brandmark" style="border:1px solid #111111;padding:6px 10px;background:#FFFFFF;display:inline-block;text-decoration:none;font-family:'Inter',sans-serif;font-weight:900;font-size:14px;line-height:1;letter-spacing:-0.04em;text-transform:uppercase;color:#111111">
-        DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em>
-      </a>
-    </div>
-    <h2>Tool Name <span>Calculator</span></h2>
-    <p class="gate-sub">This tool shows you the key metric in 30 seconds — no sign-up, no tracking.</p>
-    <p class="gate-why">Full access unlocks the complete model. Get it on Gumroad and bring this tool back with your token.</p>
-    <a href="https://francescaonline.gumroad.com/l/digital-business-os" class="btn" target="_blank" rel="noopener noreferrer">Get Full Access on Gumroad</a>
-    <p class="gate-privacy">Your inputs stay on this device. Nothing is stored or sent.</p>
-  </div>
-</div>
--->
 
-<!-- JavaScript (replace with your tool's logic) -->
+
+  
+    
+      
+        DIGITALLYDEFINED
+      
+    
+    Tool Name Calculator
+    This tool shows you the key metric in 30 seconds — no sign-up, no tracking.
+    Full access unlocks the complete model. Get it on Gumroad and bring this tool back with your token.
+    Get Full Access on Gumroad
+    Your inputs stay on this device. Nothing is stored or sent.
 <script>
 // ============================================
 // TOOL NAME - Calculator Logic

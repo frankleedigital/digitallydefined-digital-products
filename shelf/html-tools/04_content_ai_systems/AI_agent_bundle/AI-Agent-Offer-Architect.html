@@ -1,9 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- DD-MIGRATED:1.0.0 -->
+  
+  
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AI Agent Offer Architect | DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em></title>
+    <title>AI Agent Offer Architect | DigitallyDefined</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -40,7 +43,7 @@
 
         .in-input {
             width: 100%; background: #fff; border: 1px solid #111111; padding: 0.5rem 0.6rem;
-            font-family:'DM Sans', sans-serif; font-size: 0.9rem; border-radius:0px transition: all 0.2s ease;
+            font-family:'DM Sans', sans-serif; font-size: 0.9rem; border-radius:0px all 0.2s ease;
         }
         .in-input:focus { outline: none; background-color: #FFF9FC; box-shadow:none}
         .in-input::placeholder { color: #5F5F5F; }
@@ -107,263 +110,196 @@
         #toast { }
         .toast-box { background: #fff; border: 1px solid #111111; padding: 0.75rem 1rem; box-shadow:none; }
     </style>
+
+
+<!-- DigitallyDefined Brand Standards (Strict 0px Soft-Brutalism) -->
 <style id="dd-brand-standard">
-/* ============================================================================
-   DIGITALLY DEFINED — Official Brand Standard v2.0
-   Source of truth for every digital product. See brand/README.md.
-   Inlined into each product's <style id="dd-brand-standard"> by
-   scripts/apply_brand.py — do not hand-edit the copies.
+  :root {
+    --dd-orange: #F18B25 !important;
+    --dd-aqua: #47B7D4 !important;
+    --dd-blue: #47B7D4 !important;
+    --dd-deepred: #C20F0A !important;
+    --dd-red: #C20F0A !important;
+    --dd-canvas-bg: #FFF9FC !important;
+    --dd-bg: #FFF9FC !important;
+    --dd-card-bg: #FFFFFF !important;
+    --dd-card: #FFFFFF !important;
+    --dd-panel: #FFFAF5 !important;
+    --dd-ink: #111111 !important;
+    --dd-text: #111111 !important;
+    --dd-muted: #5F5F5F !important;
+    --dd-border: 1px solid #111111 !important;
+    --dd-line: #111111 !important;
+    --dd-bdr: #111111 !important;
+    --dd-radius: 0px !important;
+    --dd-shadow: none !important;
 
-   Spec (from the official brand file):
-     • 3-colour system: #F18B25 primary, #47B7D4 secondary, #C20F0A important
-     • 1px solid #111111 frame on every card, button, badge, input
-     • rounded-none: 0px radius everywhere
-     • flat: no box-shadows, no gradients-as-decoration
-     • Inter 900 italic "DEFINED." logotype beside upright "DIGITALLY"
-     • Inter for headings / UI / buttons, DM Sans for body copy
-     • Outcome-first, non-technical, Gen X voice
-   ========================================================================= */
+    /* Legacy variable aliases */
+    --bg: #FFF9FC !important;
+    --card: #FFFFFF !important;
+    --card-bg: #FFFFFF !important;
+    --panel: #FFFAF5 !important;
+    --text: #111111 !important;
+    --ink: #111111 !important;
+    --dk: #111111 !important;
+    --muted: #5F5F5F !important;
+    --border: 1px solid #111111 !important;
+    --line: #111111 !important;
+    --bdr: 1px solid #111111 !important;
+    --or: #F18B25 !important;
+    --orange: #F18B25 !important;
+    --bl: #47B7D4 !important;
+    --aqua: #47B7D4 !important;
+    --rd: #C20F0A !important;
+    --red: #C20F0A !important;
+  }
 
-:root {
-  /* ── 1. Brand roles ─────────────────────────────────────────────────── */
-  --dd-orange: #F18B25 !important;   /* PRIMARY   — CTAs, active state, default accent */
-  --dd-blue:   #47B7D4 !important;   /* SECONDARY — supporting modules, metrics, tech */
-  --dd-red:    #C20F0A !important;   /* IMPORTANT — alerts, security, critical only  */
+  /* Strict Brand Reset: zero border radius and no shadow on all elements */
+  *, *::before, *::after {
+    border-radius: 0px !important;
+    box-shadow: none !important;
+  }
 
-  /* ── 2. Surfaces ────────────────────────────────────────────────────── */
-  --dd-bg:             #FFF9FC !important;  /* page */
-  --dd-card:           #FFFFFF !important;  /* card / panel face */
-  --dd-panel:          #FFFAF5 !important;  /* inset well */
-  --dd-dark:           #111111 !important;  /* brutal-dark block */
-  --dd-accent-surface: #FFFC97 !important;  /* brand banner strip */
+  body {
+    background-color: #FFF9FC !important;
+    color: #111111 !important;
+    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
+    -webkit-font-smoothing: antialiased !important;
+    line-height: 1.6;
+  }
 
-  /* Derived washes — tints of the 3 roles, no new hues introduced */
-  --dd-wash-orange: #FFF0DE !important;
-  --dd-wash-blue:   #E6F5F9 !important;
-  --dd-wash-red:    #FBEAEA !important;
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
+    color: #111111 !important;
+    letter-spacing: -0.025em !important;
+    text-transform: uppercase;
+  }
 
-  /* ── 3. Ink & line ──────────────────────────────────────────────────── */
-  --dd-ink:   #111111 !important;
-  --dd-muted: #5F5F5F !important;
-  --dd-line:  #111111 !important;
-  --dd-bdr:   #111111 !important;   /* colour only — pair with `1px solid` */
+  .mono, code, pre, .dd-badge, .badge, .tag {
+    font-family: 'JetBrains Mono', monospace !important;
+  }
 
-  /* ── 4. Structure: always square, always flat ───────────────────────── */
-  --dd-radius: 0px !important;
-  --dd-shadow: none !important;
+  input:focus, select:focus, textarea:focus, button:focus {
+    outline: 2px solid #F18B25 !important;
+    outline-offset: 1px !important;
+  }
 
-  /* ── 5. Type ────────────────────────────────────────────────────────── */
-  --dd-font-head: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif !important;
-  --dd-font-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif !important;
+  /* ── Header / Brandbar (Framed & Content-Width Aligned) ── */
+  .dd-brandbar {
+    display: block !important;
+    width: 100% !important;
+    background: var(--dd-canvas-bg, #FFF9FC) !important;
+    border-bottom: 1px solid #111111 !important;
+    padding: 12px 24px !important;
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 9999 !important;
+    box-sizing: border-box !important;
+  }
 
-  /* ── 6. Legacy aliases ──────────────────────────────────────────────────
-     Every variable name used across the catalogue, pointing at the token
-     it should have been. Colour tokens only — structural vars are colours,
-     and every `border:` declaration is rewritten to `1px solid var(...)`
-     so the shorthand can never resolve to an invalid value.              */
-  --bg: var(--dd-bg) !important;
-  --cream-bg: var(--dd-bg) !important;
-  --cream: var(--dd-bg) !important;
-  --card-bg: var(--dd-card) !important;
-  --card: var(--dd-card) !important;
-  --dd-card-bg: var(--dd-card) !important;
-  --pure-white: #FFFFFF !important;
-  --white: #FFFFFF !important;
-  --dd-white: #FFFFFF !important;
-  --panel: var(--dd-panel) !important;
-  --light-gray: var(--dd-panel) !important;
+  .dd-brandbar-inner {
+    max-width: 1140px !important;
+    margin: 0 auto !important;
+    width: 100% !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    box-sizing: border-box !important;
+  }
 
-  --text: var(--dd-ink) !important;
-  --dd-text: var(--dd-ink) !important;
-  --ink: var(--dd-ink) !important;
-  --dk: var(--dd-ink) !important;
-  --black: var(--dd-ink) !important;
-  --dark-grey: var(--dd-ink) !important;
-  --medium-grey: var(--dd-muted) !important;
-  --muted: var(--dd-muted) !important;
+  .dd-brandmark {
+    display: inline-flex !important;
+    align-items: center !important;
+    border: 1px solid #111111 !important;
+    padding: 6px 12px !important;
+    background: #FFFFFF !important;
+    text-decoration: none !important;
+    font-family: 'Inter', -apple-system, sans-serif !important;
+    font-weight: 900 !important;
+    font-size: 13px !important;
+    line-height: 1 !important;
+    letter-spacing: -0.04em !important;
+    text-transform: uppercase !important;
+    color: #111111 !important;
+    border-radius: 0px !important;
+    box-shadow: none !important;
+  }
 
-  --border: var(--dd-line) !important;
-  --dd-border: var(--dd-line) !important;
-  --bdr: var(--dd-line) !important;
-  --line: var(--dd-line) !important;
-  --frame: var(--dd-line) !important;
-  --dd-frame: var(--dd-line) !important;
-  --dd-frame-sm: var(--dd-line) !important;
-  --black-border: var(--dd-line) !important;
-  --border-gray: var(--dd-line) !important;
+  .dd-brandmark em {
+    font-style: italic !important;
+    color: #F18B25 !important;
+  }
 
-  --or: var(--dd-orange) !important;
-  --orange: var(--dd-orange) !important;
-  --orange-highlight: var(--dd-orange) !important;
-  --accent: var(--dd-orange) !important;
-  --primary: var(--dd-orange) !important;
+  .dd-brandbar-label {
+    display: inline-flex !important;
+    align-items: center !important;
+    border: 1px solid #111111 !important;
+    padding: 6px 12px !important;
+    background: #FFFFFF !important;
+    font-family: 'JetBrains Mono', 'Inter', monospace, sans-serif !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.12em !important;
+    text-transform: uppercase !important;
+    color: #111111 !important;
+    border-radius: 0px !important;
+    box-shadow: none !important;
+    text-align: right !important;
+  }
 
-  --bl: var(--dd-blue) !important;
-  --aqua: var(--dd-blue) !important;
-  --dd-aqua: var(--dd-blue) !important;
-  --aqua-blue: var(--dd-blue) !important;
-  --secondary: var(--dd-blue) !important;
-  --dd-accent-primary: var(--dd-orange) !important;
-  --dd-accent-secondary: var(--dd-blue) !important;
-
-  --rd: var(--dd-red) !important;
-  --red: var(--dd-red) !important;
-  --deep-red-warning: var(--dd-red) !important;
-  --tertiary: var(--dd-red) !important;
-  --dd-accent-tertiary: var(--dd-red) !important;
-
-  --dark: var(--dd-dark) !important;
-
-  --font-head: var(--dd-font-head) !important;
-  --font-body: var(--dd-font-body) !important;
-  --font-sans: var(--dd-font-body) !important;
-  --font-mono: var(--dd-font-head) !important;
-}
-
-/* ── Flat + square: the two non-negotiable brutalist rules ─────────────── */
-*,
-*::before,
-*::after {
-  border-radius:0px !important;
-  box-shadow:none;
-}
-
-/* ── Type system ───────────────────────────────────────────────────────── */
-body {
-  background-color: var(--dd-bg) !important;
-  color: var(--dd-ink) !important;
-  font-family: var(--dd-font-body) !important;
-  -webkit-font-smoothing: antialiased !important;
-  -moz-osx-font-smoothing: grayscale !important;
-}
-
-h1, h2, h3, h4, h5, h6, .dd-h {
-  font-family: var(--dd-font-head) !important;
-  color: var(--dd-ink) !important;
-  letter-spacing: -0.025em !important;
-}
-
-h1, h2, h3 { font-weight: 900 !important; }
-h4, h5, h6 { font-weight: 800 !important; }
-
-/* Body copy stays DM Sans — inputs included, so nothing falls back to Arial */
-p, li, td, dd, dt, blockquote, figcaption,
-input, select, textarea, optgroup, option {
-  font-family: var(--dd-font-body);
-}
-
-/* Action controls are Inter, 800 — per spec */
-button,
-.btn,
-.cta,
-.dd-btn,
-input[type="submit"],
-input[type="button"] {
-  font-family: var(--dd-font-head) !important;
-  font-weight: 800 !important;
-  letter-spacing: 0.02em !important;
-}
-
-/* Third typefaces retired: Inter covers metric / label duty */
-code, pre, kbd, samp,
-.mono, .font-mono, .dd-badge, .badge, .tag, .eyebrow {
-  font-family: var(--dd-font-head) !important;
-  font-variant-numeric: tabular-nums;
-  letter-spacing: 0.04em !important;
-}
-
-/* ── 1px frame for every Tailwind border-width utility ─────────────────── */
-.border-2, .border-4, .border-8 { border-width: 1px !important; }
-.border-t-2, .border-t-4 { border-top-width: 1px !important; }
-.border-b-2, .border-b-4 { border-bottom-width: 1px !important; }
-.border-l-2, .border-l-4 { border-left-width: 1px !important; }
-.border-r-2, .border-r-4 { border-right-width: 1px !important; }
-.border-x-2, .border-x-4 { border-left-width: 1px !important; border-right-width: 1px !important; }
-.border-y-2, .border-y-4 { border-top-width: 1px !important; border-bottom-width: 1px !important; }
-
-/* ── Focus state: brand orange, always visible (shadows are gone) ─────── */
-:focus-visible,
-input:focus, select:focus, textarea:focus, button:focus, a:focus {
-  outline: 2px solid var(--dd-orange) !important;
-  outline-offset: 2px !important;
-}
-
-/* ── Official brand bar ───────────────────────────────────────────────── */
-.dd-brandbar {
-  display: flex !important;
-  align-items: center !important;
-  justify-content: space-between !important;
-  gap: 12px !important;
-  flex: 0 0 auto !important;
-  width: 100% !important;
-  padding: 10px 16px !important;
-  background: var(--dd-card) !important;
-  border: 0 !important;
-  border-bottom: 1px solid var(--dd-line) !important;
-  font-family: var(--dd-font-head) !important;
-}
-
-.dd-brandmark {
-  display: inline-block;
-  font-family: var(--dd-font-head) !important;
-  font-weight: 900 !important;
-  font-size: 15px;
-  line-height: 1;
-  letter-spacing: -0.04em;
-  text-transform: uppercase;
-  color: var(--dd-ink);
-  text-decoration: none;
-}
-
-.dd-brandmark em {
-  font-style: italic;
-  color: var(--dd-orange);
-}
-
-.dd-brandbar-label {
-  font-family: var(--dd-font-head) !important;
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--dd-muted);
-  text-align: right;
-}
-
-/* Existing in-page logo slots are upgraded to the official lockup */
-.dd-logo-name,
-.logo-text {
-  font-family: var(--dd-font-head) !important;
-  font-weight: 900 !important;
-  letter-spacing: -0.04em !important;
-  text-transform: uppercase;
-}
-
-.dd-logo-name em,
-.logo-text em {
-  font-style: italic !important;
-  color: var(--dd-orange) !important;
-}
-
-@media print {
-  .dd-brandbar { display: none !important; }
-}
-
+  /* Print to PDF Optimization */
+  @media print {
+    @page {
+      size: letter;
+      margin: 16mm 14mm;
+    }
+    html, body {
+      background: #FFFFFF !important;
+      color: #111111 !important;
+      font-size: 10.5pt !important;
+      line-height: 1.5 !important;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .dd-brandbar, .dd-brand-topbar, nav, header.dd-brandbar, .no-print, button, .btn, #dd-gate, .scroll-progress {
+      display: none !important;
+    }
+    .chapter-header, .page-break, .print-page-break {
+      break-before: page !important;
+      page-break-before: always !important;
+    }
+    .card, .widget, .callout, table, tr, .checklist-item, blockquote {
+      break-inside: avoid !important;
+      page-break-inside: avoid !important;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      color: #111111 !important;
+      break-after: avoid !important;
+      page-break-after: avoid !important;
+    }
+  }
 </style>
   <style>
 /* ===== DIGITALLY DEFINED Brand Compliance Sweep — Flat Soft Brutalism ===== */
 *, *::before, *::after {
-  border-radius:0px !important;
-  box-shadow:none;
+  border-radius: 0px !important;
+  box-shadow: none !important;
 }
 [style] { box-shadow:none}
   </style>
 </head>
 <body class="min-h-screen p-4 md:p-8 font-dmsans selection:bg-dd-blue selection:text-white">
-<header class="dd-brandbar" role="banner"><a href="https://dashboard.digitallydefined.agency" class="dd-brandmark" style="border:1px solid #111111;padding:6px 10px;background:#FFFFFF;display:inline-block;text-decoration:none;font-family:'Inter',sans-serif;font-weight:900;font-size:14px;line-height:1;letter-spacing:-0.04em;text-transform:uppercase;color:#111111">DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em></a><span class="dd-brandbar-label">DIGITAL PRODUCT SUITE</span></header>
+<header class="dd-brandbar" role="banner">
+  <div class="dd-brandbar-inner">
+    <a href="https://dashboard.digitallydefined.agency" class="dd-brandmark">
+      DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em>
+    </a>
+    <span class="dd-brandbar-label">DIGITAL PRODUCT SUITE</span>
+  </div>
+</header>
 
 
-    <!-- TOAST -->
+    
     <div id="toast" class="fixed top-4 right-4 z-50 hidden">
         <div class="toast-box">
             <h3 id="toast-title" class="font-inter font-bold text-sm uppercase text-dd-text">Done</h3>
@@ -373,32 +309,10 @@ input:focus, select:focus, textarea:focus, button:focus, a:focus {
 
     <div class="max-w-4xl mx-auto space-y-6">
 
-        <!-- HEADER -->
-        <header class="bg-white p-5 border border-dd-black shadow-brutal flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
-            <div class="flex items-center gap-4">
-                <div class="w-12 h-12 bg-dd-orange border border-dd-black flex items-center justify-center shadow-brutal-sm shrink-0">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="miter">
-                        <rect x="2" y="4" width="20" height="16"></rect>
-                        <line x1="2" y1="10" x2="22" y2="10"></line>
-                        <line x1="6" y1="14" x2="6" y2="14"></line>
-                        <line x1="6" y1="17" x2="6" y2="17"></line>
-                    </svg>
-                </div>
-                <div>
-                    <h1 class="text-xl md:text-2xl font-inter font-black text-dd-text uppercase tracking-tight">AI Agent Offer Architect</h1>
-                    <p class="text-xs md:text-sm font-dmsans text-gray-600 mt-1">11-step evaluation · turns one agent idea into a priced, sellable agency offer</p>
-                </div>
-            </div>
-            <div class="flex flex-col md:items-end gap-2">
-                <div class="example-callout">
-                    <span>◉ HVAC Worked Example</span>
-                    <button onclick="startBlank()">Start Blank</button>
-                </div>
-                <span class="badge badge-pass md:px-4 md:py-2">DIGITALLY<em style="color:#F18B25;font-style:italic">DEFINED</em></span>
-            </div>
-        </header>
+        
+        
 
-        <!-- INPUT -->
+        
         <div class="bg-white border border-dd-black shadow-brutal overflow-hidden">
             <div class="section-header"><h2 class="flex items-center gap-2"><span class="w-3 h-3 bg-dd-blue inline-block border border-dd-black"></span> Input · Agent Idea</h2><span class="text-xs font-dmsans normal-case">one niche / agent</span></div>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-0">
@@ -421,7 +335,7 @@ input:focus, select:focus, textarea:focus, button:focus, a:focus {
             </div>
         </div>
 
-        <!-- TAB NAV -->
+        
         <nav class="flex flex-wrap gap-2">
             <button onclick="switchTab('tab-market')" id="btn-tab-market" class="ws-tab px-3 py-2 font-inter font-bold bg-dd-orange text-black border border-dd-black shadow-brutal hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-brutal-hover transition-all text-xs uppercase">2 · Market</button>
             <button onclick="switchTab('tab-automation')" id="btn-tab-automation" class="ws-tab px-3 py-2 font-inter font-bold bg-white text-dd-text border border-dd-black shadow-brutal hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-brutal-hover transition-all text-xs uppercase">4 · Automation</button>
@@ -436,7 +350,7 @@ input:focus, select:focus, textarea:focus, button:focus, a:focus {
             </button>
         </nav>
 
-        <!-- ============ TAB: MARKET (STEP 2) ============ -->
+        
         <div id="tab-market" class="tab-content active space-y-4">
             <div class="bg-white border border-dd-black shadow-brutal overflow-hidden">
                 <div class="section-header"><h2 class="flex items-center gap-2"><span class="w-3 h-3 bg-dd-orange inline-block border border-dd-black"></span> Step 2 · Market Opportunity</h2><span class="text-xs font-dmsans normal-case">score each 1–10</span></div>
@@ -474,7 +388,7 @@ input:focus, select:focus, textarea:focus, button:focus, a:focus {
             </div>
         </div>
 
-        <!-- ============ TAB: AUTOMATION (STEP 4) ============ -->
+        
         <div id="tab-automation" class="tab-content space-y-4">
             <div class="bg-white border border-dd-black shadow-brutal overflow-hidden">
                 <div class="section-header"><h2 class="flex items-center gap-2"><span class="w-3 h-3 bg-dd-blue inline-block border border-dd-black"></span> Step 4 · Automation Potential</h2><span class="text-xs font-dmsans normal-case">% that can be automated</span></div>
@@ -505,7 +419,7 @@ input:focus, select:focus, textarea:focus, button:focus, a:focus {
             </div>
         </div>
 
-        <!-- ============ TAB: DIFFICULTY (STEP 5) ============ -->
+        
         <div id="tab-difficulty" class="tab-content space-y-4">
             <div class="bg-white border border-dd-black shadow-brutal overflow-hidden">
                 <div class="section-header"><h2 class="flex items-center gap-2"><span class="w-3 h-3 bg-dd-orange inline-block border border-dd-black"></span> Step 5 · Implementation Difficulty</h2><span class="text-xs font-dmsans normal-case">each 1–10 · auto overall</span></div>
@@ -539,7 +453,7 @@ input:focus, select:focus, textarea:focus, button:focus, a:focus {
             </div>
         </div>
 
-        <!-- ============ TAB: ADVANTAGE (STEP 8) ============ -->
+        
         <div id="tab-advantage" class="tab-content space-y-4">
             <div class="bg-white border border-dd-black shadow-brutal overflow-hidden">
                 <div class="section-header"><h2 class="flex items-center gap-2"><span class="w-3 h-3 bg-dd-blue inline-block border border-dd-black"></span> Step 8 · Competitive Advantage</h2><span class="text-xs font-dmsans normal-case">why this offer wins</span></div>
@@ -568,7 +482,7 @@ input:focus, select:focus, textarea:focus, button:focus, a:focus {
             </div>
         </div>
 
-        <!-- ============ TAB: AGENCY FIT (STEP 10) ============ -->
+        
         <div id="tab-fit" class="tab-content space-y-4">
             <div class="bg-white border border-dd-black shadow-brutal overflow-hidden">
                 <div class="section-header"><h2 class="flex items-center gap-2"><span class="w-3 h-3 bg-dd-orange inline-block border border-dd-black"></span> Step 10 · Agency Fit Score</h2><span class="text-xs font-dmsans normal-case">each 1–10</span></div>
@@ -602,15 +516,15 @@ input:focus, select:focus, textarea:focus, button:focus, a:focus {
             </div>
         </div>
 
-        <!-- ============ TAB: GENERATED OUTPUT (STEPS 1,3,6,7,9) ============ -->
+        
         <div id="tab-out" class="tab-content space-y-4">
-            <!-- STEP 1 SUMMARY -->
+            
             <div class="out-card overflow-hidden">
                 <div class="section-header">Step 1 · Agent Summary</div>
                 <div class="kv" id="kv-summary"></div>
             </div>
 
-            <!-- STEP 3 REVENUE -->
+            
             <div class="out-card overflow-hidden">
                 <div class="section-header">Step 3 · Revenue Potential</div>
                 <div class="space-y-2 p-4">
@@ -624,7 +538,7 @@ input:focus, select:focus, textarea:focus, button:focus, a:focus {
                 </div>
             </div>
 
-            <!-- STEP 6 OFFERS -->
+            
             <div class="out-card overflow-hidden">
                 <div class="section-header">Step 6 · Offer Generator <span class="ml-2 normal-case font-dmsans text-xs">auto-derived from the niche + scores — editable</span></div>
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-0">
@@ -667,7 +581,7 @@ input:focus, select:focus, textarea:focus, button:focus, a:focus {
                 </div>
             </div>
 
-            <!-- STEP 7 ACQUISITION -->
+            
             <div class="out-card overflow-hidden">
                 <div class="section-header">Step 7 · Client Acquisition <span class="ml-2 normal-case font-dmsans text-xs">select the 3 that fit</span></div>
                 <div class="grid grid-cols-2 md:grid-cols-4 gap-2 p-4">
@@ -682,7 +596,7 @@ input:focus, select:focus, textarea:focus, button:focus, a:focus {
                 </div>
             </div>
 
-            <!-- STEP 9 PROFITABILITY -->
+            
             <div class="out-card overflow-hidden">
                 <div class="section-header">Step 9 · Profitability Analysis</div>
                 <div class="grid grid-cols-2 md:grid-cols-4 gap-0">
@@ -708,10 +622,10 @@ input:focus, select:focus, textarea:focus, button:focus, a:focus {
             </div>
         </div>
 
-        <!-- ============ TAB: SCORECARD (STEP 11) ============ -->
+        
         <div id="tab-card" class="tab-content space-y-4">
 
-            <!-- STEP 11 SCORECARD -->
+            
             <div class="bg-white border border-dd-black shadow-brutal overflow-hidden">
                 <div class="section-header">Step 11 · Opportunity Scorecard</div>
                 <div class="space-y-3 p-4">
@@ -755,7 +669,7 @@ input:focus, select:focus, textarea:focus, button:focus, a:focus {
                 </div>
             </div>
 
-            <!-- STEP 11 · 11-STEP SCORE BREAKDOWN -->
+            
             <div class="bg-white border border-dd-black shadow-brutal overflow-hidden">
                 <div class="section-header">11-Step Score Breakdown <span class="ml-2 normal-case font-dmsans text-xs">all steps side-by-side · auto-computed</span></div>
                 <div class="p-4">
@@ -781,7 +695,7 @@ input:focus, select:focus, textarea:focus, button:focus, a:focus {
                 </div>
             </div>
 
-            <!-- VERDICT (from total) -->
+            
             <div class="boil p-5 border border-dd-black shadow-brutal flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
                 <div>
                     <p class="text-xs font-inter font-bold uppercase tracking-widest text-gray-400">Overall Classification</p>

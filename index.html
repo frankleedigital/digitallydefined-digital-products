@@ -4,26 +4,32 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DigitallyDefined — Digital Products & Brand Review Vault</title>
-<link href="https://fonts.googleapis.com/css2?display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #FFFCF9;
+    --bg: #FFF9FC;
     --card: #FFFFFF;
     --text: #111111;
     --muted: #5F5F5F;
     --border: #111111;
     --accent: #F18B25;
-    --font-sans: 'Inter', -apple-system, sans-serif;
-    --font-mono: 'Inter', monospace;
+    --aqua: #47B7D4;
+    --deepred: #C20F0A;
+    --font-sans: 'DM Sans', -apple-system, sans-serif;
+    --font-head: 'Inter', -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
   }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; border-radius: 0px !important; box-shadow: none !important; }
   body {
     background: var(--bg);
     color: var(--text);
-    font-family:'Inter';
+    font-family: var(--font-sans);
     padding: 32px 24px;
     line-height: 1.5;
   }
+  h1, h2, h3, h4, h5, h6 { font-family: var(--font-head); text-transform: uppercase; letter-spacing: -0.02em; }
   .container { max-width: 1300px; margin: 0 auto; }
   
   /* Soft Brutalism Header */

@@ -90,17 +90,14 @@ FONT_MAP = {
 
 # Patterns to strip
 PATTERNS_TO_STRIP = [
-    (r'box-shadow:\s*[^;]+;?', 'box-shadow:none'),     # Remove all shadows
-    (r'border-radius:\s*[^\s;]+', 'border-radius:0px'),  # Force square corners
-    (r'border-radius:\s*\d+', 'border-radius:0px'),
-    (r'box-shadow\s*:\s*[^;{}]+', 'box-shadow:none'),
-    (r'-webkit-box-shadow:\s*[^;]+;?', ''),             # Remove webkit shadows
-    (r'text-shadow:\s*[^;]+;?', ''),                    # Remove text shadows
-    (r'backdrop-filter:\s*[^;]+;?', ''),                # Remove glass effects
-    (r'filter:\s*blur\([^)]+\)', ''),                   # Remove blur filters
-    (r'gradient\([^)]+\)', 'var(--dd-orange)'),         # Flatten gradients to solid
-    (r'linear-gradient\([^)]+\)', 'var(--dd-orange)'),  # Flatten linear gradients
-    (r'radial-gradient\([^)]+\)', 'var(--dd-orange)'),  # Flatten radial gradients
+    (r'box-shadow:\s*[^;]+;?', 'box-shadow: none;'),       # Remove all shadows with valid semicolon
+    (r'border-radius:\s*[^;]+;?', 'border-radius: 0px;'),  # Force square corners with valid semicolon
+    (r'-webkit-box-shadow:\s*[^;]+;?', ''),                # Remove webkit shadows
+    (r'text-shadow:\s*[^;]+;?', ''),                       # Remove text shadows
+    (r'backdrop-filter:\s*[^;]+;?', ''),                   # Remove glass effects
+    (r'filter:\s*blur\([^)]+\)', ''),                      # Remove blur filters
+    (r'linear-gradient\([^)]+\)', 'var(--dd-orange)'),     # Flatten linear gradients
+    (r'radial-gradient\([^)]+\)', 'var(--dd-orange)'),     # Flatten radial gradients
 ]
 
 # Markers to detect already-migrated files
