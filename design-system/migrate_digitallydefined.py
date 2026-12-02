@@ -46,9 +46,9 @@ COLOR_MAP = {
     "#FF8C42": "#F18B25",  # Warm orange -> DD Orange
 
     # Reds
-    "#DC2626": "#C20F0A",  # Tailwind red-600 -> DD Deep Red
-    "#EF4444": "#C20F0A",  # Tailwind red-500 -> DD Deep Red
-    "#C20F0A": "#C20F0A",  # Already DD Deep Red
+    "#DC2626": "#961A0E",  # Tailwind red-600 -> DD Deep Red
+    "#EF4444": "#961A0E",  # Tailwind red-500 -> DD Deep Red
+    "#961A0E": "#961A0E",  # Already DD Deep Red
 
     # Greens -> DD Aqua (no green in palette; use aqua for positive)
     "#188038": "#47B7D4",  # Old success green -> DD Aqua
@@ -66,11 +66,11 @@ COLOR_MAP = {
     "#111111": "#111111",  # Already DD Ink
 
     # Backgrounds
-    "#F9FAFB": "#FFF9FC",  # Tailwind gray-50 -> DD Canvas
-    "#F3F4F6": "#FFF9FC",  # Tailwind gray-100 -> DD Canvas
-    "#F5F5F5": "#FFF9FC",  # Light gray -> DD Canvas
-    "#FFF9FC": "#FFF9FC",  # Already DD Canvas
-    "#FFFCF9": "#FFF9FC",  # Old cream -> DD Canvas
+    "#F9FAFB": "#FFFF9C",  # Tailwind gray-50 -> DD Canvas
+    "#F3F4F6": "#FFFF9C",  # Tailwind gray-100 -> DD Canvas
+    "#F5F5F5": "#FFFF9C",  # Light gray -> DD Canvas
+    "#FFFF9C": "#FFFF9C",  # Already DD Canvas
+    "#FFFF9C": "#FFFF9C",  # Old cream -> DD Canvas
     "#FFFFFF": "#FFFFFF",  # White (keep)
 }
 

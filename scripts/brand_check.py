@@ -21,11 +21,11 @@ STYLE_ID = "dd-brand-standard"
 
 APPROVED = {
     # core palette
-    "#F18B25", "#47B7D4", "#C20F0A",
+    "#F18B25", "#47B7D4", "#961A0E",
     # ink / neutrals
     "#111111", "#5F5F5F", "#B8B8B8", "#FFFFFF", "#0F0F0F", "#2E2E2E", "#000000",
     # surfaces
-    "#FFFCF9", "#FFF9FC", "#FFFAF5", "#FFF0DE", "#E6F5F9", "#FBEAEA", "#FFFFC9", "#F0F8FF",
+    "#FFFF9C", "#FFFF9C", "#FFFAF5", "#FFF0DE", "#E6F5F9", "#FBEAEA", "#FFFFC9", "#F0F8FF",
     # washes used by the brand layer
     "#FFE9D6", "#D7F0F7",
 }
@@ -72,7 +72,7 @@ def check(path: Path) -> list[str]:
     else:
         css = block.group(1)
         for token, value in (("--dd-orange", "#F18B25"), ("--dd-blue", "#47B7D4"),
-                             ("--dd-red", "#C20F0A"), ("--dd-ink", "#111111")):
+                             ("--dd-red", "#961A0E"), ("--dd-ink", "#111111")):
             if token not in css:
                 problems.append(f"brand block missing {token}")
             elif value.lower() not in css.lower():

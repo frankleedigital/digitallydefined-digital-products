@@ -8,10 +8,11 @@
   "colors": {
     "aqua": "#47B7D4",
     "orange": "#F18B25",
-    "deepRed": "#C20F0A",
-    "canvasBg": "#FFF9FC",
+    "deepRed": "#961A0E",
+    "canvasBg": "#FFFF9C",
     "cardBg": "#FFFFFF",
-    "ink": "#111111"
+    "ink": "#111111",
+    "muted": "#656963"
   },
   "colorRoles": {
     "primaryCta": "orange",

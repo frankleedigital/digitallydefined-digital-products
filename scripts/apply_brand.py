@@ -45,16 +45,16 @@ FONT_HREF = (
 )
 
 # ── Brand tokens ────────────────────────────────────────────────────────────
-ORANGE, BLUE, RED = "#F18B25", "#47B7D4", "#C20F0A"
+ORANGE, BLUE, RED = "#F18B25", "#47B7D4", "#961A0E"
 INK, MUTED, MUTED_ON_DARK = "#111111", "#5F5F5F", "#B8B8B8"
-BG, CARD, PANEL = "#FFF9FC", "#FFFFFF", "#FFFAF5"
+BG, CARD, PANEL = "#FFFF9C", "#FFFFFF", "#FFFAF5"
 WASH_O, WASH_B, WASH_R = "#FFF0DE", "#E6F5F9", "#FBEAEA"
 BRAND_TOKENS = {ORANGE, BLUE, RED, INK, MUTED, MUTED_ON_DARK, BG, CARD, PANEL,
                 WASH_O, WASH_B, WASH_R, "#F0F8FF", "#FFFFC9", "#0F0F0F"}
 
 # Explicit drift -> token. These were a *different colour* wearing a brand name.
 EXPLICIT = {
-    # dark-red / maroon variants that were standing in for #C20F0A
+    # dark-red / maroon variants that were standing in for #961A0E
     "#8B1A0A": RED, "#D64545": RED, "#C60201": RED, "#B91C1C": RED, "#8B0A06": RED,
     # aqua / teal variants that were standing in for #47B7D4
     "#42BCCC": BLUE, "#12788A": BLUE, "#1A6A80": BLUE, "#0369A1": BLUE, "#127968": BLUE,
