@@ -14,6 +14,19 @@
      • Outcome-first, non-technical, Gen X voice
    ========================================================================= */
 
+/* ============================================================================
+   DEPRECATED — LEGACY COMPATIBILITY LAYER
+   ----------------------------------------------------------------------------
+   This file existed as a second, competing token set. Its canonical source of
+   truth is now:
+       design-system/DD_DESIGN_TOKENS.json   (machine-readable tokens)
+       design-system/DD_COMPONENT_LIBRARY.css (single component stylesheet)
+   This file is kept ONLY to keep `scripts/apply_brand.py` running for the
+   legacy shelf tools, and its values are now aligned to the canonical
+   tokens (canvas #FFF9FC, critical red #C20F0A). Do not add new brand rules
+   here — add them to DD_COMPONENT_LIBRARY.css instead.
+   ========================================================================= */
+
 :root {
   /* ── 1. Brand roles ─────────────────────────────────────────────────── */
   --dd-orange: #F18B25 !important;   /* PRIMARY   — CTAs, active state, default accent */
@@ -21,7 +34,7 @@
   --dd-red:    #C20F0A !important;   /* IMPORTANT — alerts, security, critical only  */
 
   /* ── 2. Surfaces ────────────────────────────────────────────────────── */
-  --dd-bg:             #FFFCF9 !important;  /* page */
+  --dd-bg:             #FFF9FC !important;  /* page — canonical canvas (was #FFFCF9) */
   --dd-card:           #FFFFFF !important;  /* card / panel face */
   --dd-panel:          #FFFAF5 !important;  /* inset well */
   --dd-dark:           #0F0F0F !important;  /* brutal-dark block */

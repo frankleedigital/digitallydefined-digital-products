@@ -199,6 +199,49 @@ p, li, dd, dt {
   h2 { font-size: 1.5rem; }
 }
 
+/* ===== BRAND BAR (canonical 1px-framed lockup) ===== */
+.dd-brandbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  padding: 10px 16px;
+  background: var(--dd-card-bg);
+  border-bottom: 1px solid var(--dd-ink);
+  font-family: var(--dd-font-head);
+}
+
+.dd-brandmark {
+  display: inline-block;
+  font-family: var(--dd-font-head);
+  font-weight: 900;
+  font-size: 15px;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+  color: var(--dd-ink);
+  text-decoration: none;
+  border: 1px solid var(--dd-ink);
+  padding: 6px 12px;
+  background: var(--dd-card-bg);
+}
+
+.dd-brandmark em {
+  font-style: italic;
+  color: var(--dd-orange);
+}
+
+.dd-brandbar-label {
+  font-family: var(--dd-font-head);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #5F5F5F;
+  text-align: right;
+}
+
 /* ===== CARDS ===== */
 .card {
   background: var(--dd-card-bg);
