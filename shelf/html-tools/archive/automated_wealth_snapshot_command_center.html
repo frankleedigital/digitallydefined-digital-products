@@ -16,10 +16,10 @@
     --dd-orange: #F18B25 !important;
     --dd-aqua: #47B7D4 !important;
     --dd-blue: #47B7D4 !important;
-    --dd-deepred: #C20F0A !important;
-    --dd-red: #C20F0A !important;
-    --dd-canvas-bg: #FFF9FC !important;
-    --dd-bg: #FFF9FC !important;
+    --dd-deepred: #961A0E !important;
+    --dd-red: #961A0E !important;
+    --dd-canvas-bg: #FFFF9C !important;
+    --dd-bg: #FFFF9C !important;
     --dd-card-bg: #FFFFFF !important;
     --dd-card: #FFFFFF !important;
     --dd-panel: #FFFAF5 !important;
@@ -33,7 +33,7 @@
     --dd-shadow: none !important;
 
     /* Legacy variable aliases */
-    --bg: #FFF9FC !important;
+    --bg: #FFFF9C !important;
     --card: #FFFFFF !important;
     --card-bg: #FFFFFF !important;
     --panel: #FFFAF5 !important;
@@ -48,8 +48,8 @@
     --orange: #F18B25 !important;
     --bl: #47B7D4 !important;
     --aqua: #47B7D4 !important;
-    --rd: #C20F0A !important;
-    --red: #C20F0A !important;
+    --rd: #961A0E !important;
+    --red: #961A0E !important;
   }
 
   /* Strict Brand Reset: zero border radius and no shadow on all elements */
@@ -59,7 +59,7 @@
   }
 
   body {
-    background-color: #FFF9FC !important;
+    background-color: #FFFF9C !important;
     color: #111111 !important;
     font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
     -webkit-font-smoothing: antialiased !important;
@@ -86,7 +86,7 @@
   .dd-brandbar {
     display: block !important;
     width: 100% !important;
-    background: var(--dd-canvas-bg, #FFF9FC) !important;
+    background: var(--dd-canvas-bg, #FFFF9C) !important;
     border-bottom: 1px solid #111111 !important;
     padding: 12px 24px !important;
     position: sticky !important;
@@ -186,12 +186,12 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/dm-sans@5.0.3/index.css">
     <style>
         :root {
-            --bg: #FFF9FC;
+            --bg: #FFFF9C;
             --text: #2D3748;
             --frame: #000000;
             --primary: #47B7D4;
             --secondary: #F18B25;
-            --tertiary: #c20f0a;
+            --tertiary: #961A0E;
             --muted: #6B7280;
             --line: #E5E1D8;
         }
@@ -1178,7 +1178,7 @@
                 <div class="dd-logo-icons">
                     <svg width="52" height="52" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
                         
-                        <rect x="2" y="8" width="48" height="36" rx="2" fill="#FFF9FC" stroke="#000000" stroke-width="2.5"/>
+                        <rect x="2" y="8" width="48" height="36" rx="2" fill="#FFFF9C" stroke="#000000" stroke-width="2.5"/>
                         <rect x="2" y="8" width="48" height="10" fill="#F18B25" stroke="#000000" stroke-width="2.5"/>
                         <circle cx="9" cy="13" r="1.5" fill="#000000"/>
                         <circle cx="15" cy="13" r="1.5" fill="#000000"/>
@@ -1816,7 +1816,7 @@
                 datasets: [{
                     label: 'Monthly Spend',
                     data: [fixed, variable, leaks],
-                    backgroundColor: ['#000000', '#47B7D4', '#c20f0a'],
+                    backgroundColor: ['#000000', '#47B7D4', '#961A0E'],
                     borderWidth: 2,
                     borderColor: '#000000',
                     barThickness: 60
@@ -1910,7 +1910,7 @@
         const ctx = document.getElementById('sinkingChart').getContext('2d');
         if (sinkingChart) sinkingChart.destroy();
 
-        const colors = ['#000000', '#47B7D4', '#F18B25', '#c20f0a', '#2D3748', '#6B7280'];
+        const colors = ['#000000', '#47B7D4', '#F18B25', '#961A0E', '#2D3748', '#6B7280'];
 
         sinkingChart = new Chart(ctx, {
             type: 'bar',

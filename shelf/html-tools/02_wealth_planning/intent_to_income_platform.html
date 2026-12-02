@@ -26,12 +26,12 @@
             colors: {
               or: '#F18B25',
               bl: '#47B7D4',
-              rd: '#C20F0A',
+              rd: '#961A0E',
               dk: '#111111',
               brutal: {
                 black: '#111111',
-                white: '#FFF9FC',
-                bg: '#FFF9FC',
+                white: '#FFFF9C',
+                bg: '#FFFF9C',
                 border: '#111111',
                 yellow: '#F18B25',
                 mint: '#E6F5F9',
@@ -40,7 +40,7 @@
                 orange: '#FFF0DE',
                 cyan: '#47B7D4',
                 green: '#47B7D4',
-                red: '#C20F0A'
+                red: '#961A0E'
               }
             },
             fontFamily: {
@@ -65,13 +65,13 @@
         min-height: 100vh;
         font-family:'DM Sans', sans-serif;
         font-size: 16px;
-        background: #FFF9FC;
+        background: #FFFF9C;
         color: #111111;
       }
       :root {
         --or: #F18B25;
         --bl: #47B7D4;
-        --rd: #C20F0A;
+        --rd: #961A0E;
         --dk: #111111;
         --bdr: #111111;
         --sh: none;
@@ -102,7 +102,7 @@
         background: #111111;
       }
       ::-webkit-scrollbar { width: 8px; height: 8px; }
-      ::-webkit-scrollbar-track { background: #FFF9FC; border-left: 1px solid #111111; }
+      ::-webkit-scrollbar-track { background: #FFFF9C; border-left: 1px solid #111111; }
       ::-webkit-scrollbar-thumb { background: #111111; }
     
 /* Hide duplicate logo instances inside page layout (leaving only the top-left brandbar logo active) */
@@ -119,10 +119,10 @@
     --dd-orange: #F18B25 !important;
     --dd-aqua: #47B7D4 !important;
     --dd-blue: #47B7D4 !important;
-    --dd-deepred: #C20F0A !important;
-    --dd-red: #C20F0A !important;
-    --dd-canvas-bg: #FFF9FC !important;
-    --dd-bg: #FFF9FC !important;
+    --dd-deepred: #961A0E !important;
+    --dd-red: #961A0E !important;
+    --dd-canvas-bg: #FFFF9C !important;
+    --dd-bg: #FFFF9C !important;
     --dd-card-bg: #FFFFFF !important;
     --dd-card: #FFFFFF !important;
     --dd-panel: #FFFAF5 !important;
@@ -136,7 +136,7 @@
     --dd-shadow: none !important;
 
     /* Legacy variable aliases */
-    --bg: #FFF9FC !important;
+    --bg: #FFFF9C !important;
     --card: #FFFFFF !important;
     --card-bg: #FFFFFF !important;
     --panel: #FFFAF5 !important;
@@ -151,8 +151,8 @@
     --orange: #F18B25 !important;
     --bl: #47B7D4 !important;
     --aqua: #47B7D4 !important;
-    --rd: #C20F0A !important;
-    --red: #C20F0A !important;
+    --rd: #961A0E !important;
+    --red: #961A0E !important;
   }
 
   /* Strict Brand Reset: zero border radius and no shadow on all elements */
@@ -162,7 +162,7 @@
   }
 
   body {
-    background-color: #FFF9FC !important;
+    background-color: #FFFF9C !important;
     color: #111111 !important;
     font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
     -webkit-font-smoothing: antialiased !important;
@@ -189,7 +189,7 @@
   .dd-brandbar {
     display: block !important;
     width: 100% !important;
-    background: var(--dd-canvas-bg, #FFF9FC) !important;
+    background: var(--dd-canvas-bg, #FFFF9C) !important;
     border-bottom: 1px solid #111111 !important;
     padding: 12px 24px !important;
     position: sticky !important;
@@ -406,7 +406,7 @@
                         </div>
                         <div class="flex items-center gap-2">
                             <span class="text-xs font-bold uppercase text-gray-500">Preset:</span>
-                            <select id="presetSelect" onchange="loadPreset(this.value)" class="border-2 border-dk bg-[#FFF9FC] px-2.5 py-1 text-xs font-bold focus:outline-none">
+                            <select id="presetSelect" onchange="loadPreset(this.value)" class="border-2 border-dk bg-[#FFFF9C] px-2.5 py-1 text-xs font-bold focus:outline-none">
                                 <option value="Human Design">Human Design & Spirituality</option>
                                 <option value="Make Money Online">Solopreneur Digital Products</option>
                                 <option value="Faceless YouTube">Faceless YouTube & Shorts</option>
@@ -1420,7 +1420,7 @@ Return valid JSON only matching the schema for intent analysis.`;
             document.getElementById('engineRevenuePotential').innerText = data.revenuePotential || "$15,000/mo";
 
             document.getElementById('engineClustersList').innerHTML = (data.clusters || []).map((c, i) => `
-                <div class="p-2.5 border-2 border-dk bg-[#FFF9FC] flex items-start gap-2">
+                <div class="p-2.5 border-2 border-dk bg-[#FFFF9C] flex items-start gap-2">
                     <span class="px-1.5 py-0.5 bg-dk text-white font-black text-[9px]">#0${i+1}</span>
                     <div>
                         <span class="font-heading font-black text-xs block">${c.name}</span>
@@ -1545,7 +1545,7 @@ Return valid JSON only matching the schema for intent analysis.`;
                         <span class="px-2 py-0.5 bg-or border-2 border-dk text-xs font-black">${p.score}</span>
                     </div>
                     <p class="text-xs font-bold text-gray-700">${p.desc}</p>
-                    <div class="flex items-center justify-between text-[10px] font-black uppercase bg-[#FFF9FC] p-1.5 border-2 border-dk">
+                    <div class="flex items-center justify-between text-[10px] font-black uppercase bg-[#FFFF9C] p-1.5 border-2 border-dk">
                         <span>Model Fit:</span>
                         <span class="text-emerald-700">${p.fit}</span>
                     </div>
@@ -1612,7 +1612,7 @@ Return valid JSON only matching the schema for intent analysis.`;
                         {
                             label: 'Saturated Keywords',
                             data: [{ x: 95, y: 35, r: 12 }],
-                            backgroundColor: '#C20F0A',
+                            backgroundColor: '#961A0E',
                             borderColor: '#111111',
                             borderWidth: 2
                         }

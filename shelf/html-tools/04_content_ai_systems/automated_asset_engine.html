@@ -27,8 +27,8 @@
                     colors: {
                         brandOrange: '#F18B25',
                         brandBlue: '#47B7D4',
-                        accentRed: '#C20F0A',
-                        warmBg: '#FFF9FC',
+                        accentRed: '#961A0E',
+                        warmBg: '#FFFF9C',
                         slateDark: '#111111',
                     },
                     fontFamily: {
@@ -43,7 +43,7 @@
     <style>
         body {
             font-family:'Inter', sans-serif;
-            background-color: #FFF9FC;
+            background-color: #FFFF9C;
             color: #111111;
             -webkit-font-smoothing: antialiased;
         }
@@ -80,7 +80,7 @@
         }
 
         .loading-spinner {
-            border: 1px solid #FFF9FC;
+            border: 1px solid #FFFF9C;
             border-top: 1px solid #111111;
             width: 20px;
             height: 20px;
@@ -105,7 +105,7 @@
             height: 6px;
         }
         .custom-scrollbar::-webkit-scrollbar-track {
-            background: #FFF9FC;
+            background: #FFFF9C;
             border-left: 1px solid #5F5F5F;
         }
         .custom-scrollbar::-webkit-scrollbar-thumb {
@@ -126,10 +126,10 @@
     --dd-orange: #F18B25 !important;
     --dd-aqua: #47B7D4 !important;
     --dd-blue: #47B7D4 !important;
-    --dd-deepred: #C20F0A !important;
-    --dd-red: #C20F0A !important;
-    --dd-canvas-bg: #FFF9FC !important;
-    --dd-bg: #FFF9FC !important;
+    --dd-deepred: #961A0E !important;
+    --dd-red: #961A0E !important;
+    --dd-canvas-bg: #FFFF9C !important;
+    --dd-bg: #FFFF9C !important;
     --dd-card-bg: #FFFFFF !important;
     --dd-card: #FFFFFF !important;
     --dd-panel: #FFFAF5 !important;
@@ -143,7 +143,7 @@
     --dd-shadow: none !important;
 
     /* Legacy variable aliases */
-    --bg: #FFF9FC !important;
+    --bg: #FFFF9C !important;
     --card: #FFFFFF !important;
     --card-bg: #FFFFFF !important;
     --panel: #FFFAF5 !important;
@@ -158,8 +158,8 @@
     --orange: #F18B25 !important;
     --bl: #47B7D4 !important;
     --aqua: #47B7D4 !important;
-    --rd: #C20F0A !important;
-    --red: #C20F0A !important;
+    --rd: #961A0E !important;
+    --red: #961A0E !important;
   }
 
   /* Strict Brand Reset: zero border radius and no shadow on all elements */
@@ -169,7 +169,7 @@
   }
 
   body {
-    background-color: #FFF9FC !important;
+    background-color: #FFFF9C !important;
     color: #111111 !important;
     font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
     -webkit-font-smoothing: antialiased !important;
@@ -196,7 +196,7 @@
   .dd-brandbar {
     display: block !important;
     width: 100% !important;
-    background: var(--dd-canvas-bg, #FFF9FC) !important;
+    background: var(--dd-canvas-bg, #FFFF9C) !important;
     border-bottom: 1px solid #111111 !important;
     padding: 12px 24px !important;
     position: sticky !important;
@@ -1203,7 +1203,7 @@
                 margin:       [10, 10, 10, 10],
                 filename:     `DIGITALLY DEFINED_Chain_${selectedChain ? selectedChain.id : 'Output'}.pdf`,
                 image:        { type: 'jpeg', quality: 0.98 },
-                html2canvas:  { scale: 2, useCORS: true, backgroundColor: '#FFF9FC' },
+                html2canvas:  { scale: 2, useCORS: true, backgroundColor: '#FFFF9C' },
                 jsPDF:        { unit: 'mm', format: 'a4', orientation: 'portrait' }
             };
 
