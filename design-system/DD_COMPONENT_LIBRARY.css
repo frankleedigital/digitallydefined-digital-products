@@ -23,7 +23,7 @@ body {
   font-weight: 400;
   line-height: 1.6;
   color: #111111;
-  background: #FFFF9C;
+  background: #FFFFC9;
 }
 
 img, svg {
@@ -37,7 +37,7 @@ img, svg {
   --dd-aqua: #47B7D4;
   --dd-orange: #F18B25;
   --dd-deepred: #961A0E;
-  --dd-canvas-bg: #FFFF9C;
+  --dd-canvas-bg: #FFFFC9;
   --dd-card-bg: #FFFFFF;
   --dd-ink: #111111;
   --dd-muted: #656963;
@@ -116,7 +116,7 @@ p, li, dd, dt {
 .dd-brandbar {
   display: block;
   width: 100%;
-  background: var(--dd-canvas-bg, #FFFF9C);
+  background: var(--dd-canvas-bg, #FFFFC9);
   border-bottom: 1px solid var(--dd-ink, #111111);
   padding: 12px 24px;
   position: sticky;
@@ -858,7 +858,7 @@ p, li, dd, dt {
     border: 2px solid #111111 !important;
     padding: 3rem 2.5rem !important;
     margin: 0 0 2rem 0 !important;
-    background: #FFFF9C !important;
+    background: #FFFFC9 !important;
     break-after: page !important;
     page-break-after: always !important;
   }

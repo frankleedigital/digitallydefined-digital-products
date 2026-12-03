@@ -47,7 +47,7 @@ FONT_HREF = (
 # ── Brand tokens ────────────────────────────────────────────────────────────
 ORANGE, BLUE, RED = "#F18B25", "#47B7D4", "#961A0E"
 INK, MUTED, MUTED_ON_DARK = "#111111", "#5F5F5F", "#B8B8B8"
-BG, CARD, PANEL = "#FFFF9C", "#FFFFFF", "#FFFAF5"
+BG, CARD, PANEL = "#FFFFC9", "#FFFFFF", "#FFFAF5"
 WASH_O, WASH_B, WASH_R = "#FFF0DE", "#E6F5F9", "#FBEAEA"
 BRAND_TOKENS = {ORANGE, BLUE, RED, INK, MUTED, MUTED_ON_DARK, BG, CARD, PANEL,
                 WASH_O, WASH_B, WASH_R, "#F0F8FF", "#FFFFC9", "#0F0F0F"}

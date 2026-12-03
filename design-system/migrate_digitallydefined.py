@@ -66,11 +66,11 @@ COLOR_MAP = {
     "#111111": "#111111",  # Already DD Ink
 
     # Backgrounds
-    "#F9FAFB": "#FFFF9C",  # Tailwind gray-50 -> DD Canvas
-    "#F3F4F6": "#FFFF9C",  # Tailwind gray-100 -> DD Canvas
-    "#F5F5F5": "#FFFF9C",  # Light gray -> DD Canvas
-    "#FFFF9C": "#FFFF9C",  # Already DD Canvas
-    "#FFFF9C": "#FFFF9C",  # Old cream -> DD Canvas
+    "#F9FAFB": "#FFFFC9",  # Tailwind gray-50 -> DD Canvas
+    "#F3F4F6": "#FFFFC9",  # Tailwind gray-100 -> DD Canvas
+    "#F5F5F5": "#FFFFC9",  # Light gray -> DD Canvas
+    "#FFFFC9": "#FFFFC9",  # Already DD Canvas
+    "#FFFFC9": "#FFFFC9",  # Old cream -> DD Canvas
     "#FFFFFF": "#FFFFFF",  # White (keep)
 }
 

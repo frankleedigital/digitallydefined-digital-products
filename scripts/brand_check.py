@@ -25,7 +25,7 @@ APPROVED = {
     # ink / neutrals
     "#111111", "#5F5F5F", "#B8B8B8", "#FFFFFF", "#0F0F0F", "#2E2E2E", "#000000",
     # surfaces
-    "#FFFF9C", "#FFFF9C", "#FFFAF5", "#FFF0DE", "#E6F5F9", "#FBEAEA", "#FFFFC9", "#F0F8FF",
+    "#FFFFC9", "#FFFFC9", "#FFFAF5", "#FFF0DE", "#E6F5F9", "#FBEAEA", "#FFFFC9", "#F0F8FF",
     # washes used by the brand layer
     "#FFE9D6", "#D7F0F7",
 }

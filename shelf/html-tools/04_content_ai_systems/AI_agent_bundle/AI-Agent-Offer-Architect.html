@@ -20,7 +20,7 @@
                         'dd-blue': '#47B7D4',
                         'dd-orange': '#F18B25',
                         'dd-red': '#961A0E',
-                        'dd-cream': '#FFFF9C',
+                        'dd-cream': '#FFFFC9',
                         'dd-black': '#111111',
                         'dd-text': '#111111',
                     },
@@ -39,13 +39,13 @@
     </script>
 
     <style>
-        body { background-color: #FFFF9C; color: #111111; -webkit-font-smoothing: antialiased; }
+        body { background-color: #FFFFC9; color: #111111; -webkit-font-smoothing: antialiased; }
 
         .in-input {
             width: 100%; background: #fff; border: 1px solid #111111; padding: 0.5rem 0.6rem;
             font-family:'DM Sans', sans-serif; font-size: 0.9rem; border-radius:0px all 0.2s ease;
         }
-        .in-input:focus { outline: none; background-color: #FFFF9C; box-shadow:none}
+        .in-input:focus { outline: none; background-color: #FFFFC9; box-shadow:none}
         .in-input::placeholder { color: #5F5F5F; }
 
         .section-header {
@@ -99,7 +99,7 @@
         .kv { display: grid; grid-template-columns: 150px 1fr; gap: 0; }
         .kv > div:nth-child(odd) {
             font-family:'Inter', sans-serif; font-weight: 700; font-size: 0.68rem; text-transform: uppercase;
-            letter-spacing: 0.04em; background: #FFFF9C; padding: 0.5rem 0.6rem; border: 1px solid #111111;
+            letter-spacing: 0.04em; background: #FFFFC9; padding: 0.5rem 0.6rem; border: 1px solid #111111;
         }
         .kv > div:nth-child(even) {
             font-family:'DM Sans', sans-serif; font-size: 0.85rem; padding: 0.5rem 0.6rem; border: 1px solid #111111; background: #fff;
@@ -120,8 +120,8 @@
     --dd-blue: #47B7D4 !important;
     --dd-deepred: #961A0E !important;
     --dd-red: #961A0E !important;
-    --dd-canvas-bg: #FFFF9C !important;
-    --dd-bg: #FFFF9C !important;
+    --dd-canvas-bg: #FFFFC9 !important;
+    --dd-bg: #FFFFC9 !important;
     --dd-card-bg: #FFFFFF !important;
     --dd-card: #FFFFFF !important;
     --dd-panel: #FFFAF5 !important;
@@ -135,7 +135,7 @@
     --dd-shadow: none !important;
 
     /* Legacy variable aliases */
-    --bg: #FFFF9C !important;
+    --bg: #FFFFC9 !important;
     --card: #FFFFFF !important;
     --card-bg: #FFFFFF !important;
     --panel: #FFFAF5 !important;
@@ -161,7 +161,7 @@
   }
 
   body {
-    background-color: #FFFF9C !important;
+    background-color: #FFFFC9 !important;
     color: #111111 !important;
     font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
     -webkit-font-smoothing: antialiased !important;
@@ -188,7 +188,7 @@
   .dd-brandbar {
     display: block !important;
     width: 100% !important;
-    background: var(--dd-canvas-bg, #FFFF9C) !important;
+    background: var(--dd-canvas-bg, #FFFFC9) !important;
     border-bottom: 1px solid #111111 !important;
     padding: 12px 24px !important;
     position: sticky !important;
@@ -543,7 +543,7 @@
                 <div class="section-header">Step 6 · Offer Generator <span class="ml-2 normal-case font-dmsans text-xs">auto-derived from the niche + scores — editable</span></div>
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-0">
                     <div class="border-t-0 md:border-r border-dd-black">
-                        <div class="bg-[#FFFF9C] border-b border-dd-black p-3"><h3 class="font-inter font-bold uppercase text-sm">Starter</h3></div>
+                        <div class="bg-[#FFFFC9] border-b border-dd-black p-3"><h3 class="font-inter font-bold uppercase text-sm">Starter</h3></div>
                         <div class="p-3 space-y-2 text-sm">
                             <p class="text-[11px] font-inter font-bold uppercase text-gray-500">Deliverables</p>
                             <input data-k="off1_name" class="in-input !border-t-0 !border-x-0 text-sm" placeholder="Offer name">
@@ -676,10 +676,10 @@
                     <table class="w-full border-collapse">
                         <thead>
                             <tr>
-                                <th class="text-left bg-[#FFFF9C] border border-dd-black px-2 py-2 text-[10px] font-inter font-bold uppercase tracking-widest">Step</th>
-                                <th class="text-left bg-[#FFFF9C] border border-dd-black px-2 py-2 text-[10px] font-inter font-bold uppercase tracking-widest">Metric</th>
-                                <th class="text-right bg-[#FFFF9C] border border-dd-black px-2 py-2 text-[10px] font-inter font-bold uppercase tracking-widest w-24">Score</th>
-                                <th class="text-left bg-[#FFFF9C] border border-dd-black px-2 py-2 text-[10px] font-inter font-bold uppercase tracking-widest">Visual</th>
+                                <th class="text-left bg-[#FFFFC9] border border-dd-black px-2 py-2 text-[10px] font-inter font-bold uppercase tracking-widest">Step</th>
+                                <th class="text-left bg-[#FFFFC9] border border-dd-black px-2 py-2 text-[10px] font-inter font-bold uppercase tracking-widest">Metric</th>
+                                <th class="text-right bg-[#FFFFC9] border border-dd-black px-2 py-2 text-[10px] font-inter font-bold uppercase tracking-widest w-24">Score</th>
+                                <th class="text-left bg-[#FFFFC9] border border-dd-black px-2 py-2 text-[10px] font-inter font-bold uppercase tracking-widest">Visual</th>
                             </tr>
                         </thead>
                         <tbody id="step-breakdown"></tbody>

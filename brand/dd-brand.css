@@ -23,7 +23,7 @@
        design-system/DD_COMPONENT_LIBRARY.css (single component stylesheet)
    This file is kept ONLY to keep `scripts/apply_brand.py` running for the
    legacy shelf tools, and its values are now aligned to the canonical
-   tokens (canvas #FFFF9C, critical red #961A0E). Do not add new brand rules
+   tokens (canvas #FFFFC9, critical red #961A0E). Do not add new brand rules
    here — add them to DD_COMPONENT_LIBRARY.css instead.
    ========================================================================= */
 
@@ -34,7 +34,7 @@
   --dd-red:    #961A0E !important;   /* IMPORTANT — alerts, security, critical only  */
 
   /* ── 2. Surfaces ────────────────────────────────────────────────────── */
-  --dd-bg:             #FFFF9C !important;  /* page — canonical canvas (was #FFFF9C) */
+  --dd-bg:             #FFFFC9 !important;  /* page — canonical canvas (was #FFFFC9) */
   --dd-card:           #FFFFFF !important;  /* card / panel face */
   --dd-panel:          #FFFAF5 !important;  /* inset well */
   --dd-dark:           #0F0F0F !important;  /* brutal-dark block */
